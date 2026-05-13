@@ -1,4 +1,4 @@
-const STORAGE_KEY = "objektyvuju_progress_multi_v1";
+const STORAGE_KEY = "objektyvuju_progress_multi_v2";
 
 const QUESTIONS_VERSION = "20260513-1";
 
