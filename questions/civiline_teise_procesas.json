@@ -398,12 +398,12 @@
   {
     "id": 34,
     "category": "Civilinė teisė ir procesas",
-    "question": "Kokios yra civilinės atsakomybės sąlygos?",
+    "question": "Kurios sąlygos būtinos civilinei atsakomybei kilti?",
     "options": [
       "Žala, neteisėti veiksmai, priežastinis ryšys ir kaltė.",
-      "Tik žala ir kaltė.",
-      "Tik neteisėti veiksmai.",
-      "Žala ir administracinė nuobauda."
+      "Žala, neteisėti veiksmai, proceso pažeidimas ir kaltė.",
+      "Žala, kaltė, administracinė nuobauda ir priežastinis ryšys.",
+      "Neteisėti veiksmai, baudžiamoji atsakomybė, kaltė ir žala."
     ],
     "correct": 0
   },

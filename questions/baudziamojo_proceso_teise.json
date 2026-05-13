@@ -170,12 +170,12 @@
   {
     "id": 15,
     "category": "Baudžiamojo proceso teisė",
-    "question": "Pagal Lietuvos Respublikos baudžiamojo proceso kodeksą įtariamajam procesinės prievartos priemonės:",
+    "question": "Koks principas taikomas skiriant procesinės prievartos priemones įtariamajam?",
     "options": [
-      "Turi būti taikomos tik tais atvejais, kai be jų negalima pasiekti reikiamų proceso tikslų.",
-      "Turi būti taikomos kiekvienam įtariamajam.",
-      "Gali būti taikomos tik gavus nukentėjusiojo sutikimą.",
-      "Taikomos tik teismo nuosprendžiu."
+      "Jos taikomos tik tada, kai švelnesnėmis priemonėmis negalima pasiekti proceso tikslų.",
+      "Jos automatiškai taikomos dėl kiekvieno sunkaus nusikaltimo.",
+      "Jos taikomos tik teismo leidimu.",
+      "Jos gali būti taikomos tik po kaltinamojo akto surašymo."
     ],
     "correct": 0
   },

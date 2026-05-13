@@ -160,10 +160,10 @@
   "category": "Valstybės ir teisės teorija",
   "question": "Kas yra paprotys kaip teisės šaltinis?",
   "options": [
-    "Iš senų laikų susiformavusi ir pasikartojanti elgesio taisyklė, vėliau tapusi teisės norma.",
-    "Valstybės institucijų priimtas rašytinis teisės aktas.",
-    "Teismo sprendimas konkrečioje byloje.",
-    "Tarptautinės organizacijos rekomendacija."
+    "Ilgą laiką susiformavusi ir visuomenėje pripažinta elgesio taisyklė, tapusi teisės norma.",
+    "Neoficiali visuomenės tradicija, neturinti jokios teisinės reikšmės.",
+    "Valstybės institucijų sukurtas nerašytas vidaus administravimo aktas.",
+    "Teismų praktikos pagrindu susiformavusi individuali bylos nagrinėjimo taisyklė."
   ],
   "correct": 0
 },
@@ -566,12 +566,12 @@
 {
   "id": 48,
   "category": "Valstybės ir teisės teorija",
-  "question": "Ką reiškia teisėtumo principas?",
+  "question": "Kuris teiginys geriausiai atspindi teisėtumo principą?",
   "options": [
-    "Viskas turi būti vykdoma pagal įstatymą.",
-    "Įstatymai gali būti taikomi pasirinktinai.",
-    "Valstybės institucijos neprivalo laikytis teisės aktų.",
-    "Teismai gali ignoruoti įstatymus."
+    "Valstybės institucijos gali veikti tik įstatymų suteiktų įgaliojimų ribose.",
+    "Valstybės institucijos gali priimti sprendimus remdamosi teisingumo ir protingumo kriterijais net nesant teisinio pagrindo.",
+    "Teismai gali netaikyti įstatymo, jei mano, kad jis socialiai neteisingas.",
+    "Teisės normų laikymasis privalomas tik viešojo administravimo subjektams."
   ],
   "correct": 0
 },
@@ -769,12 +769,12 @@
 {
   "id": 65,
   "category": "Valstybės ir teisės teorija",
-  "question": "Kokios yra teisinės atsakomybės rūšys?",
+  "question": "Kurios priskiriamos pagrindinėms teisinės atsakomybės rūšims?",
   "options": [
-    "Baudžiamoji, administracinė, civilinė, drausminė, tarnybinė.",
-    "Tik baudžiamoji ir administracinė.",
-    "Konstitucinė, moralinė ir religinė.",
-    "Tarptautinė ir ekonominė."
+    "Baudžiamoji, administracinė, civilinė, drausminė ir tarnybinė atsakomybė.",
+    "Baudžiamoji, administracinė, civilinė, procesinė ir konstitucinė atsakomybė.",
+    "Administracinė, civilinė, baudžiamoji, drausminė ir procesinė atsakomybė.",
+    "Baudžiamoji, tarnybinė, civilinė, konstitucinė ir drausminė atsakomybė."
   ],
   "correct": 0
 },

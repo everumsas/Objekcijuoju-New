@@ -50,12 +50,12 @@
   {
     "id": 5,
     "category": "Darbo teisė",
-    "question": "Kuris požymis būdingas darbo sutarčiai?",
+    "question": "Kuris požymis skiria darbo sutartį nuo civilinės sutarties?",
     "options": [
-      "Tai dvišalis susitarimas.",
-      "Tai vienašalis darbdavio sprendimas.",
-      "Darbas atliekamas neasmeniškai.",
-      "Darbas visada neatlygintinas."
+      "Darbuotojas privalo laikytis darbo tvarkos ir pavaldumo santykių.",
+      "Šalys gali susitarti dėl atlygio dydžio.",
+      "Sutartis gali būti sudaroma raštu.",
+      "Darbas atliekamas už atlyginimą."
     ],
     "correct": 0
   },
@@ -278,12 +278,12 @@
   {
     "id": 24,
     "category": "Darbo teisė",
-    "question": "Kaip turi būti įformintas atleidimas iš darbo?",
+    "question": "Kuris teiginys apie darbo sutarties nutraukimą yra teisingas?",
     "options": [
-      "Raštu.",
-      "Žodžiu.",
-      "Telefonu.",
-      "Elektroniniu laišku be dokumentų."
+      "Darbo sutarties nutraukimas turi būti įforminamas raštu.",
+      "Darbo sutartis gali būti nutraukta žodiniu šalių susitarimu.",
+      "Darbdavys gali atleisti darbuotoją be jokio sprendimo įforminimo.",
+      "Atleidimo įforminimas reikalingas tik valstybės institucijose."
     ],
     "correct": 0
   },

@@ -326,12 +326,12 @@
   {
     "id": 28,
     "category": "Administracinė teisė",
-    "question": "Kuri yra viena iš pagrindinių Lietuvos Respublikos Vyriausybės funkcijų?",
+    "question": "Kuri veikla būdinga Lietuvos Respublikos Vyriausybei?",
     "options": [
-      "Vykdyti įstatymus.",
-      "Priimti nuosprendžius baudžiamosiose bylose.",
-      "Aiškinti Konstituciją.",
-      "Vykdyti kasacinį procesą."
+      "Valstybės biudžeto rengimas ir ministerijų veiklos koordinavimas.",
+      "Konstitucijos oficialus aiškinimas.",
+      "Nuosprendžių priėmimas baudžiamosiose bylose.",
+      "Tarptautinių sutarčių ratifikavimas Seimo vardu."
     ],
     "correct": 0
   },
@@ -352,10 +352,10 @@
     "category": "Administracinė teisė",
     "question": "Kokiu teisiniu pagrindu grindžiama Lietuvos Respublikos Vyriausybės veikla?",
     "options": [
-      "LR Konstitucija ir Vyriausybės įstatymas.",
-      "Tik Civilinis kodeksas.",
-      "Tik Administracinių nusižengimų kodeksas.",
-      "Tik Prezidento dekretai."
+      "Lietuvos Respublikos Konstitucija ir Vyriausybės įstatymu.",
+      "Lietuvos Respublikos Konstitucija ir Seimo statutu.",
+      "Viešojo administravimo įstatymu ir Administracinių bylų teisenos įstatymu.",
+      "Prezidento dekretais ir ministerijų nuostatais."
     ],
     "correct": 0
   },
@@ -677,9 +677,9 @@
     "question": "Kokie yra administracinės atsakomybės tikslai?",
     "options": [
       "Nubausti, auklėti ir užkirsti kelią pažeidimams.",
-      "Tik nubausti.",
-      "Tik surinkti baudas.",
-      "Tik apriboti asmens teises."
+      "Užtikrinti valstybės finansinių interesų apsaugą.",
+      "Atlyginti nukentėjusiajam padarytą žalą ir taikyti baudžiamąsias sankcijas.",
+      "Nustatyti baudžiamąją atsakomybę už pavojingas nusikalstamas veikas."
     ],
     "correct": 0
   },
@@ -830,12 +830,12 @@
   {
     "id": 70,
     "category": "Administracinė teisė",
-    "question": "Kaip paprastai pradedama administracinio nusižengimo teisena?",
+    "question": "Kuris veiksmas dažniausiai reiškia administracinio nusižengimo teisenos pradžią?",
     "options": [
-      "Surašomas administracinio nusižengimo protokolas ir atliekamas tyrimas.",
-      "Iš karto priimamas teismo sprendimas.",
-      "Paduodamas civilinis ieškinys.",
-      "Skiriama baudžiamoji bausmė."
+      "Administracinio nusižengimo protokolo surašymas.",
+      "Teismo sprendimo priėmimas.",
+      "Administracinės nuobaudos įsiteisėjimas.",
+      "Skundo padavimas administraciniam teismui."
     ],
     "correct": 0
   },

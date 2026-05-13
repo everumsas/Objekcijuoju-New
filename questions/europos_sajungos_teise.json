@@ -98,12 +98,12 @@
   {
     "id": 9,
     "category": "Europos Sąjungos teisė",
-    "question": "Kuri grėsmė buvo viena iš ES kūrimosi priežasčių?",
+    "question": "Kurios aplinkybės laikomos viena iš Europos integracijos prielaidų po Antrojo pasaulinio karo?",
     "options": [
-      "Komunistinio režimo grėsmė.",
-      "Vokietijos ekonominio dominavimo grėsmė.",
-      "Branduolinio karo grėsmė.",
-      "Kolonijinių imperių griūties grėsmė."
+      "Komunistinio režimo plitimo grėsmė ir siekis stabilizuoti Vakarų Europą.",
+      "Siekis panaikinti visas nacionalines konstitucijas Europos valstybėse.",
+      "Europos valstybių noras atsisakyti savarankiškos užsienio politikos.",
+      "Tik poreikis sukurti bendrą Europos kariuomenę."
     ],
     "correct": 0
   },
@@ -244,10 +244,10 @@
     "category": "Europos Sąjungos teisė",
     "question": "Kokiais trimis ramsčiais buvo grindžiama ES pagal Mastrichto sutartį?",
     "options": [
-      "Europos Bendrija; bendra užsienio ir saugumo politika; bendradarbiavimas teisingumo ir vidaus reikalų srityje.",
-      "Vidaus rinka; pinigų politika; žemės ūkio politika.",
-      "Tik ekonomine ir pinigų politika bei Šengeno erdve.",
-      "Tik teismų ir policijos bendradarbiavimu bei žmogaus teisėmis."
+      "Europos Bendrijomis; bendra užsienio ir saugumo politika; bendradarbiavimu teisingumo ir vidaus reikalų srityje.",
+      "Bendra rinka; Europos Parlamentas; Europos Centrinis Bankas.",
+      "Bendra pinigų politika; Šengeno erdvė; Europos žmogaus teisių apsauga.",
+      "Europos Komisija; Europos Sąjungos Taryba; Europos Sąjungos Teisingumo Teismas."
     ],
     "correct": 0
   },

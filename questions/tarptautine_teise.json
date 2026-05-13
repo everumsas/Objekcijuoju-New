@@ -47,16 +47,16 @@
     ],
     "correct": 0
   },
-  {
-    "id": 5,
-    "category": "Tarptautinė teisė",
-    "question": "Ką sprendžia Tarptautinis Baudžiamasis Teismas (TBT)?",
-    "options": [
-      "Asmenų atsakomybę už genocidą, karo nusikaltimus, nusikaltimus žmoniškumui.",
-      "Valstybių tarpusavio ginčus dėl tarptautinės teisės pažeidimų.",
-      "Europos Sąjungos institucijų kompetencijų ginčus.",
-      "Tarpvalstybinius ginčus dėl teritorijų ir sienų."
-    ],
-    "correct": 0
-  }
+{
+  "id": 5,
+  "category": "Tarptautinė teisė",
+  "question": "Kokia yra pagrindinė Tarptautinio Baudžiamojo Teismo (TBT) kompetencija?",
+  "options": [
+    "Nagrinėti asmenų atsakomybę už genocidą, karo nusikaltimus ir nusikaltimus žmoniškumui.",
+    "Spręsti valstybių tarpusavio ginčus dėl tarptautinės teisės pažeidimų.",
+    "Nagrinėti žmogaus teisių pažeidimus pagal Europos žmogaus teisių konvenciją.",
+    "Aiškinti Europos Sąjungos teisę ir užtikrinti jos vienodą taikymą."
+  ],
+  "correct": 0
+}
 ]
