@@ -1,218 +1,194 @@
 [
   {
-  "id": 1,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kas yra ikiteisminio tyrimo subjektai?",
-  "options": [
-    "Ikiteisminio tyrimo pareigūnai, prokuroras, ikiteisminio tyrimo teisėjas.",
-    "Teisėjas, gynėjas ir nukentėjusysis.",
-    "Tik policijos pareigūnai.",
-    "Kaltinamasis ir liudytojas."
-  ],
-  "correct": 0
-},
-{
-  "id": 2,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kokie yra ikiteisminio tyrimo terminai?",
-  "options": [
-    "Dėl baudžiamojo nusižengimo – per tris mėnesius; dėl nesunkių, apysunkių ir neatsargių nusikaltimų – per šešis mėnesius; dėl sunkių ir labai sunkių nusikaltimų – per devynis mėnesius.",
-    "Dėl visų nusikalstamų veikų – per tris mėnesius.",
-    "Dėl nusikaltimų – per vienerius metus.",
-    "Ikiteisminio tyrimo terminai nėra nustatyti."
-  ],
-  "correct": 0
-},
-{
-  "id": 3,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kokie yra suėmimo skyrimo pagrindai?",
-  "options": [
-    "Pagrįstas manymas, kad įtariamasis bėgs (slėpsis) nuo ikiteisminio tyrimo pareigūnų, prokuroro ar teismo; trukdys procesui; darys BPK 122 straipsnio 4 dalyje nurodytus naujus nusikaltimus.",
-    "Tik įtariamojo atsisakymas duoti parodymus.",
-    "Vien tai, kad asmuo anksčiau buvo teistas.",
-    "Bet koks prokuroro prašymas."
-  ],
-  "correct": 0
-},
-{
-  "id": 4,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kokie yra parodymų patikrinimo veiksmai ikiteisminio tyrimo metu?",
-  "options": [
-    "Parodymas atpažinti, parodymų patikrinimas vietoje, eksperimentas.",
-    "Apklausa, krata ir poėmis.",
-    "Akistata, ekspertizė ir sulaikymas.",
-    "Teismo posėdis ir liudytojų apklausa."
-  ],
-  "correct": 0
-},
-{
-  "id": 5,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kokie yra būtino gynėjo dalyvavimo ikiteisminio tyrimo metu atvejai?",
-  "options": [
-    "Kai įtariamasis yra nepilnametis; kai įtariamasis dėl fizinių ar psichinių trūkumų negali pasinaudoti savo teise į gynybą; kai įtariamasis nemoka proceso kalbos; kai yra įtariamųjų gynybos interesų prieštaravimų, jeigu bent vienas iš jų turi gynėją; tiriant bylas dėl nusikaltimų, už kuriuos gali būti skiriamas laisvės atėmimas iki gyvos galvos; kai įtariamasis yra suimtas; kai sprendžiama dėl asmens išdavimo arba perdavimo Tarptautiniam baudžiamajam teismui ar pagal Europos arešto orderį.",
-    "Tik tada, kai to prašo prokuroras.",
-    "Tik nepilnamečių bylose.",
-    "Kai įtariamasis turi teisinį išsilavinimą."
-  ],
-  "correct": 0
-},
-{
-  "id": 6,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Paskutiniojo žodžio metu kaltinamajam:",
-  "options": [
-    "Klausimai neužduodami.",
-    "Klausimus užduoda tik prokuroras.",
-    "Klausimus gali užduoti visi proceso dalyviai.",
-    "Kaltinamasis privalo atsakyti į teismo klausimus."
-  ],
-  "correct": 0
-},
-{
-  "id": 7,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Advokato padėjėjas negali būti gynėju:",
-  "options": [
-    "Nagrinėjant teisme bylą dėl sunkaus ar labai sunkaus nusikaltimo.",
-    "Civilinėse bylose dėl turto padalijimo.",
-    "Administracinių nusižengimų bylose.",
-    "Kai kaltinamasis yra pilnametis."
-  ],
-  "correct": 0
-},
-{
-  "id": 8,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Prokurorą į pareigas skiria:",
-  "options": [
-    "Generalinis prokuroras.",
-    "Lietuvos Respublikos Prezidentas.",
-    "Teisingumo ministras.",
-    "Seimo Pirmininkas."
-  ],
-  "correct": 0
-},
-{
-  "id": 9,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Specialiųjų tyrimų tarnybai vadovauja:",
-  "options": [
-    "Direktorius.",
-    "Generalinis komisaras.",
-    "Prokuroras.",
-    "Valdybos pirmininkas."
-  ],
-  "correct": 0
-},
-{
-  "id": 10,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Pagal bendrą taisyklę nušalinimas teisme turi būti pareikštas ir motyvuotas iki įrodymų tyrimo teisme pradžios. Vėliau pareikšti nušalinimą:",
-  "options": [
-    "Leidžiama tik tais atvejais, kai nušalinimą pareiškiantis asmuo nušalinimo pagrindą sužino pradėjus įrodymų tyrimą.",
-    "Leidžiama bet kuriuo bylos nagrinėjimo metu be paaiškinimo.",
-    "Negalima jokiais atvejais.",
-    "Leidžiama tik gavus prokuroro sutikimą."
-  ],
-  "correct": 0
-},
-{
-  "id": 11,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Nagrinėti bylą, kai nedalyvauja kaltinamasis:",
-  "options": [
-    "Leidžiama tik tuo atveju, jeigu kaltinamasis yra ne Lietuvos Respublikos teritorijoje ir vengia atvykti į teismą.",
-    "Leidžiama visais atvejais, jei kaltinamasis turi advokatą.",
-    "Negalima jokiais atvejais.",
-    "Leidžiama tik civilinėse bylose."
-  ],
-  "correct": 0
-},
-{
-  "id": 12,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Teisme neprisiekia:",
-  "options": [
-    "Vertėjas.",
-    "Liudytojas.",
-    "Ekspertas.",
-    "Prisiekusysis."
-  ],
-  "correct": 0
-},
-{
-  "id": 13,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kokie dar proceso dalyviai turėtų dalyvauti teisiamajame posėdyje? Kokiu pagrindu?",
-  "options": [
-    "Gynėjas ir vertėjas. Gynėjas – nes kaltinamasis nepilnametis ir suimtas, vertėjas – nes kaltinamasis Lenkijos pilietis.",
-    "Tik vertėjas, nes kaltinamasis nepilnametis.",
-    "Tik gynėjas, nes kaltinamasis yra užsienietis.",
-    "Ekspertas ir liudytojas, nes kaltinamasis suimtas."
-  ],
-  "correct": 0
-},
-{
-  "id": 14,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Apeliacinis skundas dėl neįsiteisėjusio teismo nuosprendžio paduodamas:",
-  "options": [
-    "Per 20 dienų nuo nuosprendžio paskelbimo dienos.",
-    "Per 7 dienas nuo nuosprendžio paskelbimo.",
-    "Per 30 dienų nuo nuosprendžio įsiteisėjimo.",
-    "Per 14 dienų nuo apkaltinamojo akto gavimo."
-  ],
-  "correct": 0
-},
-{
-  "id": 15,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Pagal Lietuvos Respublikos baudžiamojo proceso kodeksą įtariamajam procesinės prievartos priemonės:",
-  "options": [
-    "Turi būti taikomos tik tais atvejais, kai be jų negalima pasiekti reikiamų proceso tikslų.",
-    "Turi būti taikomos kiekvienam įtariamajam.",
-    "Gali būti taikomos tik gavus nukentėjusiojo sutikimą.",
-    "Taikomos tik teismo nuosprendžiu."
-  ],
-  "correct": 0
-},
-{
-  "id": 16,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Patikslinamieji veiksmai:",
-  "options": [
-    "Atliekami per 10 kalendorinių dienų. Patikslinimo veiksmai yra galimi tokie, kurie nesusiję su procesinėmis prievartos priemonėmis.",
-    "Atliekami tik per 30 dienų ir taikant procesinę prievartą.",
-    "Gali būti atliekami neribotą laiką.",
-    "Atliekami tik teismo sprendimu."
-  ],
-  "correct": 0
-},
-{
-  "id": 17,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kokie yra ikiteisminio tyrimo terminai?",
-  "options": [
-    "Dėl baudžiamojo nusižengimo – per tris mėnesius; dėl nesunkių, apysunkių ir neatsargių nusikaltimų – per šešis mėnesius; dėl sunkių ir labai sunkių nusikaltimų – per devynis mėnesius.",
-    "Visais atvejais ikiteisminis tyrimas atliekamas per vieną mėnesį.",
-    "Dėl sunkių nusikaltimų tyrimas atliekamas per dvejus metus.",
-    "Ikiteisminio tyrimo terminai nėra nustatyti."
-  ],
-  "correct": 0
-},
-{
-  "id": 18,
-  "category": "Baudžiamojo proceso teisė",
-  "question": "Kokie yra parodymų patikrinimo veiksmai ikiteisminio tyrimo metu?",
-  "options": [
-    "Parodymas atpažinti, parodymų patikrinimas vietoje, eksperimentas.",
-    "Krata, poėmis ir ekspertizė.",
-    "Apklausa, sulaikymas ir suėmimas.",
-    "Teismo posėdis, liudytojo apklausa ir akistata."
-  ],
-  "correct": 0
-}
+    "id": 1,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Kas yra ikiteisminio tyrimo subjektai?",
+    "options": [
+      "Ikiteisminio tyrimo pareigūnai, prokuroras, ikiteisminio tyrimo teisėjas.",
+      "Prokuroras, ikiteisminio tyrimo pareigūnai, gynėjas.",
+      "Prokuroras, ikiteisminio tyrimo teisėjas, kaltinamasis.",
+      "Ikiteisminio tyrimo pareigūnai, prokuroras, nukentėjusysis."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 2,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Kokie yra ikiteisminio tyrimo terminai?",
+    "options": [
+      "Dėl baudžiamojo nusižengimo – per tris mėnesius; dėl nesunkių, apysunkių ir neatsargių nusikaltimų – per šešis mėnesius; dėl sunkių ir labai sunkių nusikaltimų – per devynis mėnesius.",
+      "Visais atvejais ikiteisminis tyrimas atliekamas per vieną mėnesį.",
+      "Dėl sunkių nusikaltimų tyrimas atliekamas per dvejus metus.",
+      "Ikiteisminio tyrimo terminai nėra nustatyti."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 3,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Kokie yra suėmimo skyrimo pagrindai?",
+    "options": [
+      "Pagrįstas manymas, kad įtariamasis bėgs (slėpsis) nuo ikiteisminio tyrimo pareigūnų, prokuroro ar teismo; trukdys procesui; darys BPK 122 straipsnio 4 dalyje nurodytus naujus nusikaltimus.",
+      "Pagrįstas manymas, kad įtariamasis bėgs; ankstesni teistumai ir bloga reputacija.",
+      "Įtariamojo atsisakymas duoti parodymus ir sunkaus nusikaltimo padarymas.",
+      "Nukentėjusiojo prašymas, sunkus nusikaltimas ir ankstesnis teistumas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 4,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Kokie yra parodymų patikrinimo veiksmai ikiteisminio tyrimo metu?",
+    "options": [
+      "Parodymas atpažinti, parodymų patikrinimas vietoje, eksperimentas.",
+      "Krata, poėmis ir ekspertizė.",
+      "Apklausa, sulaikymas ir suėmimas.",
+      "Teismo posėdis, liudytojo apklausa ir akistata."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 5,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Kokie yra būtino gynėjo dalyvavimo ikiteisminio tyrimo metu atvejai?",
+    "options": [
+      "Kai įtariamasis yra nepilnametis; kai įtariamasis dėl fizinių ar psichinių trūkumų negali pasinaudoti savo teise į gynybą; kai įtariamasis nemoka proceso kalbos; kai yra įtariamųjų gynybos interesų prieštaravimų, jeigu bent vienas iš jų turi gynėją; tiriant bylas dėl nusikaltimų, už kuriuos gali būti skiriamas laisvės atėmimas iki gyvos galvos; kai įtariamasis yra suimtas; kai sprendžiama dėl asmens išdavimo arba perdavimo Tarptautiniam baudžiamajam teismui ar pagal Europos arešto orderį.",
+      "Kai įtariamasis yra nepilnametis arba suimtas.",
+      "Kai įtariamasis neturi lėšų advokato honorarui ir prašo paskirti gynėją.",
+      "Kai bylos nagrinėjimas susijęs su valstybės paslaptimis arba įtariamasis yra pareigūnas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 6,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Paskutiniojo žodžio metu kaltinamajam:",
+    "options": [
+      "Klausimai neužduodami.",
+      "Klausimus užduoda tik prokuroras.",
+      "Klausimus gali užduoti visi proceso dalyviai.",
+      "Kaltinamasis privalo atsakyti į teismo klausimus."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 7,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Advokato padėjėjas negali būti gynėju:",
+    "options": [
+      "Nagrinėjant teisme bylą dėl sunkaus ar labai sunkaus nusikaltimo.",
+      "Civilinėse bylose dėl turto padalijimo.",
+      "Administracinių nusižengimų bylose.",
+      "Kai kaltinamasis yra pilnametis."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 8,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Prokurorą į pareigas skiria:",
+    "options": [
+      "Generalinis prokuroras.",
+      "Lietuvos Respublikos Prezidentas.",
+      "Teisingumo ministras.",
+      "Seimo Pirmininkas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 9,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Specialiųjų tyrimų tarnybai vadovauja:",
+    "options": [
+      "Direktorius.",
+      "Generalinis komisaras.",
+      "Prokuroras.",
+      "Valdybos pirmininkas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 10,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Pagal bendrą taisyklę nušalinimas teisme turi būti pareikštas ir motyvuotas iki įrodymų tyrimo teisme pradžios. Vėliau pareikšti nušalinimą:",
+    "options": [
+      "Leidžiama tik tais atvejais, kai nušalinimą pareiškiantis asmuo nušalinimo pagrindą sužino pradėjus įrodymų tyrimą.",
+      "Leidžiama bet kuriuo bylos nagrinėjimo metu be paaiškinimo.",
+      "Negalima jokiais atvejais.",
+      "Leidžiama tik gavus prokuroro sutikimą."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 11,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Nagrinėti bylą, kai nedalyvauja kaltinamasis:",
+    "options": [
+      "Leidžiama tik tuo atveju, jeigu kaltinamasis yra ne Lietuvos Respublikos teritorijoje ir vengia atvykti į teismą.",
+      "Leidžiama visais atvejais, jei kaltinamasis turi advokatą.",
+      "Negalima jokiais atvejais.",
+      "Leidžiama tik civilinėse bylose."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 12,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Teisme neprisiekia:",
+    "options": [
+      "Vertėjas.",
+      "Liudytojas.",
+      "Ekspertas.",
+      "Prisiekusysis."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 13,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Kokie dar proceso dalyviai turėtų dalyvauti teisiamajame posėdyje? Kokiu pagrindu?",
+    "options": [
+      "Gynėjas ir vertėjas. Gynėjas – nes kaltinamasis nepilnametis ir suimtas, vertėjas – nes kaltinamasis Lenkijos pilietis.",
+      "Tik vertėjas, nes kaltinamasis nepilnametis.",
+      "Tik gynėjas, nes kaltinamasis yra užsienietis.",
+      "Ekspertas ir liudytojas, nes kaltinamasis suimtas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 14,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Apeliacinis skundas dėl neįsiteisėjusio teismo nuosprendžio paduodamas:",
+    "options": [
+      "Per 20 dienų nuo nuosprendžio paskelbimo dienos.",
+      "Per 7 dienas nuo nuosprendžio paskelbimo.",
+      "Per 30 dienų nuo nuosprendžio įsiteisėjimo.",
+      "Per 14 dienų nuo apkaltinamojo akto gavimo."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 15,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Pagal Lietuvos Respublikos baudžiamojo proceso kodeksą įtariamajam procesinės prievartos priemonės:",
+    "options": [
+      "Turi būti taikomos tik tais atvejais, kai be jų negalima pasiekti reikiamų proceso tikslų.",
+      "Turi būti taikomos kiekvienam įtariamajam.",
+      "Gali būti taikomos tik gavus nukentėjusiojo sutikimą.",
+      "Taikomos tik teismo nuosprendžiu."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 16,
+    "category": "Baudžiamojo proceso teisė",
+    "question": "Patikslinamieji veiksmai:",
+    "options": [
+      "Atliekami per 10 kalendorinių dienų. Patikslinimo veiksmai yra galimi tokie, kurie nesusiję su procesinėmis prievartos priemonėmis.",
+      "Atliekami tik per 30 dienų ir taikant procesinę prievartą.",
+      "Gali būti atliekami neribotą laiką.",
+      "Atliekami tik teismo sprendimu."
+    ],
+    "correct": 0
+  }
 ]

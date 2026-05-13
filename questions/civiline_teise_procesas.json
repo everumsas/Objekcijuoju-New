@@ -1,686 +1,650 @@
 [
   {
-  "id": 1,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Seniausia civilinio proceso forma Romoje buvo:",
-  "options": [
-    "Legisakcioninis procesas.",
-    "Formuliarinis procesas.",
-    "Ekstraordinarinis procesas.",
-    "Pretorinis procesas."
-  ],
-  "correct": 0
-},
-{
-  "id": 2,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Juridinio asmens pirminiai požymiai:",
-  "options": [
-    "Organizacinis vientisumas, civilinis teisnumas ir civilinis procesinis teisnumas.",
-    "Pelno siekimas ir licencija.",
-    "Turto registracija ir steigėjo pilietybė.",
-    "Valstybės kontrolė ir mokestinė registracija."
-  ],
-  "correct": 0
-},
-{
-  "id": 3,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Juridinio asmens dalyvių turimos teisės skirstomos į:",
-  "options": [
-    "Neturtines ir turtines.",
-    "Viešąsias ir privačiąsias.",
-    "Procesines ir administracines.",
-    "Civilines ir baudžiamąsias."
-  ],
-  "correct": 0
-},
-{
-  "id": 4,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Pagal bendrąją teismingumo taisyklę, ieškinys pareiškiamas teismui pagal:",
-  "options": [
-    "Atsakovo gyvenamąją vietą arba buveinės vietą.",
-    "Ieškovo gyvenamąją vietą.",
-    "Ginčo turto buvimo vietą.",
-    "Teismo pasirinkimą."
-  ],
-  "correct": 0
-},
-{
-  "id": 5,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Bylas pirmąja instancija Lietuvoje nagrinėja:",
-  "options": [
-    "Apylinkės ir apygardos teismai.",
-    "Tik apylinkės teismai.",
-    "Tik apygardos teismai.",
-    "Apeliacinis teismas ir LAT."
-  ],
-  "correct": 0
-},
-{
-  "id": 6,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Tretieji asmenys civilinėje byloje gali būti:",
-  "options": [
-    "Pareiškiantys arba nepareiškiantys savarankiškų reikalavimų.",
-    "Tik pareiškiantys savarankiškus reikalavimus.",
-    "Tik nepareiškiantys savarankiškų reikalavimų.",
-    "Tik proceso stebėtojai."
-  ],
-  "correct": 0
-},
-{
-  "id": 7,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Apylinkės teismo priimtas sprendimas apeliacine tvarka gali būti skundžiamas:",
-  "options": [
-    "Apygardos teismui.",
-    "Lietuvos apeliaciniam teismui.",
-    "Lietuvos Aukščiausiajam Teismui.",
-    "Tam pačiam apylinkės teismui."
-  ],
-  "correct": 0
-},
-{
-  "id": 8,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kasacine tvarka bylas Lietuvoje nagrinėja:",
-  "options": [
-    "Lietuvos Aukščiausiasis Teismas.",
-    "Lietuvos apeliacinis teismas.",
-    "Apygardos teismai.",
-    "Konstitucinis Teismas."
-  ],
-  "correct": 0
-},
-{
-  "id": 9,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Atskirasis skundas dėl pirmosios instancijos teismo nutarties gali būti paduodamas:",
-  "options": [
-    "Per 7 dienas.",
-    "Per 14 dienų.",
-    "Per 20 dienų.",
-    "Per 30 dienų."
-  ],
-  "correct": 0
-},
-{
-  "id": 10,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Liudytojas civilinėje byloje:",
-  "options": [
-    "Nelaikomas byloje dalyvaujančiu asmeniu.",
-    "Laikomas ieškovu.",
-    "Laikomas trečiuoju asmeniu.",
-    "Visada laikomas byloje dalyvaujančiu asmeniu."
-  ],
-  "correct": 0
-},
-{
-  "id": 11,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Civilinio proceso teisė nereglamentuoja:",
-  "options": [
-    "Mokestinių ginčų nagrinėjimo tvarkos.",
-    "Civilinių bylų nagrinėjimo tvarkos.",
-    "Apeliacinio skundo padavimo tvarkos.",
-    "Byloje dalyvaujančių asmenų procesinių teisių."
-  ],
-  "correct": 0
-},
-{
-  "id": 12,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kaip vadinamas būsto įkeitimas?",
-  "options": [
-    "Hipoteka.",
-    "Užstatas.",
-    "Laidavimas.",
-    "Servitutas."
-  ],
-  "correct": 0
-},
-{
-  "id": 13,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Paskolos sutartis pripažįstama sudaryta:",
-  "options": [
-    "Nuo pinigų ar daiktų perdavimo momento.",
-    "Nuo žodinio susitarimo momento.",
-    "Nuo notarinio patvirtinimo dienos.",
-    "Nuo registracijos valstybės registre."
-  ],
-  "correct": 0
-},
-{
-  "id": 14,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Gyvenamojo būsto nuomos sutarties dalyku gali būti:",
-  "options": [
-    "Tik tinkamas gyventi gyvenamasis namas ar jo dalis, atskiras butas arba izoliuota gyvenamoji patalpa iš vieno ar kelių kambarių ir su ja susijusių pagalbinių patalpų.",
-    "Bet kokios paskirties komercinės patalpos.",
-    "Tik individualus gyvenamasis namas.",
-    "Tik valstybės nuosavybėje esantis būstas."
-  ],
-  "correct": 0
-},
-{
-  "id": 15,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kai nagrinėjant civilinę bylą teismo posėdyje dėl techninių kliūčių nepavyksta garso įrašu užfiksuoti teismo posėdžio ar jo dalies, bylą nagrinėjantis teismas:",
-  "options": [
-    "Šalies prašymu arba savo iniciatyva teismas priima nutartį pakartoti procesinį veiksmą, kurio nepavyko garso įrašu užfiksuoti.",
-    "Nutraukia bylą ir pradeda ją nagrinėti iš naujo kitą dieną.",
-    "Priima sprendimą be garso įrašo.",
-    "Perduoda bylą aukštesnės instancijos teismui."
-  ],
-  "correct": 0
-},
-{
-  "id": 16,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Juridinio asmens dalyvių turtinės teisės skirstomos į:",
-  "options": [
-    "Neturtines ir turtines.",
-    "Viešąsias ir privačiąsias.",
-    "Administracines ir baudžiamąsias.",
-    "Materialines ir procesines."
-  ],
-  "correct": 0
-},
-{
-  "id": 17,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Pagal bendrąją teismingumo taisyklę, ieškinys pareiškiamas teismui pagal:",
-  "options": [
-    "Atsakovo gyvenamąją vietą arba buveinės vietą.",
-    "Ieškovo gyvenamąją vietą.",
-    "Teismo pasirinkimą.",
-    "Savivaldybės teritoriją, kurioje kilo ginčas."
-  ],
-  "correct": 0
-},
-{
-  "id": 18,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokios yra sandorių formos?",
-  "options": [
-    "Žodinė, rašytinė ir notarinė.",
-    "Tik žodinė ir rašytinė.",
-    "Tik notarinė.",
-    "Žodinė ir teisminė."
-  ],
-  "correct": 0
-},
-{
-  "id": 19,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokiai sutarčiai privaloma notarinė forma?",
-  "options": [
-    "Vedybų sutarčiai.",
-    "Darbo sutarčiai.",
-    "Nuomos sutarčiai.",
-    "Paskolos sutarčiai."
-  ],
-  "correct": 0
-},
-{
-  "id": 20,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kada sandoris saisto šalis?",
-  "options": [
-    "Kai yra subjektai, objektas ir turinys.",
-    "Kai sandoris sudarytas žodžiu.",
-    "Kai sandorį patvirtina teismas.",
-    "Kai dalyvauja liudytojai."
-  ],
-  "correct": 0
-},
-{
-  "id": 21,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra niekiniai sandoriai?",
-  "options": [
-    "Sandoriai, kurie prieštarauja įstatymui, viešajai tvarkai ar gerai moralei.",
-    "Sandoriai, sudaryti žodine forma.",
-    "Sandoriai tarp juridinių asmenų.",
-    "Sandoriai, kurie visada galioja."
-  ],
-  "correct": 0
-},
-{
-  "id": 22,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Nuo kada negalioja niekiniai sandoriai?",
-  "options": [
-    "Nuo sudarymo momento.",
-    "Nuo teismo sprendimo.",
-    "Po vienerių metų.",
-    "Nuo registracijos dienos."
-  ],
-  "correct": 0
-},
-{
-  "id": 23,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra nuginčijami sandoriai?",
-  "options": [
-    "Sandoriai, kurie galioja tol, kol teismas jų nepripažįsta negaliojančiais.",
-    "Sandoriai, kurie negalioja savaime.",
-    "Sandoriai, kuriems nereikia šalių sutikimo.",
-    "Sandoriai, sudaryti notarine forma."
-  ],
-  "correct": 0
-},
-{
-  "id": 24,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Dėl ko sandoris gali būti nuginčijamas?",
-  "options": [
-    "Dėl suklydimo, apgaulės, ekonominio spaudimo ar grasinimo.",
-    "Tik dėl pavėluoto pasirašymo.",
-    "Tik dėl žodinės formos.",
-    "Tik dėl registracijos nebuvimo."
-  ],
-  "correct": 0
-},
-{
-  "id": 25,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Koks pagrindinis skirtumas tarp niekinio ir nuginčijamo sandorio?",
-  "options": [
-    "Niekinis negalioja savaime, o nuginčijamam reikia teismo sprendimo.",
-    "Niekinis sudaromas žodžiu, o nuginčijamas raštu.",
-    "Niekinis galioja ilgiau nei nuginčijamas.",
-    "Skirtumo nėra."
-  ],
-  "correct": 0
-},
-{
-  "id": 26,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokios yra nuosavybės rūšys?",
-  "options": [
-    "Asmeninė ir bendroji.",
-    "Kilnojamoji ir nekilnojamoji.",
-    "Privati ir valstybinė.",
-    "Dalomoji ir nedalomoji."
-  ],
-  "correct": 0
-},
-{
-  "id": 27,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokios yra bendrosios nuosavybės rūšys?",
-  "options": [
-    "Bendroji dalinė ir bendroji jungtinė.",
-    "Kilnojamoji ir nekilnojamoji.",
-    "Asmeninė ir viešoji.",
-    "Registruota ir neregistruota."
-  ],
-  "correct": 0
-},
-{
-  "id": 28,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokios yra daiktų rūšys?",
-  "options": [
-    "Kilnojamieji, nekilnojamieji, dalūs ir nedalūs, suvartojamieji ir nesunaudojamieji.",
-    "Tik kilnojamieji ir nekilnojamieji.",
-    "Tik dalūs ir nedalūs.",
-    "Tik suvartojamieji."
-  ],
-  "correct": 0
-},
-{
-  "id": 29,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra nekilnojamas daiktas?",
-  "options": [
-    "Daiktas, kurio negalima perkelti nepakeitus paskirties arba nesumažinus vertės.",
-    "Bet kuris registruotas daiktas.",
-    "Daiktas, kuris priklauso valstybei.",
-    "Daiktas, kuris yra nedalus."
-  ],
-  "correct": 0
-},
-{
-  "id": 30,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Ką galima nustatyti iš nekilnojamojo turto registro išrašo?",
-  "options": [
-    "Savininką, nuosavybės rūšį, areštus, hipoteką ir unikalų numerį.",
-    "Tik savininką.",
-    "Tik hipoteką.",
-    "Tik turto adresą."
-  ],
-  "correct": 0
-},
-{
-  "id": 31,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokia nuosavybė vadinama bendrąja daline?",
-  "options": [
-    "Kai kiekvienas savininkas turi nustatytą dalį nuosavybėje.",
-    "Kai nuosavybė priklauso tik sutuoktiniams.",
-    "Kai turtas priklauso valstybei.",
-    "Kai nuosavybė nėra registruota."
-  ],
-  "correct": 0
-},
-{
-  "id": 32,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokia nuosavybė vadinama bendrąja jungtine?",
-  "options": [
-    "Kai savininkų dalys nėra nustatytos.",
-    "Kai nuosavybė priklauso vienam asmeniui.",
-    "Kai turtas yra nekilnojamasis.",
-    "Kai turtas yra padalintas dalimis."
-  ],
-  "correct": 0
-},
-{
-  "id": 33,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra hipoteka?",
-  "options": [
-    "Nekilnojamojo turto įkeitimas.",
-    "Nuosavybės perleidimas.",
-    "Turto areštas.",
-    "Turto registravimas."
-  ],
-  "correct": 0
-},
-{
-  "id": 34,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra prievolė?",
-  "options": [
-    "Teisinis santykis, kai skolininkas turi atlikti veiksmą, o kreditorius turi teisę reikalauti.",
-    "Tik skolos grąžinimas.",
-    "Administracinė atsakomybė už žalą.",
-    "Sandorio forma."
-  ],
-  "correct": 0
-},
-{
-  "id": 35,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokie yra prievolės elementai?",
-  "options": [
-    "Subjektai, dalykas ir turinys.",
-    "Tik subjektai ir objektas.",
-    "Hipotezė, dispozicija ir sankcija.",
-    "Kreditorius ir teismas."
-  ],
-  "correct": 0
-},
-{
-  "id": 36,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokios yra civilinės atsakomybės sąlygos?",
-  "options": [
-    "Žala, neteisėti veiksmai, priežastinis ryšys ir kaltė.",
-    "Tik žala ir kaltė.",
-    "Tik neteisėti veiksmai.",
-    "Žala ir administracinė nuobauda."
-  ],
-  "correct": 0
-},
-{
-  "id": 37,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kaip civilinėje teisėje vertinama kaltė?",
-  "options": [
-    "Kaltė preziumuojama.",
-    "Kaltė visada turi būti įrodyta nukentėjusiojo.",
-    "Kaltė neturi reikšmės.",
-    "Kaltė nustatoma tik teismo sprendimu."
-  ],
-  "correct": 0
-},
-{
-  "id": 38,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Koks yra civilinės atsakomybės tikslas?",
-  "options": [
-    "Kompensuoti žalą.",
-    "Nubausti pažeidėją.",
-    "Skirti administracinę nuobaudą.",
-    "Apriboti asmens veiksnumą."
-  ],
-  "correct": 0
-},
-{
-  "id": 39,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Koks yra pagrindinis civilinių teisių gynimo būdas?",
-  "options": [
-    "Kreipimasis į teismą su ieškiniu.",
-    "Skundas policijai.",
-    "Administracinio akto priėmimas.",
-    "Kreipimasis į savivaldybę."
-  ],
-  "correct": 0
-},
-{
-  "id": 40,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra juridinis asmuo?",
-  "options": [
-    "Organizacija, galinti turėti teises, pareigas ir būti civilinių santykių subjektu.",
-    "Tik valstybės institucija.",
-    "Bet kuris pilnametis fizinis asmuo.",
-    "Tik pelno siekianti įmonė."
-  ],
-  "correct": 0
-},
-{
-  "id": 41,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra ieškinio senatis?",
-  "options": [
-    "Terminas kreiptis į teismą pažeistai teisei ginti.",
-    "Laikas pateikti administracinį skundą.",
-    "Terminas sudaryti sandorį.",
-    "Teismo sprendimo vykdymo laikas."
-  ],
-  "correct": 0
-},
-{
-  "id": 42,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokia gali būti ieškinio senaties pasekmė?",
-  "options": [
-    "Ieškinys gali būti atmestas, jei kita šalis prašo taikyti ieškinio senatį.",
-    "Byla automatiškai nutraukiama.",
-    "Asmuo netenka veiksnumo.",
-    "Skiriama administracinė nuobauda."
-  ],
-  "correct": 0
-},
-{
-  "id": 43,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Koks santykis taikomas tarp Civilinio kodekso ir specialių įstatymų?",
-  "options": [
-    "Pirmiausia taikomas specialus įstatymas, o jei nėra reguliavimo – Civilinis kodeksas.",
-    "Visada taikomas tik Civilinis kodeksas.",
-    "Visada taikomi tik specialūs įstatymai.",
-    "Taikomas tas įstatymas, kuris priimtas vėliau."
-  ],
-  "correct": 0
-},
-{
-  "id": 44,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas priskiriama bylinėjimosi išlaidoms?",
-  "options": [
-    "Žyminis mokestis, išlaidos advokatui, ekspertizė, vertimas ir kt.",
-    "Tik žyminis mokestis.",
-    "Tik advokato išlaidos.",
-    "Tik teismo skirtos baudos."
-  ],
-  "correct": 0
-},
-{
-  "id": 45,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas dažniausiai apmoka bylinėjimosi išlaidas?",
-  "options": [
-    "Pralaimėjusi šalis.",
-    "Teismas.",
-    "Valstybė.",
-    "Abi šalys po lygiai."
-  ],
-  "correct": 0
-},
-{
-  "id": 46,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kada gali būti priimtas sprendimas už akių?",
-  "options": [
-    "Kai šalis neatvyksta arba nepateikia atsiliepimo.",
-    "Kai abi šalys sutinka.",
-    "Kai byla nagrinėjama apeliacine tvarka.",
-    "Kai byla susijusi su administraciniu nusižengimu."
-  ],
-  "correct": 0
-},
-{
-  "id": 47,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Ar sprendimą už akių galima skųsti?",
-  "options": [
-    "Taip.",
-    "Ne.",
-    "Tik išimtiniais atvejais.",
-    "Tik Lietuvos Aukščiausiajam Teismui."
-  ],
-  "correct": 0
-},
-{
-  "id": 48,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokios yra pagrindinės teismo proceso stadijos?",
-  "options": [
-    "Bylos iškėlimas, pasirengimas, teisminis nagrinėjimas, apeliacija, kasacija, vykdymo procesas.",
-    "Tik teisminis nagrinėjimas ir kasacija.",
-    "Ikiteisminis tyrimas ir nuosprendžio vykdymas.",
-    "Apklausa ir ekspertizė."
-  ],
-  "correct": 0
-},
-{
-  "id": 49,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas turi įrodyti aplinkybes, kuriomis remiasi byloje?",
-  "options": [
-    "Šalys.",
-    "Tik teismas.",
-    "Tik atsakovas.",
-    "Tik advokatas."
-  ],
-  "correct": 0
-},
-{
-  "id": 50,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokios yra įrodinėjimo priemonės civiliniame procese?",
-  "options": [
-    "Dokumentai, liudytojai, ekspertai, vaizdo įrašai ir kt.",
-    "Tik dokumentai.",
-    "Tik liudytojai.",
-    "Tik ekspertizės aktai."
-  ],
-  "correct": 0
-},
-{
-  "id": 51,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas gali būti liudytoju?",
-  "options": [
-    "Asmuo, žinantis bylai svarbias aplinkybes.",
-    "Tik advokatas.",
-    "Tik proceso šalys.",
-    "Tik valstybės pareigūnas."
-  ],
-  "correct": 0
-},
-{
-  "id": 52,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokia yra liudytojo reikšmė byloje?",
-  "options": [
-    "Padeda nustatyti faktines aplinkybes.",
-    "Priima sprendimą byloje.",
-    "Atstovauja šalims.",
-    "Skiria nuobaudas."
-  ],
-  "correct": 0
-},
-{
-  "id": 53,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Ką reiškia bylos nutraukimas pagal CPK 293 straipsnį?",
-  "options": [
-    "Byla užbaigiama galutinai ir pakartotinai kreiptis dažniausiai negalima.",
-    "Byla sustabdoma laikinai.",
-    "Byla perduodama kitam teismui.",
-    "Byla paliekama nenagrinėta."
-  ],
-  "correct": 0
-},
-{
-  "id": 54,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Ką reiškia pareiškimo palikimas nenagrinėto pagal CPK 296 straipsnį?",
-  "options": [
-    "Byla neišnagrinėjama, tačiau trūkumus pašalinus galima kreiptis iš naujo.",
-    "Byla užbaigiama galutinai.",
-    "Ieškinys automatiškai patenkinamas.",
-    "Byla perduodama prokuratūrai."
-  ],
-  "correct": 0
-},
-{
-  "id": 55,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas yra proceso šalys civilinėje byloje?",
-  "options": [
-    "Ieškovas ir atsakovas.",
-    "Teisėjas ir prokuroras.",
-    "Liudytojas ir ekspertas.",
-    "Advokatas ir antstolis."
-  ],
-  "correct": 0
-},
-{
-  "id": 56,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kokie gali būti tretieji asmenys civiliniame procese?",
-  "options": [
-    "Su savarankiškais reikalavimais ir be savarankiškų reikalavimų.",
-    "Tik su savarankiškais reikalavimais.",
-    "Tik be savarankiškų reikalavimų.",
-    "Tik valstybės institucijos."
-  ],
-  "correct": 0
-},
-{
-  "id": 57,
-  "category": "Civilinė teisė ir procesas",
-  "question": "Kas gali atstovauti civiliniame procese?",
-  "options": [
-    "Advokatai, tėvai nepilnamečiams, juridinio asmens vadovas ir atstovas pagal pavedimą.",
-    "Tik advokatai.",
-    "Tik proceso šalys.",
-    "Tik valstybės pareigūnai."
-  ],
-  "correct": 0
-}
+    "id": 1,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Seniausia civilinio proceso forma Romoje buvo:",
+    "options": [
+      "Legisakcioninis procesas.",
+      "Formuliarinis procesas.",
+      "Ekstraordinarinis procesas.",
+      "Pretorinis procesas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 2,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Juridinio asmens pirminiai požymiai:",
+    "options": [
+      "Organizacinis vientisumas, civilinis teisnumas ir civilinis procesinis teisnumas.",
+      "Pelno siekimas ir licencija.",
+      "Turto registracija ir steigėjo pilietybė.",
+      "Valstybės kontrolė ir mokestinė registracija."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 3,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Juridinio asmens dalyvių turimos teisės skirstomos į:",
+    "options": [
+      "Neturtines ir turtines.",
+      "Viešąsias ir privačiąsias.",
+      "Procesines ir administracines.",
+      "Civilines ir baudžiamąsias."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 4,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Pagal bendrąją teismingumo taisyklę, ieškinys pareiškiamas teismui pagal:",
+    "options": [
+      "Atsakovo gyvenamąją vietą arba buveinės vietą.",
+      "Ieškovo gyvenamąją vietą.",
+      "Ginčo turto buvimo vietą.",
+      "Teismo pasirinkimą."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 5,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Bylas pirmąja instancija Lietuvoje nagrinėja:",
+    "options": [
+      "Apylinkės ir apygardos teismai.",
+      "Tik apylinkės teismai.",
+      "Tik apygardos teismai.",
+      "Apeliacinis teismas ir LAT."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 6,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Tretieji asmenys civilinėje byloje gali būti:",
+    "options": [
+      "Pareiškiantys arba nepareiškiantys savarankiškų reikalavimų.",
+      "Tik pareiškiantys savarankiškus reikalavimus.",
+      "Tik nepareiškiantys savarankiškų reikalavimų.",
+      "Tik valstybės institucijos arba prokuroras."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 7,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Apylinkės teismo priimtas sprendimas apeliacine tvarka gali būti skundžiamas:",
+    "options": [
+      "Apygardos teismui.",
+      "Lietuvos apeliaciniam teismui.",
+      "Lietuvos Aukščiausiajam Teismui.",
+      "Tam pačiam apylinkės teismui."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 8,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kasacine tvarka bylas Lietuvoje nagrinėja:",
+    "options": [
+      "Lietuvos Aukščiausiasis Teismas.",
+      "Lietuvos apeliacinis teismas.",
+      "Apygardos teismai.",
+      "Konstitucinis Teismas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 9,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Atskirasis skundas dėl pirmosios instancijos teismo nutarties gali būti paduodamas:",
+    "options": [
+      "Per 7 dienas.",
+      "Per 14 dienų.",
+      "Per 20 dienų.",
+      "Per 30 dienų."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 10,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Liudytojas civilinėje byloje:",
+    "options": [
+      "Nelaikomas byloje dalyvaujančiu asmeniu.",
+      "Laikomas ieškovu.",
+      "Laikomas trečiuoju asmeniu.",
+      "Visada laikomas byloje dalyvaujančiu asmeniu."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 11,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Civilinio proceso teisė nereglamentuoja:",
+    "options": [
+      "Mokestinių ginčų nagrinėjimo tvarkos.",
+      "Civilinių bylų nagrinėjimo tvarkos.",
+      "Apeliacinio skundo padavimo tvarkos.",
+      "Byloje dalyvaujančių asmenų procesinių teisių."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 12,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kaip vadinamas būsto įkeitimas?",
+    "options": [
+      "Hipoteka.",
+      "Užstatas.",
+      "Laidavimas.",
+      "Servitutas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 13,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Paskolos sutartis pripažįstama sudaryta:",
+    "options": [
+      "Nuo pinigų ar daiktų perdavimo momento.",
+      "Nuo žodinio susitarimo momento.",
+      "Nuo notarinio patvirtinimo dienos.",
+      "Nuo registracijos valstybės registre."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 14,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Gyvenamojo būsto nuomos sutarties dalyku gali būti:",
+    "options": [
+      "Tik tinkamas gyventi gyvenamasis namas ar jo dalis, atskiras butas arba izoliuota gyvenamoji patalpa iš vieno ar kelių kambarių ir su ja susijusių pagalbinių patalpų.",
+      "Bet kokios paskirties komercinės patalpos.",
+      "Tik individualus gyvenamasis namas.",
+      "Tik valstybės nuosavybėje esantis būstas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 15,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kai nagrinėjant civilinę bylą teismo posėdyje dėl techninių kliūčių nepavyksta garso įrašu užfiksuoti teismo posėdžio ar jo dalies, bylą nagrinėjantis teismas:",
+    "options": [
+      "Šalies prašymu arba savo iniciatyva teismas priima nutartį pakartoti procesinį veiksmą, kurio nepavyko garso įrašu užfiksuoti.",
+      "Nutraukia bylą ir pradeda ją nagrinėti iš naujo kitą dieną.",
+      "Priima sprendimą be garso įrašo.",
+      "Perduoda bylą aukštesnės instancijos teismui."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 16,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokios yra sandorių formos?",
+    "options": [
+      "Žodinė, rašytinė ir notarinė.",
+      "Tik žodinė ir rašytinė.",
+      "Tik notarinė.",
+      "Žodinė ir teisminė."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 17,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokiai sutarčiai privaloma notarinė forma?",
+    "options": [
+      "Vedybų sutarčiai.",
+      "Darbo sutarčiai.",
+      "Nuomos sutarčiai.",
+      "Paskolos sutarčiai."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 18,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kada sandoris saisto šalis?",
+    "options": [
+      "Kai yra subjektai, objektas ir turinys.",
+      "Kai viena šalis apie tai praneša kitai raštu.",
+      "Kai sandoris notariškai patvirtintas.",
+      "Nuo registracijos valstybės registre momento."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 19,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra niekiniai sandoriai?",
+    "options": [
+      "Sandoriai, kurie prieštarauja įstatymui, viešajai tvarkai ar gerai moralei.",
+      "Sandoriai, sudaryti žodine forma.",
+      "Sandoriai tarp juridinių asmenų.",
+      "Sandoriai, kurie visada galioja."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 20,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Nuo kada negalioja niekiniai sandoriai?",
+    "options": [
+      "Nuo sudarymo momento.",
+      "Nuo teismo sprendimo.",
+      "Po vienerių metų.",
+      "Nuo registracijos dienos."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 21,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra nuginčijami sandoriai?",
+    "options": [
+      "Sandoriai, kurie galioja tol, kol teismas jų nepripažįsta negaliojančiais.",
+      "Sandoriai, kurie negalioja savaime.",
+      "Sandoriai, kuriems nereikia šalių sutikimo.",
+      "Sandoriai, sudaryti notarine forma."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 22,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Dėl ko sandoris gali būti nuginčijamas?",
+    "options": [
+      "Dėl suklydimo, apgaulės, ekonominio spaudimo ar grasinimo.",
+      "Tik dėl pavėluoto pasirašymo.",
+      "Tik dėl žodinės formos.",
+      "Tik dėl registracijos nebuvimo."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 23,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Koks pagrindinis skirtumas tarp niekinio ir nuginčijamo sandorio?",
+    "options": [
+      "Niekinis negalioja savaime, o nuginčijamam reikia teismo sprendimo.",
+      "Niekinis sudaromas žodžiu, o nuginčijamas raštu.",
+      "Niekinis galioja ilgiau nei nuginčijamas.",
+      "Skirtumo nėra."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 24,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokios yra nuosavybės rūšys?",
+    "options": [
+      "Asmeninė ir bendroji.",
+      "Kilnojamoji ir nekilnojamoji.",
+      "Privati ir valstybinė.",
+      "Dalomoji ir nedalomoji."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 25,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokios yra bendrosios nuosavybės rūšys?",
+    "options": [
+      "Bendroji dalinė ir bendroji jungtinė.",
+      "Kilnojamoji ir nekilnojamoji.",
+      "Asmeninė ir viešoji.",
+      "Registruota ir neregistruota."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 26,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokios yra daiktų rūšys?",
+    "options": [
+      "Kilnojamieji, nekilnojamieji, dalūs ir nedalūs, suvartojamieji ir nesunaudojamieji.",
+      "Tik kilnojamieji ir nekilnojamieji.",
+      "Tik dalūs ir nedalūs.",
+      "Tik suvartojamieji."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 27,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra nekilnojamas daiktas?",
+    "options": [
+      "Daiktas, kurio negalima perkelti nepakeitus paskirties arba nesumažinus vertės.",
+      "Bet kuris registruotas daiktas.",
+      "Daiktas, kuris priklauso valstybei.",
+      "Daiktas, kuris yra nedalus."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 28,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Ką galima nustatyti iš nekilnojamojo turto registro išrašo?",
+    "options": [
+      "Savininką, nuosavybės rūšį, areštus, hipoteką ir unikalų numerį.",
+      "Tik savininką.",
+      "Tik hipoteką.",
+      "Tik turto adresą."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 29,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokia nuosavybė vadinama bendrąja daline?",
+    "options": [
+      "Kai kiekvienas savininkas turi nustatytą dalį nuosavybėje.",
+      "Kai nuosavybė priklauso tik sutuoktiniams.",
+      "Kai turtas priklauso valstybei.",
+      "Kai nuosavybė nėra registruota."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 30,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokia nuosavybė vadinama bendrąja jungtine?",
+    "options": [
+      "Kai savininkų dalys nėra nustatytos.",
+      "Kai nuosavybė priklauso vienam asmeniui.",
+      "Kai turtas yra nekilnojamasis.",
+      "Kai turtas yra padalintas dalimis."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 31,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra hipoteka?",
+    "options": [
+      "Nekilnojamojo turto įkeitimas.",
+      "Nuosavybės perleidimas.",
+      "Turto areštas.",
+      "Turto registravimas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 32,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra prievolė?",
+    "options": [
+      "Teisinis santykis, kai skolininkas turi atlikti veiksmą, o kreditorius turi teisę reikalauti.",
+      "Tik skolos grąžinimas.",
+      "Administracinė atsakomybė už žalą.",
+      "Sandorio forma."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 33,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokie yra prievolės elementai?",
+    "options": [
+      "Subjektai, dalykas ir turinys.",
+      "Tik subjektai ir objektas.",
+      "Hipotezė, dispozicija ir sankcija.",
+      "Kreditorius ir teismas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 34,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokios yra civilinės atsakomybės sąlygos?",
+    "options": [
+      "Žala, neteisėti veiksmai, priežastinis ryšys ir kaltė.",
+      "Tik žala ir kaltė.",
+      "Tik neteisėti veiksmai.",
+      "Žala ir administracinė nuobauda."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 35,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kaip civilinėje teisėje vertinama kaltė?",
+    "options": [
+      "Kaltė preziumuojama.",
+      "Kaltė visada turi būti įrodyta nukentėjusiojo.",
+      "Kaltė neturi reikšmės.",
+      "Kaltė nustatoma tik teismo sprendimu."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 36,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Koks yra civilinės atsakomybės tikslas?",
+    "options": [
+      "Kompensuoti žalą.",
+      "Nubausti pažeidėją.",
+      "Skirti administracinę nuobaudą.",
+      "Apriboti asmens veiksnumą."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 37,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Koks yra pagrindinis civilinių teisių gynimo būdas?",
+    "options": [
+      "Kreipimasis į teismą su ieškiniu.",
+      "Savigyna (savarankiškas teisės gynimas).",
+      "Mediacijos (tarpininkavimo) procedūra.",
+      "Arbitražo procesas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 38,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra juridinis asmuo?",
+    "options": [
+      "Organizacija, galinti turėti teises, pareigas ir būti civilinių santykių subjektu.",
+      "Tik pelno siekianti įmonė, turinti licenciją.",
+      "Tik valstybės steigta institucija.",
+      "Fizinis asmuo, turintis verslo liudijimą."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 39,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra ieškinio senatis?",
+    "options": [
+      "Terminas kreiptis į teismą pažeistai teisei ginti.",
+      "Laikas pateikti administracinį skundą.",
+      "Terminas sudaryti sandorį.",
+      "Teismo sprendimo vykdymo laikas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 40,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokia gali būti ieškinio senaties pasekmė?",
+    "options": [
+      "Ieškinys gali būti atmestas, jei kita šalis prašo taikyti ieškinio senatį.",
+      "Byla automatiškai nutraukiama.",
+      "Asmuo netenka veiksnumo.",
+      "Skiriama administracinė nuobauda."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 41,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Koks santykis taikomas tarp Civilinio kodekso ir specialių įstatymų?",
+    "options": [
+      "Pirmiausia taikomas specialus įstatymas, o jei nėra reguliavimo – Civilinis kodeksas.",
+      "Visada taikomas tik Civilinis kodeksas.",
+      "Visada taikomi tik specialūs įstatymai.",
+      "Taikomas tas įstatymas, kuris priimtas vėliau."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 42,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas priskiriama bylinėjimosi išlaidoms?",
+    "options": [
+      "Žyminis mokestis, išlaidos advokatui, ekspertizė, vertimas ir kt.",
+      "Tik žyminis mokestis.",
+      "Tik advokato išlaidos.",
+      "Tik teismo skirtos baudos."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 43,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas dažniausiai apmoka bylinėjimosi išlaidas?",
+    "options": [
+      "Pralaimėjusi šalis.",
+      "Teismas.",
+      "Valstybė.",
+      "Abi šalys po lygiai."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 44,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kada gali būti priimtas sprendimas už akių?",
+    "options": [
+      "Kai šalis neatvyksta arba nepateikia atsiliepimo.",
+      "Kai abi šalys sutinka.",
+      "Kai byla nagrinėjama apeliacine tvarka.",
+      "Kai byla susijusi su administraciniu nusižengimu."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 45,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Ar sprendimą už akių galima skųsti?",
+    "options": [
+      "Taip.",
+      "Ne.",
+      "Tik išimtiniais atvejais.",
+      "Tik Lietuvos Aukščiausiajam Teismui."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 46,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokios yra pagrindinės teismo proceso stadijos?",
+    "options": [
+      "Bylos iškėlimas, pasirengimas, teisminis nagrinėjimas, apeliacija, kasacija, vykdymo procesas.",
+      "Tik teisminis nagrinėjimas ir kasacija.",
+      "Ikiteisminis tyrimas ir nuosprendžio vykdymas.",
+      "Apklausa ir ekspertizė."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 47,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas turi įrodyti aplinkybes, kuriomis remiasi byloje?",
+    "options": [
+      "Šalys.",
+      "Tik teismas.",
+      "Tik atsakovas.",
+      "Tik ieškovas, nes jis reiškia reikalavimą."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 48,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokios yra įrodinėjimo priemonės civiliniame procese?",
+    "options": [
+      "Dokumentai, liudytojai, ekspertai, vaizdo įrašai ir kt.",
+      "Tik dokumentai.",
+      "Tik liudytojai.",
+      "Tik ekspertizės aktai."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 49,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas gali būti liudytoju?",
+    "options": [
+      "Asmuo, žinantis bylai svarbias aplinkybes.",
+      "Bet kuris pilnametis asmuo, nepriklausomai nuo žinių.",
+      "Tik asmenys, nesuinteresuoti bylos baigtimi.",
+      "Proceso šalys ir jų artimieji."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 50,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kokia yra liudytojo reikšmė byloje?",
+    "options": [
+      "Padeda nustatyti faktines aplinkybes.",
+      "Priima sprendimą byloje.",
+      "Atstovauja šalims.",
+      "Skiria nuobaudas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 51,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Ką reiškia bylos nutraukimas pagal CPK 293 straipsnį?",
+    "options": [
+      "Byla užbaigiama galutinai ir pakartotinai kreiptis dažniausiai negalima.",
+      "Byla sustabdoma laikinai.",
+      "Byla perduodama kitam teismui.",
+      "Byla paliekama nenagrinėta."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 52,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Ką reiškia pareiškimo palikimas nenagrinėto pagal CPK 296 straipsnį?",
+    "options": [
+      "Byla neišnagrinėjama, tačiau trūkumus pašalinus galima kreiptis iš naujo.",
+      "Byla užbaigiama galutinai.",
+      "Ieškinys automatiškai patenkinamas.",
+      "Byla perduodama prokuratūrai."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 53,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas yra proceso šalys civilinėje byloje?",
+    "options": [
+      "Ieškovas ir atsakovas.",
+      "Teisėjas ir prokuroras.",
+      "Liudytojas ir ekspertas.",
+      "Advokatas ir antstolis."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 54,
+    "category": "Civilinė teisė ir procesas",
+    "question": "Kas gali atstovauti civiliniame procese?",
+    "options": [
+      "Advokatai, tėvai nepilnamečiams, juridinio asmens vadovas ir atstovas pagal pavedimą.",
+      "Tik advokatai.",
+      "Tik proceso šalys.",
+      "Tik valstybės pareigūnai."
+    ],
+    "correct": 0
+  }
 ]

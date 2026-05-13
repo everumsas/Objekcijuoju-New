@@ -1,74 +1,74 @@
 [
   {
-  "id": 1,
-  "category": "Lietuvos konstitucinė teisė",
-  "question": "Respublikos Prezidentu gali būti renkamas:",
-  "options": [
-    "Nepriekaištingos reputacijos Lietuvos pilietis pagal kilmę, turintis aukštąjį universitetinį išsilavinimą, jeigu jam iki rinkimų dienos yra suėję ne mažiau kaip keturiasdešimt metų.",
-    "Bet kuris Lietuvos pilietis nuo 35 metų.",
-    "Tik teisinį išsilavinimą turintis asmuo.",
-    "Lietuvos pilietis nuo 30 metų."
-  ],
-  "correct": 0
-},
-{
-  "id": 2,
-  "category": "Lietuvos konstitucinė teisė",
-  "question": "Pagal Lietuvos Respublikos Konstituciją teisėjas ir teismai, vykdydami teisingumą:",
-  "options": [
-    "Yra nepriklausomi.",
-    "Yra pavaldūs Seimui.",
-    "Privalo vadovautis tik Vyriausybės nutarimais.",
-    "Turi derinti sprendimus su Prezidentu."
-  ],
-  "correct": 0
-},
-{
-  "id": 3,
-  "category": "Lietuvos konstitucinė teisė",
-  "question": "Seimas laikomas išrinktu, kai:",
-  "options": [
-    "Yra išrinkta ne mažiau kaip 3/5 Seimo narių.",
-    "Yra išrinkta pusė Seimo narių.",
-    "Rinkimuose dalyvavo daugiau nei pusė rinkėjų.",
-    "Išrinkti visi 141 Seimo nariai."
-  ],
-  "correct": 0
-},
-{
-  "id": 4,
-  "category": "Lietuvos konstitucinė teisė",
-  "question": "Kokios institucijos priskiriamos centriniam vykdomosios valdžios institucijų lygmeniui?",
-  "options": [
-    "Ministerijos ir vyriausybės įstaigos.",
-    "Savivaldybių tarybos ir seniūnijos.",
-    "Teismai ir prokuratūra.",
-    "Policijos komisariatai ir pataisos įstaigos."
-  ],
-  "correct": 0
-},
-{
-  "id": 5,
-  "category": "Lietuvos konstitucinė teisė",
-  "question": "Lietuvos Respublikoje vykdomų rinkimų rūšys:",
-  "options": [
-    "Seimo rinkimai, Prezidento rinkimai, savivaldybių tarybų rinkimai, rinkimai į Europos Parlamentą.",
-    "Tik Seimo ir Prezidento rinkimai.",
-    "Savivaldybių tarybų ir seniūnų rinkimai.",
-    "Tik rinkimai į Europos Parlamentą."
-  ],
-  "correct": 0
-},
-{
-  "id": 6,
-  "category": "Lietuvos konstitucinė teisė",
-  "question": "Konstitucinės teisės šaltiniai siaurąja prasme:",
-  "options": [
-    "Konstitucija, konstituciniai įstatymai ir aktai (pagal Konstitucijos 150 straipsnį), Konstitucijos pataisos ir Konstitucinio Teismo nutarimai.",
-    "Tik Konstitucija ir tarptautinės sutartys.",
-    "Vyriausybės nutarimai ir ministerijų įsakymai.",
-    "Savivaldybių tarybų sprendimai ir teismų praktika."
-  ],
-  "correct": 0
-}
+    "id": 1,
+    "category": "Lietuvos konstitucinė teisė",
+    "question": "Respublikos Prezidentu gali būti renkamas:",
+    "options": [
+      "Lietuvos pilietis pagal kilmę, ne jaunesnis kaip keturiasdešimt metų, ne mažiau kaip trejus pastaruosius metus gyvenęs Lietuvoje ir galintis būti Seimo nariu.",
+      "Bet kuris Lietuvos pilietis pagal kilmę nuo 35 metų, ne mažiau kaip trejus metus gyvenęs Lietuvoje.",
+      "Lietuvos pilietis pagal kilmę, ne jaunesnis kaip 40 metų, turintis aukštąjį universitetinį išsilavinimą.",
+      "Lietuvos pilietis pagal kilmę, ne jaunesnis kaip 45 metų, ne mažiau kaip penkerius metus gyvenęs Lietuvoje."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 2,
+    "category": "Lietuvos konstitucinė teisė",
+    "question": "Pagal Lietuvos Respublikos Konstituciją teisėjas ir teismai, vykdydami teisingumą:",
+    "options": [
+      "Yra nepriklausomi.",
+      "Yra nepriklausomi, išskyrus konstitucinio pobūdžio bylas.",
+      "Yra nepriklausomi, tačiau privalo atsiskaityti Seimui.",
+      "Gali vadovautis ne tik įstatymu, bet ir teisingumo sumetimais, jei įstatyme yra spragų."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 3,
+    "category": "Lietuvos konstitucinė teisė",
+    "question": "Seimas laikomas išrinktu, kai:",
+    "options": [
+      "Yra išrinkta ne mažiau kaip 3/5 Seimo narių.",
+      "Yra išrinkta pusė Seimo narių.",
+      "Rinkimuose dalyvavo daugiau nei pusė rinkėjų.",
+      "Išrinkti visi 141 Seimo nariai."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 4,
+    "category": "Lietuvos konstitucinė teisė",
+    "question": "Kokios institucijos priskiriamos centriniam vykdomosios valdžios institucijų lygmeniui?",
+    "options": [
+      "Ministerijos ir vyriausybės įstaigos.",
+      "Savivaldybių tarybos ir seniūnijos.",
+      "Teismai ir prokuratūra.",
+      "Policijos komisariatai ir pataisos įstaigos."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 5,
+    "category": "Lietuvos konstitucinė teisė",
+    "question": "Lietuvos Respublikoje vykdomų rinkimų rūšys:",
+    "options": [
+      "Seimo rinkimai, Prezidento rinkimai, savivaldybių tarybų rinkimai, rinkimai į Europos Parlamentą.",
+      "Tik Seimo ir Prezidento rinkimai.",
+      "Savivaldybių tarybų ir seniūnų rinkimai.",
+      "Tik rinkimai į Europos Parlamentą."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 6,
+    "category": "Lietuvos konstitucinė teisė",
+    "question": "Konstitucinės teisės šaltiniai siaurąja prasme:",
+    "options": [
+      "Konstitucija, konstituciniai įstatymai ir aktai (pagal Konstitucijos 150 straipsnį), Konstitucijos pataisos ir Konstitucinio Teismo nutarimai.",
+      "Konstitucija ir visos tarptautinės sutartys, kurias ratifikavo Seimas.",
+      "Konstitucija, įstatymai ir Vyriausybės nutarimai.",
+      "Konstitucija ir Seimo nutarimai."
+    ],
+    "correct": 0
+  }
 ]

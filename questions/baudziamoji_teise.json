@@ -1,38 +1,38 @@
 [
   {
-  "id": 1,
-  "category": "Baudžiamoji teisė",
-  "question": "Kokios bausmės gali būti skiriamos asmeniui, padariusiam nusikaltimą?",
-  "options": [
-    "Viešieji darbai; bauda; laisvės apribojimas; areštas; terminuotas laisvės atėmimas; laisvės atėmimas iki gyvos galvos.",
-    "Tik piniginė bauda ir įspėjimas.",
-    "Tarnybinis pažeminimas ir administracinis areštas.",
-    "Viešieji darbai ir deportacija."
-  ],
-  "correct": 0
-},
-{
-  "id": 2,
-  "category": "Baudžiamoji teisė",
-  "question": "Kokie yra vagystės (BK 178 straipsnis) kvalifikuojantys požymiai?",
-  "options": [
-    "Atvira vagystė; vagystė įsibrovus į patalpą ar saugyklą; kišenvagystė; automobilio vagystė; strateginę ar svarbią reikšmę nacionaliniam saugumui turinčių juridinių asmenų infrastruktūrą sudarančio turto vagystė; didelės vertės ar didelės mokslinės, istorinės ar kultūrinės reikšmės turto vagystė; vagystė, padaryta organizuotoje grupėje.",
-    "Tik smulkioji vagystė viešoje vietoje.",
-    "Bet koks turto sugadinimas.",
-    "Tik vagystė iš prekybos centro."
-  ],
-  "correct": 0
-},
-{
-  "id": 3,
-  "category": "Baudžiamoji teisė",
-  "question": "Kokios yra baudžiamąją atsakomybę šalinančios aplinkybės?",
-  "options": [
-    "Būtinoji gintis; būtinasis reikalingumas; profesinių pareigų vykdymas; įsakymo vykdymas; pateisinama profesinė ar ūkinė rizika; asmens, padariusio nusikalstamą veiką, sulaikymas; mokslinis eksperimentas; teisėsaugos institucijų užduoties vykdymas.",
-    "Prisipažinimas ir atsiprašymas nukentėjusiojo.",
-    "Tik savanoriškas žalos atlyginimas.",
-    "Administracinės nuobaudos sumokėjimas."
-  ],
-  "correct": 0
-}
+    "id": 1,
+    "category": "Baudžiamoji teisė",
+    "question": "Kokios bausmės gali būti skiriamos asmeniui, padariusiam nusikaltimą?",
+    "options": [
+      "Viešieji darbai; bauda; laisvės apribojimas; areštas; terminuotas laisvės atėmimas; laisvės atėmimas iki gyvos galvos.",
+      "Viešieji darbai; bauda; areštas; terminuotas laisvės atėmimas; laisvės atėmimas iki gyvos galvos.",
+      "Bauda; laisvės apribojimas; areštas; terminuotas laisvės atėmimas.",
+      "Viešieji darbai; bauda; laisvės apribojimas; areštas; terminuotas laisvės atėmimas."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 2,
+    "category": "Baudžiamoji teisė",
+    "question": "Kokie yra vagystės (BK 178 straipsnis) kvalifikuojantys požymiai?",
+    "options": [
+      "Atvira vagystė; vagystė įsibrovus į patalpą ar saugyklą; kišenvagystė; automobilio vagystė; strateginę ar svarbią reikšmę nacionaliniam saugumui turinčių juridinių asmenų infrastruktūrą sudarančio turto vagystė; didelės vertės ar didelės mokslinės, istorinės ar kultūrinės reikšmės turto vagystė; vagystė, padaryta organizuotoje grupėje.",
+      "Vagystė įsibrovus į patalpą; kišenvagystė; automobilio vagystė; vagystė, padaryta organizuotoje grupėje.",
+      "Atvira vagystė; vagystė iš juridinio asmens; vagystė naktį; vagystė, padaryta bendrininkų grupėje.",
+      "Vagystė viešoje vietoje; vagystė iš silpno asmens; vagystė naktį; vagystė, padaryta recidyvisto."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 3,
+    "category": "Baudžiamoji teisė",
+    "question": "Kokios yra baudžiamąją atsakomybę šalinančios aplinkybės?",
+    "options": [
+      "Būtinoji gintis; būtinasis reikalingumas; profesinių pareigų vykdymas; įsakymo vykdymas; pateisinama profesinė ar ūkinė rizika; asmens, padariusio nusikalstamą veiką, sulaikymas; mokslinis eksperimentas; teisėsaugos institucijų užduoties vykdymas.",
+      "Būtinoji gintis; būtinasis reikalingumas; savanoriškas žalos atlyginimas; nuoširdus prisipažinimas; atgaila.",
+      "Būtinoji gintis; nepakaltinamumas; mažametystė; įsakymo vykdymas; lygtinis atleidimas nuo bausmės.",
+      "Profesinių pareigų vykdymas; pateisinama rizika; žalos atlyginimas; laidavimas; bausmės lygtinis vykdymas."
+    ],
+    "correct": 0
+  }
 ]

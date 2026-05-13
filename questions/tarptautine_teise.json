@@ -1,62 +1,62 @@
 [
   {
-  "id": 1,
-  "category": "Tarptautinė teisė",
-  "question": "Europos Žmogaus Teisių Teismas nepriima nagrinėti asmens pateiktos peticijos, jei ši yra:",
-  "options": [
-    "Anoniminė; pagal esmę tokia pati, kokią Teismas jau svarstė ar kuri perduota kitai tarptautinei institucijai; jei neišnaudotos vidaus teisinės gynybos priemonės; arba pateikta praleidus šešių mėnesių terminą.",
-    "Pateikta elektroniniu būdu ir pasirašyta elektroniniu parašu.",
-    "Pateikta valstybine kalba ir su visais priedais.",
-    "Pateikta per vieną mėnesį nuo nacionalinio sprendimo priėmimo."
-  ],
-  "correct": 0
-},
-{
-  "id": 2,
-  "category": "Tarptautinė teisė",
-  "question": "Kuri sąvoka reiškia šalių pareigą vykdyti tarptautinę sutartį sąžiningai?",
-  "options": [
-    "Pacta sunt servanda.",
-    "Lex retro non agit.",
-    "Nullum crimen sine lege.",
-    "Dura lex sed lex."
-  ],
-  "correct": 0
-},
-{
-  "id": 3,
-  "category": "Tarptautinė teisė",
-  "question": "Kurioje tarptautinėje organizacijoje veikia Saugumo Taryba?",
-  "options": [
-    "Jungtinėse Tautose.",
-    "Europos Sąjungoje.",
-    "NATO.",
-    "Europos Taryboje."
-  ],
-  "correct": 0
-},
-{
-  "id": 4,
-  "category": "Tarptautinė teisė",
-  "question": "Kas yra „jus cogens“ norma?",
-  "options": [
-    "Privaloma norma, nuo kurios negalima nukrypti.",
-    "Rekomendacinio pobūdžio tarptautinė norma.",
-    "Vidaus teisės aiškinimo principas.",
-    "Teismo precedentas."
-  ],
-  "correct": 0
-},
-{
-  "id": 5,
-  "category": "Tarptautinė teisė",
-  "question": "Ką sprendžia Tarptautinis Baudžiamasis Teismas (TBT)?",
-  "options": [
-    "Asmenų atsakomybę už genocidą, karo nusikaltimus, nusikaltimus žmoniškumui.",
-    "Valstybių ekonominius ginčus.",
-    "Europos Sąjungos institucijų ginčus.",
-    "Civilines bylas tarp fizinių asmenų."
-  ],
-  "correct": 0
-}
+    "id": 1,
+    "category": "Tarptautinė teisė",
+    "question": "Europos Žmogaus Teisių Teismas nepriima nagrinėti asmens pateiktos peticijos, jei ši yra:",
+    "options": [
+      "Anoniminė; pagal esmę tokia pati, kokią Teismas jau svarstė ar kuri perduota kitai tarptautinei institucijai; jei neišnaudotos vidaus teisinės gynybos priemonės; arba pateikta praleidus keturių mėnesių terminą.",
+      "Pateikta per šešis mėnesius nuo galutinio nacionalinio sprendimo priėmimo dienos.",
+      "Pateikta juridinio asmens vardu, nes peticijų teisė priklauso tik fiziniams asmenims.",
+      "Pateikta pareiškėjo, kuris nėra tiesiogiai ir asmeniškai nukentėjęs nuo pažeidimo."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 2,
+    "category": "Tarptautinė teisė",
+    "question": "Kuri sąvoka reiškia šalių pareigą vykdyti tarptautinę sutartį sąžiningai?",
+    "options": [
+      "Pacta sunt servanda.",
+      "Lex retro non agit.",
+      "Nullum crimen sine lege.",
+      "Dura lex sed lex."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 3,
+    "category": "Tarptautinė teisė",
+    "question": "Kurioje tarptautinėje organizacijoje veikia Saugumo Taryba?",
+    "options": [
+      "Jungtinėse Tautose.",
+      "Europos Sąjungoje.",
+      "NATO.",
+      "Europos Taryboje."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 4,
+    "category": "Tarptautinė teisė",
+    "question": "Kas yra jus cogens norma?",
+    "options": [
+      "Privaloma imperatyvi tarptautinės teisės norma, nuo kurios negalima nukrypti jokia sutartimi.",
+      "Rekomendacinio pobūdžio tarptautinė norma, kurios laikytis pageidautina.",
+      "Norma, kuri privaloma tik ją ratifikavusioms valstybėms.",
+      "Tarptautinio papročio norma, galiojanti tik regioniniu lygmeniu."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 5,
+    "category": "Tarptautinė teisė",
+    "question": "Ką sprendžia Tarptautinis Baudžiamasis Teismas (TBT)?",
+    "options": [
+      "Asmenų atsakomybę už genocidą, karo nusikaltimus, nusikaltimus žmoniškumui.",
+      "Valstybių tarpusavio ginčus dėl tarptautinės teisės pažeidimų.",
+      "Europos Sąjungos institucijų kompetencijų ginčus.",
+      "Tarpvalstybinius ginčus dėl teritorijų ir sienų."
+    ],
+    "correct": 0
+  }
 ]
