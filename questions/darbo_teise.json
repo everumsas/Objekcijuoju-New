@@ -9,7 +9,7 @@
     "Kai įmonėje dirba daugiau nei 50 darbuotojų.",
     "Tik valstybės institucijose."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Darbuotojas gali pradėti dirbti tik po vieno mėnesio.",
     "Pradėti dirbti galima tik gavus teismo leidimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,7 +33,7 @@
     "Darbo laikas, komandiruotės ir darbo apranga.",
     "Tik darbo užmokestis ir pareigybės pavadinimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 4,
@@ -45,7 +45,7 @@
     "Darbdavio vidaus taisyklės.",
     "Tik susitarimas dėl atlyginimo."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 5,
@@ -57,7 +57,7 @@
     "Darbuotojas ir profesinė sąjunga.",
     "Tik darbdavys."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 6,
@@ -69,7 +69,7 @@
     "Darbas atliekamas neasmeniškai.",
     "Darbas visada neatlygintinas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 7,
@@ -81,7 +81,7 @@
     "Tik nuotoliniu būdu.",
     "Tik kolektyviai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 8,
@@ -93,7 +93,7 @@
     "Tik profesinės sąjungos taisyklių.",
     "Savivaldybės sprendimų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 9,
@@ -105,7 +105,7 @@
     "Savanoriškas.",
     "Vienkartinis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 10,
@@ -117,7 +117,7 @@
     "Tik su teismo leidimu.",
     "Tik kolektyvinėje sutartyje."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 11,
@@ -129,7 +129,7 @@
     "Nekonkuravimo susitarimas.",
     "Papildomas darbas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 12,
@@ -141,7 +141,7 @@
     "Transporto suteikimas.",
     "Premijų sistema."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 13,
@@ -153,7 +153,7 @@
     "Papildomas draudimas.",
     "Nekonkuravimo susitarimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 14,
@@ -165,7 +165,7 @@
     "Įstatyme tiesiogiai numatytos būtinosios sąlygos.",
     "Tik kolektyvinės sutarties nuostatos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 15,
@@ -177,7 +177,7 @@
     "Darbo apmokėjimas.",
     "Darbovietė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 16,
@@ -189,7 +189,7 @@
     "Tik darbuotojo prašymu.",
     "Tik darbdavio iniciatyva."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 17,
@@ -201,7 +201,7 @@
     "Tik savivaldybės leidimu.",
     "Tik kolegų sutikimu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 18,
@@ -213,7 +213,7 @@
     "Tik pasibaigus kalendoriniams metams.",
     "Tik teismo leidimu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 19,
@@ -225,7 +225,7 @@
     "Tik darbuotojui sutikus.",
     "Tik išbandymo laikotarpiu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 20,
@@ -237,7 +237,7 @@
     "Tik teismo sprendimu.",
     "Tik darbuotojui sutikus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 21,
@@ -249,7 +249,7 @@
     "1 mėnuo.",
     "12 mėnesių."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 22,
@@ -261,7 +261,7 @@
     "Prieš 1 mėnesį.",
     "Prieš 7 kalendorines dienas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 23,
@@ -273,7 +273,7 @@
     "Prieš 1 mėnesį.",
     "Prieš 10 darbo dienų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 24,
@@ -285,7 +285,7 @@
     "Tik darbdavio nurodymų.",
     "Tik kolegų rekomendacijų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 25,
@@ -297,7 +297,7 @@
     "Telefonu.",
     "Elektroniniu laišku be dokumentų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 26,
@@ -309,7 +309,7 @@
     "Darbuotojų susirinkimas.",
     "Profesinė sąjunga."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 27,
@@ -321,7 +321,7 @@
     "Darbas savaitgaliais.",
     "Nuotolinis darbas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 28,
@@ -333,7 +333,7 @@
     "Tik valstybės tarnyboje.",
     "Tik dirbant naktį."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 29,
@@ -345,7 +345,7 @@
     "Teisę atsisakyti darbo sutarties sąlygų.",
     "Teisę nemokėti mokesčių."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 30,
@@ -357,7 +357,7 @@
     "Tik savivaldybėje.",
     "Tik profesinėje sąjungoje."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 31,
@@ -369,7 +369,7 @@
     "Audito Rūmai.",
     "Konstitucinis Teismas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 32,
@@ -381,7 +381,7 @@
     "Kai atsisako dirbti viršvalandžius.",
     "Kai prašo atostogų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 33,
@@ -393,7 +393,7 @@
     "Tik gavus teismo leidimą.",
     "Tik darbuotojui sutikus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 34,
@@ -405,7 +405,7 @@
     "Atostogų planavimas.",
     "Darbo sutarties pasirašymas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 35,
@@ -417,7 +417,7 @@
     "Tik valstybės tarnautojas.",
     "Asmuo, dirbantis savanoriškai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 36,
@@ -429,7 +429,7 @@
     "Tik juridinis asmuo.",
     "Asmuo, atliekantis praktiką."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 37,
@@ -441,7 +441,7 @@
     "Gebėjimas dirbti valstybės tarnyboje.",
     "Gebėjimas būti darbdaviu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 38,
@@ -453,7 +453,7 @@
     "Gebėjimas sudaryti tik civilines sutartis.",
     "Gebėjimas dirbti be darbo sutarties."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 39,
@@ -465,7 +465,7 @@
     "Kai įmonėje dirba daugiau nei 10 darbuotojų.",
     "Kai to pageidauja darbdavys."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 40,
@@ -477,7 +477,7 @@
     "7 nariai.",
     "9 nariai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 41,
@@ -489,7 +489,7 @@
     "7 nariai.",
     "11 narių."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 42,
@@ -501,7 +501,7 @@
     "Administracinių nusižengimų kodeksas.",
     "Baudžiamasis kodeksas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 43,
@@ -513,7 +513,7 @@
     "Darbo užmokesčio slėpimas.",
     "Diskriminacija darbo santykiuose."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 44,
@@ -525,7 +525,7 @@
     "Darbo stabilumo principas.",
     "Asociacijų laisvės principas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 45,
@@ -537,7 +537,7 @@
     "Teisingo apmokėjimo principas.",
     "Asociacijų laisvės principas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 46,
@@ -549,7 +549,7 @@
     "Poįstatyminiai teisės aktai.",
     "Teismų praktika."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 47,
@@ -561,6 +561,6 @@
     "Europos Taryba.",
     "Tarptautinė darbo organizacija."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]

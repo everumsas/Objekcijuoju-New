@@ -9,7 +9,7 @@
     "Tik policijos pareigūnai.",
     "Kaltinamasis ir liudytojas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Dėl nusikaltimų – per vienerius metus.",
     "Ikiteisminio tyrimo terminai nėra nustatyti."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,7 +33,7 @@
     "Vien tai, kad asmuo anksčiau buvo teistas.",
     "Bet koks prokuroro prašymas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 4,
@@ -45,7 +45,7 @@
     "Akistata, ekspertizė ir sulaikymas.",
     "Teismo posėdis ir liudytojų apklausa."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 5,
@@ -57,7 +57,7 @@
     "Tik nepilnamečių bylose.",
     "Kai įtariamasis turi teisinį išsilavinimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 6,
@@ -69,7 +69,7 @@
     "Klausimus gali užduoti visi proceso dalyviai.",
     "Kaltinamasis privalo atsakyti į teismo klausimus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 7,
@@ -81,7 +81,7 @@
     "Administracinių nusižengimų bylose.",
     "Kai kaltinamasis yra pilnametis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 8,
@@ -93,7 +93,7 @@
     "Teisingumo ministras.",
     "Seimo Pirmininkas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 9,
@@ -105,7 +105,7 @@
     "Prokuroras.",
     "Valdybos pirmininkas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 10,
@@ -117,7 +117,7 @@
     "Negalima jokiais atvejais.",
     "Leidžiama tik gavus prokuroro sutikimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 11,
@@ -129,7 +129,7 @@
     "Negalima jokiais atvejais.",
     "Leidžiama tik civilinėse bylose."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 12,
@@ -141,7 +141,7 @@
     "Ekspertas.",
     "Prisiekusysis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 13,
@@ -153,7 +153,7 @@
     "Tik gynėjas, nes kaltinamasis yra užsienietis.",
     "Ekspertas ir liudytojas, nes kaltinamasis suimtas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 14,
@@ -165,7 +165,7 @@
     "Per 30 dienų nuo nuosprendžio įsiteisėjimo.",
     "Per 14 dienų nuo apkaltinamojo akto gavimo."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 15,
@@ -177,7 +177,7 @@
     "Gali būti taikomos tik gavus nukentėjusiojo sutikimą.",
     "Taikomos tik teismo nuosprendžiu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 16,
@@ -189,7 +189,7 @@
     "Gali būti atliekami neribotą laiką.",
     "Atliekami tik teismo sprendimu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 17,
@@ -201,7 +201,7 @@
     "Dėl sunkių nusikaltimų tyrimas atliekamas per dvejus metus.",
     "Ikiteisminio tyrimo terminai nėra nustatyti."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 18,
@@ -213,6 +213,6 @@
     "Apklausa, sulaikymas ir suėmimas.",
     "Teismo posėdis, liudytojo apklausa ir akistata."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]

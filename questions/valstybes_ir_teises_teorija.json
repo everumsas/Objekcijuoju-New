@@ -9,7 +9,7 @@
     "Civilinius ir baudžiamuosius.",
     "Nacionalinius ir tarptautinius."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Ekonomiškumo ir kontrolės.",
     "Slaptumo ir subordinacijos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,7 +33,7 @@
     "Imperatoriaus teisė ir senato teisė.",
     "Privatinė ir tarptautinė teisė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 4,
@@ -45,7 +45,7 @@
     "2018 balandžio 01.",
     "Balandžio 1, 2018."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 5,
@@ -57,7 +57,7 @@
     "Teisės aktų registravimo procesas.",
     "Teismo precedentų rinkinys."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 6,
@@ -69,7 +69,7 @@
     "Asmens kodas ir parašas.",
     "Pareigos ir telefono numeris."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 7,
@@ -81,7 +81,7 @@
     "Valstybės institucijų struktūra.",
     "Baudžiamosios atsakomybės rūšys."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 8,
@@ -93,7 +93,7 @@
     "Slaptumo, efektyvumo ir kontrolės.",
     "Valdžių padalijimo ir subordinacijos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 9,
@@ -105,7 +105,7 @@
     "Asmuo, dirbantis tik administracinėse institucijose.",
     "Teisės specialistas, nagrinėjantis tik baudžiamąją teisę."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 10,
@@ -117,7 +117,7 @@
     "Tik notaras ir antstolis.",
     "Policijos pareigūnas ir muitinės darbuotojas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 11,
@@ -129,7 +129,7 @@
     "Asmuo, rengiantis tik teisės aktų projektus.",
     "Teisės mokslininkas, nagrinėjantis istorinius teisės šaltinius."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 12,
@@ -141,7 +141,7 @@
     "Prokuroras ir notaras.",
     "Konstitucinio Teismo teisėjas ir advokatas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 13,
@@ -153,7 +153,7 @@
     "Teismų sprendimai ir Vyriausybės nutarimai.",
     "Tik papročiai ir tarptautinės sutartys."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 14,
@@ -165,7 +165,7 @@
     "Teismo sprendimas konkrečioje byloje.",
     "Tarptautinės organizacijos rekomendacija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 15,
@@ -177,7 +177,7 @@
     "Advokatų pateikiami teisės aiškinimai.",
     "Vyriausybės priimami poįstatyminiai aktai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 16,
@@ -189,7 +189,7 @@
     "Viešojo administravimo santykius.",
     "Valstybių tarpusavio santykius."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 17,
@@ -201,7 +201,7 @@
     "Administracinis.",
     "Precedentinis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 18,
@@ -213,7 +213,7 @@
     "Tarptautinių organizacijų veiklą.",
     "Civilinių sutarčių sudarymo tvarką."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 19,
@@ -225,7 +225,7 @@
     "Sutartinis.",
     "Rekomendacinis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 20,
@@ -237,7 +237,7 @@
     "Valstybių tarpusavio santykius.",
     "Teismų sistemos veiklą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 21,
@@ -249,7 +249,7 @@
     "Tik darbo santykius.",
     "Baudžiamųjų bylų nagrinėjimą teisme."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 22,
@@ -261,7 +261,7 @@
     "Tik žmogaus teisių apsaugos normos.",
     "Valstybės vidaus administravimo taisyklės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 23,
@@ -273,7 +273,7 @@
     "Valstybių tarpusavio žodiniai susitarimai.",
     "Tik tarptautinės prekybos taisyklės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 24,
@@ -285,7 +285,7 @@
     "Tik rekomendacinio pobūdžio reguliavimas.",
     "Tarptautinių santykių reguliavimo metodas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 25,
@@ -297,7 +297,7 @@
     "Darbo ir civilinei teisei.",
     "Tik tarptautinei teisei."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 26,
@@ -309,7 +309,7 @@
     "Valstybės institucijų kontrolės sistema.",
     "Teismo precedentų taikymo metodas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 27,
@@ -321,7 +321,7 @@
     "Administracinei teisei.",
     "Konstitucinei teisei."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 28,
@@ -333,7 +333,7 @@
     "Valstybė, pilietis, institucija.",
     "Teisėjas, advokatas, prokuroras."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 29,
@@ -345,7 +345,7 @@
     "Teisinės atsakomybės rūšis.",
     "Valstybės institucijos priimtas poįstatyminis aktas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 30,
@@ -357,7 +357,7 @@
     "Tarptautinės organizacijos rekomendacija.",
     "Moralės principas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 31,
@@ -369,7 +369,7 @@
     "Tik darbo santykiai tarp darbuotojo ir darbdavio.",
     "Valstybės institucijų vidaus taisyklės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 32,
@@ -381,7 +381,7 @@
     "Administracinių nuobaudų skyrimo tvarka.",
     "Tarptautinių sutarčių aiškinimo metodas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 33,
@@ -393,7 +393,7 @@
     "Registravimas, vykdymas, kontrolė.",
     "Kreipimasis, nagrinėjimas, sankcija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 34,
@@ -405,7 +405,7 @@
     "Kontroliuoti visas visuomenės veiklas.",
     "Riboti piliečių teises."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 35,
@@ -417,7 +417,7 @@
     "Moralės taisyklė, neturinti teisinės galios.",
     "Tarptautinės organizacijos pasiūlymas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 36,
@@ -429,7 +429,7 @@
     "Įstatymas, nutarimas, potvarkis.",
     "Ieškinys, sprendimas, vykdymas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 37,
@@ -441,7 +441,7 @@
     "Apibrėžia teismo kompetenciją.",
     "Nustato proceso dalyvių teises."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 38,
@@ -453,7 +453,7 @@
     "„Privaloma“ arba „draudžiama“.",
     "„Galimai“ arba „tikriausiai“."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 39,
@@ -465,7 +465,7 @@
     "Apibrėžia teismo sudėtį.",
     "Nustato įstatymo priėmimo tvarką."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 40,
@@ -477,7 +477,7 @@
     "Apibrėžia visuomeninius santykius.",
     "Nurodo teisėkūros etapus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 41,
@@ -489,7 +489,7 @@
     "Kelios alternatyvios poveikio priemonės.",
     "Tik piniginė bauda."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 42,
@@ -501,7 +501,7 @@
     "Tik alternatyvios bausmės.",
     "Sankcija, kuri neturi pasekmių."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 43,
@@ -513,7 +513,7 @@
     "Tik viena poveikio priemonė.",
     "Tik laisvės atėmimo bausmė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 44,
@@ -525,7 +525,7 @@
     "Apygardos administracinis teismas ir Lietuvos vyriausiasis administracinis teismas.",
     "Tik apylinkės ir administraciniai teismai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 45,
@@ -537,7 +537,7 @@
     "Lietuvos apeliacinis teismas ir LAT.",
     "Konstitucinis Teismas ir Lietuvos Aukščiausiasis Teismas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 46,
@@ -549,7 +549,7 @@
     "Administracinių ginčų nagrinėjimas.",
     "Konstitucingumo kontrolė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 47,
@@ -561,7 +561,7 @@
     "Teisingumą vykdo visos valstybės institucijos.",
     "Teisingumą vykdo tik policija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 48,
@@ -573,7 +573,7 @@
     "Valstybės institucijos neprivalo laikytis teisės aktų.",
     "Teismai gali ignoruoti įstatymus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 49,
@@ -585,7 +585,7 @@
     "Asmuo privalo pats įrodyti savo nekaltumą.",
     "Policijos įtarimas reiškia kaltę."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 50,
@@ -597,7 +597,7 @@
     "Teisėjai turi daugiau teisių nei piliečiai.",
     "Valstybės institucijoms įstatymai netaikomi."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 51,
@@ -609,7 +609,7 @@
     "Bylos nagrinėjamos be šalių dalyvavimo.",
     "Tik prokuroras gali teikti įrodymus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 52,
@@ -621,7 +621,7 @@
     "Vertėjas suteikiamas tik baudžiamosiose bylose.",
     "Teismo procesas visada vyksta anglų kalba."
   ],
-  "correct": 1
+  "correct": 0
 },{
   "id": 53,
   "category": "Valstybės ir teisės teorija",
@@ -632,7 +632,7 @@
     "Įstatymas, sankcija, bausmė.",
     "Valstybė, pilietis, institucija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 54,
@@ -644,7 +644,7 @@
     "Baudžiamoji atsakomybė ir sankcija.",
     "Valstybės institucijos leidimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 55,
@@ -656,7 +656,7 @@
     "Teismo suteikta teisė dirbti valstybės tarnyboje.",
     "Gebėjimas atstovauti kitą asmenį teisme."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 56,
@@ -668,7 +668,7 @@
     "Gebėjimas sudaryti tik darbo sutartis.",
     "Teismo leidimas naudotis pilietinėmis teisėmis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 57,
@@ -680,7 +680,7 @@
     "Nuo 21 metų.",
     "Nuo 14 metų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 58,
@@ -692,7 +692,7 @@
     "Kai asmuo negali būti baudžiamosios atsakomybės subjektu.",
     "Kai asmuo neturi pilietybės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 59,
@@ -704,7 +704,7 @@
     "Pilietybės suteikimas nepilnamečiui.",
     "Asmens pripažinimas neveiksniu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 60,
@@ -716,7 +716,7 @@
     "Valstybės institucijos priimtas sprendimas.",
     "Teismo proceso dalyvių nesutarimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 61,
@@ -728,7 +728,7 @@
     "Tyčia ir neatsargumas.",
     "Teisnumas ir veiksnumas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 62,
@@ -740,7 +740,7 @@
     "Teisinis faktas ir subjektas.",
     "Hipotezė ir sankcija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 63,
@@ -752,7 +752,7 @@
     "Veika ir padariniai.",
     "Hipotezė ir dispozicija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 64,
@@ -764,7 +764,7 @@
     "Asmens teisė kreiptis į teismą.",
     "Teisinių santykių reguliavimo metodas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 65,
@@ -776,7 +776,7 @@
     "Konstitucinė, moralinė ir religinė.",
     "Tarptautinė ir ekonominė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 66,
@@ -788,7 +788,7 @@
     "Atsakomybė už administracinį nusižengimą.",
     "Teismo paskirta bausmė už nusikaltimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 67,
@@ -800,7 +800,7 @@
     "Atsakomybė už tarptautinės sutarties nevykdymą.",
     "Atsakomybė be kaltės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 68,
@@ -812,7 +812,7 @@
     "Tik baudžiamasis nusikaltimas.",
     "Civilinės sutarties pažeidimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 69,
@@ -824,7 +824,7 @@
     "Tik piniginė bauda.",
     "Tarnybinis pažeminimas ir deportacija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 70,
@@ -836,7 +836,7 @@
     "Tyčinė ir netyčinė veika.",
     "Viešoji ir privati atsakomybė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 71,
@@ -848,7 +848,7 @@
     "Teismo precedentų rinkinys.",
     "Savivaldybės administracijos vidaus taisyklės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 72,
@@ -860,7 +860,7 @@
     "Tarptautinės sutartys.",
     "Tik teismų priimti išaiškinimai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 73,
@@ -872,7 +872,7 @@
     "Tik tarptautinės sutartys.",
     "Teismo nuosprendžiai ir apkaltinamieji aktai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 74,
@@ -884,7 +884,7 @@
     "Valstybės biudžeto planavimas.",
     "Tik teismų praktika."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 75,
@@ -896,7 +896,7 @@
     "Baudžiamosios atsakomybės rūšis.",
     "Teisės normų rinkinys."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 76,
@@ -908,7 +908,7 @@
     "Kai teisės norma netenka galios.",
     "Kai teismas priima neteisingą sprendimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 77,
@@ -920,7 +920,7 @@
     "Kai teismas atsisako nagrinėti bylą.",
     "Kai įstatymas galioja tik tam tikroje teritorijoje."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 78,
@@ -932,6 +932,6 @@
     "Visi asmenys lygūs prieš įstatymą.",
     "Teismas sprendžia tik civilines bylas."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]

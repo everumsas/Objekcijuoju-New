@@ -9,7 +9,7 @@
     "Kurie bus priimti po teismo sprendimo.",
     "Tik pagal savivaldybės taisykles."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Nuo 18 metų.",
     "Nuo 21 metų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,7 +33,7 @@
     "Tarnybinis pažeminimas; papeikimas; sulaikymas.",
     "Turto konfiskavimas; lygtinis paleidimas; kardomasis kalinimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 4,
@@ -45,7 +45,7 @@
     "Administracinė atsakomybė netaikoma po penkerių metų nuo pažeidimo padarymo.",
     "Administracinė nuobauda gali būti paskirta tik teismo sprendimu per 10 dienų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 5,
@@ -57,7 +57,7 @@
     "Fizinis ir juridinis asmuo visais atvejais.",
     "Tik valstybės institucijos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 6,
@@ -69,7 +69,7 @@
     "Bet kuriuo metu, jei pažeidimas sunkus.",
     "Tik per penkerius metus nuo pažeidimo padarymo."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 7,
@@ -81,7 +81,7 @@
     "Skundžiamas tik teismui.",
     "Skundžiamas tik prokurorui."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 8,
@@ -93,7 +93,7 @@
     "Gavo žodinį policijos perspėjimą.",
     "Buvo apklaustas administracinėje byloje."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 9,
@@ -105,7 +105,7 @@
     "Tik įspėjimas ir papeikimas.",
     "Bauda ir laisvės apribojimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 10,
@@ -117,7 +117,7 @@
     "Tik administracinių nusižengimų rūšys.",
     "Valstybės biudžeto sudarymo taisyklės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 11,
@@ -129,7 +129,7 @@
     "Savisaugos principas.",
     "Absoliutaus pavaldumo principas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 12,
@@ -141,7 +141,7 @@
     "Administracinė atsakomybė taikoma tik pareigūnams.",
     "Valstybė gali veikti be įstatymų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 13,
@@ -153,7 +153,7 @@
     "Darbo santykiai tarp darbuotojo ir darbdavio.",
     "Tarptautiniai santykiai tarp valstybių."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 14,
@@ -165,7 +165,7 @@
     "Atsakomybė kyla tik privačiam asmeniui.",
     "Santykiai nėra reglamentuojami įstatymų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 15,
@@ -177,7 +177,7 @@
     "Hipotezė, dispozicija, sankcija.",
     "Valdžia, pilietis, teismas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 16,
@@ -189,7 +189,7 @@
     "Santykiai grindžiami tik susitarimu.",
     "Administraciniai santykiai nėra privalomi."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 17,
@@ -201,7 +201,7 @@
     "Tik šalių susitarimu.",
     "Vien tik draudimu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 18,
@@ -213,7 +213,7 @@
     "Darbuotojas prašo atostogų.",
     "Asmenys savanoriškai susitaria dėl paslaugų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 19,
@@ -225,7 +225,7 @@
     "Privačių įmonių vidaus valdymas.",
     "Valstybės biudžeto planavimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 20,
@@ -237,7 +237,7 @@
     "Tik teisės aktų leidyba.",
     "Tik teismų veikla."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 21,
@@ -249,7 +249,7 @@
     "Tik darbo santykių reguliavimą.",
     "Tik civilinių ginčų nagrinėjimo tvarką."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 22,
@@ -261,7 +261,7 @@
     "Rungimosi principas.",
     "Kasacijos principas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 23,
@@ -273,7 +273,7 @@
     "Teismo nepriklausomumo principas.",
     "Kasacinio proceso principas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 24,
@@ -285,7 +285,7 @@
     "Tik fiziniai asmenys.",
     "Tik teismai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 25,
@@ -297,7 +297,7 @@
     "Tik baudžiamosios bylos.",
     "Tik darbo santykiai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 26,
@@ -309,7 +309,7 @@
     "Tik teisės.",
     "Teismo sprendimai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 27,
@@ -321,7 +321,7 @@
     "Konstitucijos keitimas referendumu.",
     "Tarptautinių sutarčių ratifikavimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 28,
@@ -333,7 +333,7 @@
     "Nuosprendžių priėmimas.",
     "Konstitucinių įstatymų leidyba."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 29,
@@ -345,7 +345,7 @@
     "Konstitucinis Teismas.",
     "Advokatūra."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 30,
@@ -357,7 +357,7 @@
     "Prokuratūra.",
     "Notarai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 31,
@@ -369,7 +369,7 @@
     "Aiškinti Konstituciją.",
     "Vykdyti kasacinį procesą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 32,
@@ -381,7 +381,7 @@
     "Advokatų veiklą.",
     "Notarų veiklą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 33,
@@ -393,7 +393,7 @@
     "Tik Administracinių nusižengimų kodeksas.",
     "Tik Prezidento dekretai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 34,
@@ -405,7 +405,7 @@
     "Leisti Vyriausybės nutarimus.",
     "Priimti administracinius nuosprendžius."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 35,
@@ -417,7 +417,7 @@
     "Seimo narius.",
     "Europos Parlamento narius."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 36,
@@ -429,7 +429,7 @@
     "Vykdyti teisingumą.",
     "Priimti teismo nuosprendžius."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 37,
@@ -441,7 +441,7 @@
     "Seimo Pirmininkas.",
     "Kariuomenės vadas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 38,
@@ -453,7 +453,7 @@
     "Tik teismai.",
     "Tik nevyriausybinės organizacijos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 39,
@@ -465,7 +465,7 @@
     "Advokatūra.",
     "Notarų rūmai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 40,
@@ -477,7 +477,7 @@
     "Tarptautinė sutartis.",
     "Privatus susitarimas tarp asmenų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 41,
@@ -489,7 +489,7 @@
     "Tik darbo santykius.",
     "Tik civilinius ginčus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 42,
@@ -501,7 +501,7 @@
     "Teisių ir pareigų įgyvendinimas.",
     "Administracinių santykių atsiradimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 43,
@@ -513,7 +513,7 @@
     "Teismo sprendimų apskundimas.",
     "Valstybės biudžeto sudarymas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 44,
@@ -525,7 +525,7 @@
     "Sankcija.",
     "Precedentas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 45,
@@ -537,7 +537,7 @@
     "Sankcija.",
     "Kolizija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 46,
@@ -549,7 +549,7 @@
     "Dispozicija.",
     "Subsidiarumas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 47,
@@ -561,7 +561,7 @@
     "Tik apskritys ir miestai.",
     "Tik savivaldybės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 48,
@@ -573,7 +573,7 @@
     "Darbo sutartis.",
     "Tarptautinė sutartis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 49,
@@ -585,7 +585,7 @@
     "Viešieji ir privatūs.",
     "Tarptautiniai ir nacionaliniai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 50,
@@ -597,7 +597,7 @@
     "Paso išdavimas.",
     "Baudos paskyrimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 51,
@@ -609,7 +609,7 @@
     "Įstatymas.",
     "Konstitucija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 52,
@@ -621,7 +621,7 @@
     "Teisės aktų leidybos procesas.",
     "Darbo ginčų nagrinėjimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 53,
@@ -633,7 +633,7 @@
     "Civilinių bylų mediacija.",
     "Notarinis procesas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 54,
@@ -645,7 +645,7 @@
     "Ginčas sprendžiamas tik administracinėje institucijoje.",
     "Ginčas sprendžiamas arbitraže."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 55,
@@ -657,7 +657,7 @@
     "Ginčas sprendžiamas tik policijoje.",
     "Ginčas sprendžiamas tik Seime."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 56,
@@ -669,7 +669,7 @@
     "Konstitucinis Teismas.",
     "Apylinkės teismas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 57,
@@ -681,7 +681,7 @@
     "Ginčai dėl paveldėjimo.",
     "Ginčai tarp valstybių."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 58,
@@ -693,7 +693,7 @@
     "Europos Žmogaus Teisių Teisme.",
     "Savivaldybėje."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 59,
@@ -705,7 +705,7 @@
     "Civilinė atsakomybė už sutarties pažeidimą.",
     "Drausminė atsakomybė darbovietėje."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 60,
@@ -717,7 +717,7 @@
     "Tik surinkti baudas.",
     "Tik apriboti asmens teises."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 61,
@@ -729,7 +729,7 @@
     "Nežinojimas apie įstatymą.",
     "Administracinio nurodymo nevykdymas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 62,
@@ -741,7 +741,7 @@
     "Nežinojimas apie taisykles.",
     "Baudos nesumokėjimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 63,
@@ -753,7 +753,7 @@
     "Tik nusikaltimas.",
     "Civilinės teisės pažeidimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 64,
@@ -765,7 +765,7 @@
     "Teismo nuosprendis.",
     "Tarptautinis pobūdis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 65,
@@ -777,7 +777,7 @@
     "Tarptautinė sutartis.",
     "Civilinis ieškinys."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 66,
@@ -789,7 +789,7 @@
     "Asmuo atsitiktinai padaro veiką.",
     "Asmuo nežino apie pasekmes."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 67,
@@ -801,7 +801,7 @@
     "Asmuo tyčia pažeidžia įstatymą.",
     "Asmuo atsisako vykdyti pareigas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 68,
@@ -813,7 +813,7 @@
     "Kasacinis skundas.",
     "Areštas pagal BK."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 69,
@@ -825,7 +825,7 @@
     "Viešieji darbai.",
     "Konfiskavimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 70,
@@ -837,7 +837,7 @@
     "Tik apriboti žmogaus teises.",
     "Tik užtikrinti viešąją tvarką."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 71,
@@ -849,7 +849,7 @@
     "Tik teismo sprendimai.",
     "Civilinės atsakomybės priemonės."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 72,
@@ -861,7 +861,7 @@
     "Kasacinis skundas.",
     "Amnestija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 73,
@@ -873,7 +873,7 @@
     "Paduodamas civilinis ieškinys.",
     "Skiriama baudžiamoji bausmė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 74,
@@ -885,7 +885,7 @@
     "Per 7 darbo dienas.",
     "Per 6 mėnesius."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 75,
@@ -897,7 +897,7 @@
     "Administracinėje teisėje šalys visada lygios.",
     "Civilinė teisė reguliuoja tik viešąjį administravimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 76,
@@ -909,7 +909,7 @@
     "Darbo santykius.",
     "Viešąjį administravimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 77,
@@ -921,7 +921,7 @@
     "Tik finansinius sandorius.",
     "Tik paveldėjimo klausimus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 78,
@@ -933,7 +933,7 @@
     "Nusikaltimus.",
     "Mokesčių sistemą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 79,
@@ -945,6 +945,6 @@
     "Darbo santykius.",
     "Civilinius ginčus."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]

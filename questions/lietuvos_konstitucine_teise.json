@@ -9,7 +9,7 @@
     "Tik teisinį išsilavinimą turintis asmuo.",
     "Lietuvos pilietis nuo 30 metų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Privalo vadovautis tik Vyriausybės nutarimais.",
     "Turi derinti sprendimus su Prezidentu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,7 +33,7 @@
     "Rinkimuose dalyvavo daugiau nei pusė rinkėjų.",
     "Išrinkti visi 141 Seimo nariai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 4,
@@ -45,7 +45,7 @@
     "Teismai ir prokuratūra.",
     "Policijos komisariatai ir pataisos įstaigos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 5,
@@ -57,7 +57,7 @@
     "Savivaldybių tarybų ir seniūnų rinkimai.",
     "Tik rinkimai į Europos Parlamentą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 6,
@@ -69,6 +69,6 @@
     "Vyriausybės nutarimai ir ministerijų įsakymai.",
     "Savivaldybių tarybų sprendimai ir teismų praktika."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]

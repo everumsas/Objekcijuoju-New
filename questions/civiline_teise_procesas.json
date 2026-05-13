@@ -9,7 +9,7 @@
     "Ekstraordinarinis procesas.",
     "Pretorinis procesas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Turto registracija ir steigėjo pilietybė.",
     "Valstybės kontrolė ir mokestinė registracija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,7 +33,7 @@
     "Procesines ir administracines.",
     "Civilines ir baudžiamąsias."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 4,
@@ -45,7 +45,7 @@
     "Ginčo turto buvimo vietą.",
     "Teismo pasirinkimą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 5,
@@ -57,7 +57,7 @@
     "Tik apygardos teismai.",
     "Apeliacinis teismas ir LAT."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 6,
@@ -69,7 +69,7 @@
     "Tik nepareiškiantys savarankiškų reikalavimų.",
     "Tik proceso stebėtojai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 7,
@@ -81,7 +81,7 @@
     "Lietuvos Aukščiausiajam Teismui.",
     "Tam pačiam apylinkės teismui."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 8,
@@ -93,7 +93,7 @@
     "Apygardos teismai.",
     "Konstitucinis Teismas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 9,
@@ -105,7 +105,7 @@
     "Per 20 dienų.",
     "Per 30 dienų."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 10,
@@ -117,7 +117,7 @@
     "Laikomas trečiuoju asmeniu.",
     "Visada laikomas byloje dalyvaujančiu asmeniu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 11,
@@ -129,7 +129,7 @@
     "Apeliacinio skundo padavimo tvarkos.",
     "Byloje dalyvaujančių asmenų procesinių teisių."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 12,
@@ -141,7 +141,7 @@
     "Laidavimas.",
     "Servitutas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 13,
@@ -153,7 +153,7 @@
     "Nuo notarinio patvirtinimo dienos.",
     "Nuo registracijos valstybės registre."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 14,
@@ -165,7 +165,7 @@
     "Tik individualus gyvenamasis namas.",
     "Tik valstybės nuosavybėje esantis būstas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 15,
@@ -177,7 +177,7 @@
     "Priima sprendimą be garso įrašo.",
     "Perduoda bylą aukštesnės instancijos teismui."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 16,
@@ -189,7 +189,7 @@
     "Administracines ir baudžiamąsias.",
     "Materialines ir procesines."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 17,
@@ -201,7 +201,7 @@
     "Teismo pasirinkimą.",
     "Savivaldybės teritoriją, kurioje kilo ginčas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 18,
@@ -213,7 +213,7 @@
     "Tik notarinė.",
     "Žodinė ir teisminė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 19,
@@ -225,7 +225,7 @@
     "Nuomos sutarčiai.",
     "Paskolos sutarčiai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 20,
@@ -237,7 +237,7 @@
     "Kai sandorį patvirtina teismas.",
     "Kai dalyvauja liudytojai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 21,
@@ -249,7 +249,7 @@
     "Sandoriai tarp juridinių asmenų.",
     "Sandoriai, kurie visada galioja."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 22,
@@ -261,7 +261,7 @@
     "Po vienerių metų.",
     "Nuo registracijos dienos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 23,
@@ -273,7 +273,7 @@
     "Sandoriai, kuriems nereikia šalių sutikimo.",
     "Sandoriai, sudaryti notarine forma."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 24,
@@ -285,7 +285,7 @@
     "Tik dėl žodinės formos.",
     "Tik dėl registracijos nebuvimo."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 25,
@@ -297,7 +297,7 @@
     "Niekinis galioja ilgiau nei nuginčijamas.",
     "Skirtumo nėra."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 26,
@@ -309,7 +309,7 @@
     "Privati ir valstybinė.",
     "Dalomoji ir nedalomoji."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 27,
@@ -321,7 +321,7 @@
     "Asmeninė ir viešoji.",
     "Registruota ir neregistruota."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 28,
@@ -333,7 +333,7 @@
     "Tik dalūs ir nedalūs.",
     "Tik suvartojamieji."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 29,
@@ -345,7 +345,7 @@
     "Daiktas, kuris priklauso valstybei.",
     "Daiktas, kuris yra nedalus."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 30,
@@ -357,7 +357,7 @@
     "Tik hipoteką.",
     "Tik turto adresą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 31,
@@ -369,7 +369,7 @@
     "Kai turtas priklauso valstybei.",
     "Kai nuosavybė nėra registruota."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 32,
@@ -381,7 +381,7 @@
     "Kai turtas yra nekilnojamasis.",
     "Kai turtas yra padalintas dalimis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 33,
@@ -393,7 +393,7 @@
     "Turto areštas.",
     "Turto registravimas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 34,
@@ -405,7 +405,7 @@
     "Administracinė atsakomybė už žalą.",
     "Sandorio forma."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 35,
@@ -417,7 +417,7 @@
     "Hipotezė, dispozicija ir sankcija.",
     "Kreditorius ir teismas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 36,
@@ -429,7 +429,7 @@
     "Tik neteisėti veiksmai.",
     "Žala ir administracinė nuobauda."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 37,
@@ -441,7 +441,7 @@
     "Kaltė neturi reikšmės.",
     "Kaltė nustatoma tik teismo sprendimu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 38,
@@ -453,7 +453,7 @@
     "Skirti administracinę nuobaudą.",
     "Apriboti asmens veiksnumą."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 39,
@@ -465,7 +465,7 @@
     "Administracinio akto priėmimas.",
     "Kreipimasis į savivaldybę."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 40,
@@ -477,7 +477,7 @@
     "Bet kuris pilnametis fizinis asmuo.",
     "Tik pelno siekianti įmonė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 41,
@@ -489,7 +489,7 @@
     "Terminas sudaryti sandorį.",
     "Teismo sprendimo vykdymo laikas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 42,
@@ -501,7 +501,7 @@
     "Asmuo netenka veiksnumo.",
     "Skiriama administracinė nuobauda."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 43,
@@ -513,7 +513,7 @@
     "Visada taikomi tik specialūs įstatymai.",
     "Taikomas tas įstatymas, kuris priimtas vėliau."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 44,
@@ -525,7 +525,7 @@
     "Tik advokato išlaidos.",
     "Tik teismo skirtos baudos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 45,
@@ -537,7 +537,7 @@
     "Valstybė.",
     "Abi šalys po lygiai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 46,
@@ -549,7 +549,7 @@
     "Kai byla nagrinėjama apeliacine tvarka.",
     "Kai byla susijusi su administraciniu nusižengimu."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 47,
@@ -561,7 +561,7 @@
     "Tik išimtiniais atvejais.",
     "Tik Lietuvos Aukščiausiajam Teismui."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 48,
@@ -573,7 +573,7 @@
     "Ikiteisminis tyrimas ir nuosprendžio vykdymas.",
     "Apklausa ir ekspertizė."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 49,
@@ -585,7 +585,7 @@
     "Tik atsakovas.",
     "Tik advokatas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 50,
@@ -597,7 +597,7 @@
     "Tik liudytojai.",
     "Tik ekspertizės aktai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 51,
@@ -609,7 +609,7 @@
     "Tik proceso šalys.",
     "Tik valstybės pareigūnas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 52,
@@ -621,7 +621,7 @@
     "Atstovauja šalims.",
     "Skiria nuobaudas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 53,
@@ -633,7 +633,7 @@
     "Byla perduodama kitam teismui.",
     "Byla paliekama nenagrinėta."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 54,
@@ -645,7 +645,7 @@
     "Ieškinys automatiškai patenkinamas.",
     "Byla perduodama prokuratūrai."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 55,
@@ -657,7 +657,7 @@
     "Liudytojas ir ekspertas.",
     "Advokatas ir antstolis."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 56,
@@ -669,7 +669,7 @@
     "Tik be savarankiškų reikalavimų.",
     "Tik valstybės institucijos."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 57,
@@ -681,6 +681,6 @@
     "Tik proceso šalys.",
     "Tik valstybės pareigūnai."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]

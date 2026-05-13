@@ -9,7 +9,7 @@
     "Tarnybinis pažeminimas ir administracinis areštas.",
     "Viešieji darbai ir deportacija."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Bet koks turto sugadinimas.",
     "Tik vagystė iš prekybos centro."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,6 +33,6 @@
     "Tik savanoriškas žalos atlyginimas.",
     "Administracinės nuobaudos sumokėjimas."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]

@@ -9,7 +9,7 @@
     "Pateikta valstybine kalba ir su visais priedais.",
     "Pateikta per vieną mėnesį nuo nacionalinio sprendimo priėmimo."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 2,
@@ -21,7 +21,7 @@
     "Nullum crimen sine lege.",
     "Dura lex sed lex."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 3,
@@ -33,7 +33,7 @@
     "NATO.",
     "Europos Taryboje."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 4,
@@ -45,7 +45,7 @@
     "Vidaus teisės aiškinimo principas.",
     "Teismo precedentas."
   ],
-  "correct": 1
+  "correct": 0
 },
 {
   "id": 5,
@@ -57,6 +57,6 @@
     "Europos Sąjungos institucijų ginčus.",
     "Civilines bylas tarp fizinių asmenų."
   ],
-  "correct": 1
+  "correct": 0
 }
 ]
