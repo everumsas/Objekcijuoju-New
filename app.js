@@ -1,6 +1,6 @@
 const STORAGE_KEY = "objektyvuju_progress_multi_v1";
 
-const QUESTIONS_VERSION = "20260510-2";
+const QUESTIONS_VERSION = "20260513-1";
 
 const QUESTION_FILES = [
 
