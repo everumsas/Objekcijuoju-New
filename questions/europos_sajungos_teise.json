@@ -1,0 +1,1010 @@
+[
+  {
+  "id": 1,
+  "category": "Europos Sąjungos teisė",
+  "question": "Antriniai ES šaltiniai?",
+  "options": [
+    "Rekomendacijos, direktyvos, reglamentai.",
+    "Konstitucija, kodeksai ir precedentai.",
+    "Nutartys, testamentai ir sutartys.",
+    "Įsakymai, potvarkiai ir savivaldybių sprendimai."
+  ],
+  "correct": 1
+},
+{
+  "id": 2,
+  "category": "Europos Sąjungos teisė",
+  "question": "Pagrindiniai ramsčiai, kuriuos sukūrė ES sutartis:",
+  "options": [
+    "Europos Bendrija, bendra užsienio ir saugumo politika, teisingumas ir vidaus reikalai.",
+    "Europos Parlamentas, Europos Komisija ir Europos Vadovų Taryba.",
+    "Ekonominė sąjunga, muitų sąjunga ir pinigų politika.",
+    "Konstitucinis Teismas, Europos Centrinis Bankas ir NATO."
+  ],
+  "correct": 1
+},
+{
+  "id": 3,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kelerių metų kadencijai yra skiriami Europos Teisingumo Teismo teisėjai?",
+  "options": [
+    "6 metams.",
+    "4 metams.",
+    "5 metams.",
+    "9 metams."
+  ],
+  "correct": 1
+},
+{
+  "id": 4,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokiais principais yra grįstas ES teisės ir nacionalinės teisės santykis?",
+  "options": [
+    "Tiesioginio taikymo ir ES teisės viršenybės principais.",
+    "Subsidiarumo ir decentralizacijos principais.",
+    "Nacionalinės teisės viršenybės principais.",
+    "Tik tarptautinių sutarčių viršenybės principais."
+  ],
+  "correct": 1
+},
+{
+  "id": 5,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas yra Europos Sąjungos teisė?",
+  "options": [
+    "Viršnacionalinė teisės sistema, taikoma visoms ES valstybėms narėms.",
+    "Tik tarptautinių sutarčių rinkinys.",
+    "Nacionalinės teisės dalis, galiojanti tik Lietuvoje.",
+    "Tik ekonominių santykių reguliavimo sistema."
+  ],
+  "correct": 1
+},
+{
+  "id": 6,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką reguliuoja Europos Sąjungos teisė?",
+  "options": [
+    "ES institucijų veiklą, valstybių narių tarpusavio santykius bei asmenų teises ir pareigas.",
+    "Tik baudžiamąją atsakomybę.",
+    "Tik valstybių narių ekonomiką.",
+    "Tik teismų veiklą."
+  ],
+  "correct": 1
+},
+{
+  "id": 7,
+  "category": "Europos Sąjungos teisė",
+  "question": "Koks yra ES teisės santykis su nacionaline teise?",
+  "options": [
+    "ES teisė turi viršenybę nacionalinės teisės atžvilgiu.",
+    "Nacionalinė teisė visada svarbesnė už ES teisę.",
+    "ES teisė galioja tik rekomendacijų forma.",
+    "ES teisė taikoma tik teismuose."
+  ],
+  "correct": 1
+},
+{
+  "id": 8,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri iš šių priežasčių laikoma viena iš ES atsiradimo prielaidų?",
+  "options": [
+    "Antrojo pasaulinio karo pasekmės.",
+    "Lietuvos nepriklausomybės atkūrimas.",
+    "Euro įvedimas.",
+    "NATO įkūrimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 9,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri grėsmė buvo viena iš ES kūrimosi priežasčių?",
+  "options": [
+    "Komunistinio režimo grėsmė.",
+    "Klimato kaitos grėsmė.",
+    "Migracijos krizė.",
+    "Technologijų plėtros grėsmė."
+  ],
+  "correct": 1
+},
+{
+  "id": 10,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas buvo vienas svarbiausių Europos Sąjungos pradininkų?",
+  "options": [
+    "Robertas Šumanas.",
+    "Napoleonas Bonapartas.",
+    "Jonas Basanavičius.",
+    "Abrahamas Linkolnas."
+  ],
+  "correct": 1
+},
+{
+  "id": 11,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kurį iš šių asmenų galima laikyti ES pradininku?",
+  "options": [
+    "Konradas Adenaueris.",
+    "Adolfas Hitleris.",
+    "Juozas Tumas-Vaižgantas.",
+    "Franklinas Ruzveltas."
+  ],
+  "correct": 1
+},
+{
+  "id": 12,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką 1950 m. gegužės 9 d. pasiūlė Robertas Šumanas?",
+  "options": [
+    "Integruoti Europos anglių ir plieno pramonę.",
+    "Įvesti eurą.",
+    "Sukurti NATO.",
+    "Įkurti Europos Parlamentą."
+  ],
+  "correct": 1
+},
+{
+  "id": 13,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kaip vadinamas Roberto Šumano pasiūlytas planas?",
+  "options": [
+    "Šumano planas.",
+    "Romos planas.",
+    "Mastrichto planas.",
+    "Lisabonos planas."
+  ],
+  "correct": 1
+},
+{
+  "id": 14,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia sutartis buvo pasirašyta 1951 m.?",
+  "options": [
+    "Europos anglių ir plieno bendrijos steigimo sutartis.",
+    "Europos Sąjungos steigimo sutartis.",
+    "Lisabonos sutartis.",
+    "Mastrichto sutartis."
+  ],
+  "correct": 1
+},
+{
+  "id": 15,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokie metai laikomi Europos Sąjungos pradžia?",
+  "options": [
+    "1952 m.",
+    "1993 m.",
+    "1957 m.",
+    "2004 m."
+  ],
+  "correct": 1
+},
+{
+  "id": 16,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kada buvo pasirašytos Romos sutartys?",
+  "options": [
+    "1957 m. kovo 25 d.",
+    "1950 m. gegužės 9 d.",
+    "1992 m. lapkričio 1 d.",
+    "1958 m. sausio 1 d."
+  ],
+  "correct": 1
+},
+{
+  "id": 17,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokios sutartys buvo pasirašytos Romoje 1957 m.?",
+  "options": [
+    "Europos ekonominės bendrijos ir Europos atominės energijos bendrijos steigimo sutartys.",
+    "Šengeno ir Lisabonos sutartys.",
+    "Mastrichto ir Nicos sutartys.",
+    "Europos žmogaus teisių ir NATO sutartys."
+  ],
+  "correct": 1
+},
+{
+  "id": 18,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kada įsigaliojo Romos sutartys?",
+  "options": [
+    "1958 m. sausio 1 d.",
+    "1957 m. kovo 25 d.",
+    "1993 m. lapkričio 1 d.",
+    "1952 m."
+  ],
+  "correct": 1
+},
+{
+  "id": 19,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri sutartis oficialiai sukūrė Europos Sąjungą?",
+  "options": [
+    "Mastrichto sutartis.",
+    "Romos sutartis.",
+    "Lisabonos sutartis.",
+    "Šengeno sutartis."
+  ],
+  "correct": 1
+},
+{
+  "id": 20,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kada įsigaliojo Mastrichto sutartis?",
+  "options": [
+    "1993 m. lapkričio 1 d.",
+    "1992 m. sausio 1 d.",
+    "1958 m. sausio 1 d.",
+    "2004 m. gegužės 1 d."
+  ],
+  "correct": 1
+},
+{
+  "id": 21,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokiais trimis ramsčiais buvo grindžiama ES pagal Mastrichto sutartį?",
+  "options": [
+    "Bendra rinkos, pinigų ir žemės ūkio politika; bendra užsienio ir saugumo politika; bendradarbiavimas teisingumo ir vidaus reikalų srityje.",
+    "Tik ekonomine ir pinigų politika.",
+    "Tik užsienio politika ir žmogaus teisėmis.",
+    "Tik teismų ir policijos bendradarbiavimu."
+  ],
+  "correct": 1
+},
+{
+  "id": 22,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas buvo įvesta pagal Mastrichto sutartį?",
+  "options": [
+    "ES pilietybė.",
+    "Nacionalinė valiuta.",
+    "Europos Konstitucija.",
+    "Šengeno erdvė."
+  ],
+  "correct": 1
+},
+{
+  "id": 23,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia valiuta buvo sukurta pagal Mastrichto sutartį?",
+  "options": [
+    "Euras.",
+    "Litas.",
+    "Frankas.",
+    "Markė."
+  ],
+  "correct": 1
+},
+{
+  "id": 24,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia institucija buvo įsteigta pagal Mastrichto sutartį?",
+  "options": [
+    "Europos Centrinis Bankas.",
+    "Europos Žmogaus Teisių Teismas.",
+    "Europos Komisija.",
+    "Europos Vadovų Taryba."
+  ],
+  "correct": 1
+},
+{
+  "id": 25,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kada buvo pasirašyta Lisabonos sutartis?",
+  "options": [
+    "2007 m.",
+    "1992 m.",
+    "1957 m.",
+    "2009 m."
+  ],
+  "correct": 1
+},
+{
+  "id": 26,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kada įsigaliojo Lisabonos sutartis?",
+  "options": [
+    "2009 m. gruodžio 1 d.",
+    "2007 m. sausio 1 d.",
+    "1993 m. lapkričio 1 d.",
+    "1958 m. sausio 1 d."
+  ],
+  "correct": 1
+},
+{
+  "id": 27,
+  "category": "Europos Sąjungos teisė",
+  "question": "Koks svarbus pokytis įvyko pagal Lisabonos sutartį?",
+  "options": [
+    "Europos Bendrija tapo Europos Sąjunga.",
+    "Buvo panaikintas Europos Parlamentas.",
+    "Buvo įvesta nauja valiuta.",
+    "Buvo panaikinta ES pilietybė."
+  ],
+  "correct": 1
+},
+{
+  "id": 28,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokios institucijos galios buvo sustiprintos pagal Lisabonos sutartį?",
+  "options": [
+    "Europos Parlamento.",
+    "Europos Centrinio Banko.",
+    "Europos Žmogaus Teisių Teismo.",
+    "NATO."
+  ],
+  "correct": 1
+},
+{
+  "id": 29,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką Lisabonos sutartis suteikė Europos Sąjungai?",
+  "options": [
+    "Daugiau demokratinės kontrolės.",
+    "Naują nacionalinę valiutą.",
+    "Karinį aljansą.",
+    "Galimybę naikinti nacionalinius teismus."
+  ],
+  "correct": 1
+},
+{
+  "id": 30,
+  "category": "Europos Sąjungos teisė",
+  "question": "Koks dokumentas tapo privalomas pagal Lisabonos sutartį?",
+  "options": [
+    "ES pagrindinių teisių chartija.",
+    "Europos žmogaus teisių konvencija.",
+    "NATO chartija.",
+    "JT chartija."
+  ],
+  "correct": 1
+},
+{
+  "id": 31,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas priskiriama ES teisės šaltiniams?",
+  "options": [
+    "Steigimo sutartys.",
+    "Tik nacionaliniai įstatymai.",
+    "Tik teismų sprendimai.",
+    "Tik papročiai."
+  ],
+  "correct": 1
+},
+{
+  "id": 32,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuris iš šių yra ES teisės šaltinis?",
+  "options": [
+    "ES institucijų teisės aktai.",
+    "Savivaldybių sprendimai.",
+    "Tik Konstitucija.",
+    "Policijos vidaus taisyklės."
+  ],
+  "correct": 1
+},
+{
+  "id": 33,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuris iš šių laikomas ES teisės šaltiniu?",
+  "options": [
+    "Bendrieji teisės principai.",
+    "Tik baudžiamieji įstatymai.",
+    "Tik tarptautiniai teismai.",
+    "Tik administraciniai nurodymai."
+  ],
+  "correct": 1
+},
+{
+  "id": 34,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ar teismų praktika laikoma ES teisės šaltiniu?",
+  "options": [
+    "Taip.",
+    "Ne.",
+    "Tik baudžiamosiose bylose.",
+    "Tik nacionaliniuose teismuose."
+  ],
+  "correct": 1
+},
+{
+  "id": 35,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas sudaro ES pirminę teisę?",
+  "options": [
+    "Steigimo sutartys, jų pakeitimai ir stojimo sutartys.",
+    "Tik reglamentai ir direktyvos.",
+    "Tik teismų praktika.",
+    "Tik rekomendacijos."
+  ],
+  "correct": 1
+},
+{
+  "id": 36,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri sutartis priskiriama ES pirminės teisės šaltiniams?",
+  "options": [
+    "Mastrichto sutartis.",
+    "Šengeno kodeksas.",
+    "Europos Parlamento reglamentas.",
+    "Komisijos rekomendacija."
+  ],
+  "correct": 1
+},
+{
+  "id": 37,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri sutartis yra vienas svarbiausių ES pirminės teisės šaltinių?",
+  "options": [
+    "Lisabonos sutartis.",
+    "NATO sutartis.",
+    "Jungtinių Tautų chartija.",
+    "Ženevos konvencija."
+  ],
+  "correct": 1
+},
+{
+  "id": 38,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokią juridinę galią turi ES pirminė teisė?",
+  "options": [
+    "Aukščiausią juridinę galią.",
+    "Tik rekomendacinę galią.",
+    "Mažesnę nei nacionaliniai įstatymai.",
+    "Laikiną galią."
+  ],
+  "correct": 1
+},
+{
+  "id": 39,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas yra ES antrinė teisė?",
+  "options": [
+    "ES institucijų priimti teisės aktai.",
+    "Valstybių narių konstitucijos.",
+    "Tarptautinės sutartys.",
+    "Teismų precedentai."
+  ],
+  "correct": 1
+},
+{
+  "id": 40,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuris iš šių priskiriamas ES antrinei teisei?",
+  "options": [
+    "Reglamentai.",
+    "Stojimo sutartys.",
+    "Mastrichto sutartis.",
+    "Lisabonos sutartis."
+  ],
+  "correct": 1
+},
+{
+  "id": 41,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuris ES teisės aktas taikomas tiesiogiai visose valstybėse narėse?",
+  "options": [
+    "Reglamentas.",
+    "Direktyva.",
+    "Nuomonė.",
+    "Rekomendacija."
+  ],
+  "correct": 1
+},
+{
+  "id": 42,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką nustato direktyva?",
+  "options": [
+    "Tikslą, kurį valstybė turi pasiekti.",
+    "Tiesiogiai taikomas taisykles.",
+    "Tik rekomendacijas teismams.",
+    "Baudžiamąją atsakomybę."
+  ],
+  "correct": 1
+},
+{
+  "id": 43,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kam yra privalomas ES sprendimas?",
+  "options": [
+    "Konkrečiam adresatui.",
+    "Visoms pasaulio valstybėms.",
+    "Tik Europos Parlamentui.",
+    "Tik fiziniams asmenims."
+  ],
+  "correct": 1
+},
+{
+  "id": 44,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokio pobūdžio yra rekomendacijos ir nuomonės?",
+  "options": [
+    "Neprivalomo pobūdžio aktai.",
+    "Privalomi visoms valstybėms.",
+    "Privalomi tik teismams.",
+    "Konstituciniai teisės aktai."
+  ],
+  "correct": 1
+},
+{
+  "id": 45,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kam atstovauja Europos Parlamentas?",
+  "options": [
+    "ES piliečiams.",
+    "Tik valstybių ministrams.",
+    "Teismams.",
+    "Europos Komisijai."
+  ],
+  "correct": 1
+},
+{
+  "id": 46,
+  "category": "Europos Sąjungos teisė",
+  "question": "Su kokia institucija Europos Parlamentas kartu priima teisės aktus?",
+  "options": [
+    "Europos Sąjungos Taryba.",
+    "Europos Komisija.",
+    "Europos Vadovų Taryba.",
+    "Europos Centrinis Bankas."
+  ],
+  "correct": 1
+},
+{
+  "id": 47,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kam atstovauja Europos Sąjungos Taryba?",
+  "options": [
+    "Valstybių narių ministrams.",
+    "ES piliečiams.",
+    "Teismams.",
+    "Europos Parlamentui."
+  ],
+  "correct": 1
+},
+{
+  "id": 48,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką kartu su Europos Parlamentu priima Europos Sąjungos Taryba?",
+  "options": [
+    "Teisės aktus.",
+    "Teismų sprendimus.",
+    "Tarptautinius nuosprendžius.",
+    "Konstitucijas."
+  ],
+  "correct": 1
+},
+{
+  "id": 49,
+  "category": "Europos Sąjungos teisė",
+  "question": "Iš ko sudaryta Europos Vadovų Taryba?",
+  "options": [
+    "Iš valstybių vadovų.",
+    "Iš teisėjų.",
+    "Iš prokurorų.",
+    "Iš savivaldybių merų."
+  ],
+  "correct": 1
+},
+{
+  "id": 50,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką nustato Europos Vadovų Taryba?",
+  "options": [
+    "Pagrindines ES politines kryptis.",
+    "Baudžiamąsias sankcijas.",
+    "Nacionalinius įstatymus.",
+    "Teismų kompetenciją."
+  ],
+  "correct": 1
+},
+{
+  "id": 51,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia institucija siūlo ES teisės aktus?",
+  "options": [
+    "Europos Komisija.",
+    "Europos Parlamentas.",
+    "Europos Vadovų Taryba.",
+    "Europos Centrinis Bankas."
+  ],
+  "correct": 1
+},
+{
+  "id": 52,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri institucija prižiūri ES teisės laikymąsi?",
+  "options": [
+    "Europos Komisija.",
+    "Europos Parlamentas.",
+    "Europos Sąjungos Taryba.",
+    "Europos Vadovų Taryba."
+  ],
+  "correct": 1
+},
+{
+  "id": 53,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia yra pagrindinė Europos Sąjungos Teisingumo Teismo funkcija?",
+  "options": [
+    "Aiškinti ir užtikrinti vienodą ES teisės taikymą.",
+    "Priimti nacionalinius įstatymus.",
+    "Vykdyti pinigų politiką.",
+    "Kontroliuoti savivaldybių veiklą."
+  ],
+  "correct": 1
+},
+{
+  "id": 54,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką užtikrina Europos Sąjungos Teisingumo Teismas?",
+  "options": [
+    "Vienodą ES teisės taikymą.",
+    "Nacionalinių teismų nepriklausomumą.",
+    "Mokesčių surinkimą.",
+    "Valstybių sienų apsaugą."
+  ],
+  "correct": 1
+},
+{
+  "id": 55,
+  "category": "Europos Sąjungos teisė",
+  "question": "Už ką atsakingas Europos Centrinis Bankas?",
+  "options": [
+    "Už euro stabilumą ir pinigų politiką.",
+    "Už baudžiamosios teisės taikymą.",
+    "Už ES teisės aktų leidybą.",
+    "Už tarptautinių sutarčių sudarymą."
+  ],
+  "correct": 1
+},
+{
+  "id": 56,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia institucija atsakinga už euro stabilumą?",
+  "options": [
+    "Europos Centrinis Bankas.",
+    "Europos Parlamentas.",
+    "Europos Komisija.",
+    "Audito Rūmai."
+  ],
+  "correct": 1
+},
+{
+  "id": 57,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia institucija tikrina ES finansų naudojimą?",
+  "options": [
+    "Audito Rūmai.",
+    "Europos Vadovų Taryba.",
+    "Europos Komisija.",
+    "Europos Parlamentas."
+  ],
+  "correct": 1
+},
+{
+  "id": 58,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką tikrina Audito Rūmai?",
+  "options": [
+    "ES finansų naudojimą.",
+    "Nacionalinių teismų veiklą.",
+    "Baudžiamąsias bylas.",
+    "Europos Parlamento rinkimus."
+  ],
+  "correct": 1
+},
+{
+  "id": 59,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas yra ESTT?",
+  "options": [
+    "Europos Sąjungos institucija.",
+    "Europos Tarybos institucija.",
+    "Nacionalinis teismas.",
+    "Tarptautinis baudžiamasis teismas."
+  ],
+  "correct": 1
+},
+{
+  "id": 60,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kokia yra pagrindinė ESTT funkcija?",
+  "options": [
+    "Aiškinti ES teisę.",
+    "Tirti karo nusikaltimus.",
+    "Priimti nacionalinius įstatymus.",
+    "Kontroliuoti rinkimus."
+  ],
+  "correct": 1
+},
+{
+  "id": 61,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką užtikrina ESTT?",
+  "options": [
+    "Vidaus rinkos veikimą.",
+    "Karinį bendradarbiavimą.",
+    "Savivaldybių finansavimą.",
+    "Nacionalinių konstitucijų laikymąsi."
+  ],
+  "correct": 1
+},
+{
+  "id": 62,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kam priklauso EŽTT?",
+  "options": [
+    "Europos Tarybai.",
+    "Europos Sąjungai.",
+    "Jungtinėms Tautoms.",
+    "NATO."
+  ],
+  "correct": 1
+},
+{
+  "id": 63,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką nagrinėja EŽTT?",
+  "options": [
+    "Žmogaus teisių pažeidimus pagal Europos žmogaus teisių konvenciją.",
+    "ES teisės aktų projektus.",
+    "Nacionalinius rinkimus.",
+    "Administracinius ginčus."
+  ],
+  "correct": 1
+},
+{
+  "id": 64,
+  "category": "Europos Sąjungos teisė",
+  "question": "Pagal kokį dokumentą EŽTT nagrinėja žmogaus teisių pažeidimus?",
+  "options": [
+    "Europos žmogaus teisių konvenciją.",
+    "Lisabonos sutartį.",
+    "Romos statutą.",
+    "Mastrichto sutartį."
+  ],
+  "correct": 1
+},
+{
+  "id": 65,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ar Europos Sąjunga yra EŽTK narė?",
+  "options": [
+    "Ne.",
+    "Taip.",
+    "Tik iš dalies.",
+    "Tik nuo Lisabonos sutarties."
+  ],
+  "correct": 1
+},
+{
+  "id": 66,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kada pradėjo veikti ES vidaus rinka?",
+  "options": [
+    "1993 m. sausio 1 d.",
+    "1992 m. lapkričio 1 d.",
+    "2004 m. gegužės 1 d.",
+    "1958 m. sausio 1 d."
+  ],
+  "correct": 1
+},
+{
+  "id": 67,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas yra ES vidaus rinka?",
+  "options": [
+    "Erdvė be vidaus sienų, kur užtikrinamos keturios pagrindinės laisvės.",
+    "Tik bendros valiutos sistema.",
+    "Tik ekonominis valstybių susitarimas.",
+    "ES institucijų veiklos teritorija."
+  ],
+  "correct": 1
+},
+{
+  "id": 68,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kiek pagrindinių laisvių užtikrina ES vidaus rinka?",
+  "options": [
+    "Keturias.",
+    "Dvi.",
+    "Penkias.",
+    "Septynias."
+  ],
+  "correct": 1
+},
+{
+  "id": 69,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri iš šių yra viena iš keturių pagrindinių ES laisvių?",
+  "options": [
+    "Laisvas asmenų judėjimas.",
+    "Laisvas kariuomenės judėjimas.",
+    "Laisvas teismų steigimas.",
+    "Laisvas savivaldybių finansavimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 70,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri iš šių yra viena iš keturių pagrindinių ES laisvių?",
+  "options": [
+    "Laisvas prekių judėjimas.",
+    "Laisvas baudžiamosios teisės taikymas.",
+    "Laisvas mokesčių nustatymas.",
+    "Laisvas teismų sprendimų keitimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 71,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri iš šių yra viena iš keturių pagrindinių ES laisvių?",
+  "options": [
+    "Laisvas paslaugų judėjimas.",
+    "Laisvas konstitucijų keitimas.",
+    "Laisvas baudų skyrimas.",
+    "Laisvas teismų reorganizavimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 72,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri iš šių yra viena iš keturių pagrindinių ES laisvių?",
+  "options": [
+    "Laisvas kapitalo judėjimas.",
+    "Laisvas ministerijų steigimas.",
+    "Laisvas teismų finansavimas.",
+    "Laisvas prezidentų rinkimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 73,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką reiškia tiesioginio taikymo principas?",
+  "options": [
+    "Asmenys gali tiesiogiai remtis ES teise nacionaliniuose teismuose.",
+    "ES teisė taikoma tik Europos Sąjungos Teisingumo Teisme.",
+    "Nacionaliniai teismai negali taikyti ES teisės.",
+    "ES teisė taikoma tik valstybėms narėms."
+  ],
+  "correct": 1
+},
+{
+  "id": 74,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri byla susijusi su tiesioginio taikymo principu?",
+  "options": [
+    "Van Gend & Loos (1963).",
+    "Costa v. ENEL (1964).",
+    "Mastrichto byla.",
+    "Lisabonos byla."
+  ],
+  "correct": 1
+},
+{
+  "id": 75,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką reiškia ES teisės viršenybės principas?",
+  "options": [
+    "Jei nacionalinė teisė prieštarauja ES teisei, taikoma ES teisė.",
+    "Nacionalinė teisė visada turi viršenybę.",
+    "ES teisė taikoma tik rekomendacijų forma.",
+    "ES teisė galioja tik tarptautiniuose teismuose."
+  ],
+  "correct": 1
+},
+{
+  "id": 76,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri byla susijusi su ES teisės viršenybės principu?",
+  "options": [
+    "Costa v. ENEL (1964).",
+    "Van Gend & Loos (1963).",
+    "Nicos byla.",
+    "Romos byla."
+  ],
+  "correct": 1
+},
+{
+  "id": 77,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką reiškia subsidiarumo principas?",
+  "options": [
+    "ES veikia tik tada, kai valstybės narės pačios negali tinkamai pasiekti tikslų.",
+    "ES visada turi veikti vietoje valstybių narių.",
+    "Valstybės negali priimti savo įstatymų.",
+    "ES teisė taikoma tik ekonomikos srityje."
+  ],
+  "correct": 1
+},
+{
+  "id": 78,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką reiškia lygybės principas ES teisėje?",
+  "options": [
+    "Panašioje situacijoje esantys asmenys turi būti vertinami vienodai.",
+    "Visi asmenys turi vienodas pajamas.",
+    "Valstybės narės negali skirtis savo teisės sistemomis.",
+    "Tik ES institucijos yra lygios."
+  ],
+  "correct": 1
+},
+{
+  "id": 79,
+  "category": "Europos Sąjungos teisė",
+  "question": "Ką draudžia lygybės principas?",
+  "options": [
+    "Diskriminaciją.",
+    "Tarptautines sutartis.",
+    "ES teisės taikymą.",
+    "Prekių judėjimą."
+  ],
+  "correct": 1
+},
+{
+  "id": 80,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas yra tiesioginė diskriminacija?",
+  "options": [
+    "Kai asmeniui taikomos blogesnės sąlygos dėl jo požymių.",
+    "Kai visi asmenys vertinami vienodai.",
+    "Kai taikoma neutrali taisyklė.",
+    "Kai valstybė priima naują įstatymą."
+  ],
+  "correct": 1
+},
+{
+  "id": 81,
+  "category": "Europos Sąjungos teisė",
+  "question": "Dėl kokių požymių gali pasireikšti tiesioginė diskriminacija?",
+  "options": [
+    "Lyties, pilietybės, kalbos, religijos ir kitų požymių.",
+    "Tik amžiaus.",
+    "Tik pilietybės.",
+    "Tik socialinės padėties."
+  ],
+  "correct": 1
+},
+{
+  "id": 82,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri byla pateikiama kaip tiesioginės diskriminacijos pavyzdys?",
+  "options": [
+    "Ian William Cowan byla.",
+    "Costa v. ENEL byla.",
+    "Van Gend & Loos byla.",
+    "Mastrichto byla."
+  ],
+  "correct": 1
+},
+{
+  "id": 83,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas yra netiesioginė diskriminacija?",
+  "options": [
+    "Kai neutrali taisyklė faktiškai blogina tam tikros grupės padėtį.",
+    "Kai asmeniui tiesiogiai taikomos blogesnės sąlygos.",
+    "Kai diskriminacija draudžiama įstatymu.",
+    "Kai visi asmenys turi vienodas teises."
+  ],
+  "correct": 1
+},
+{
+  "id": 84,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kuri byla yra netiesioginės diskriminacijos pavyzdys?",
+  "options": [
+    "Italija prieš Komisiją dėl kalbų vartojimo konkursuose.",
+    "Van Gend & Loos byla.",
+    "Costa v. ENEL byla.",
+    "Ian William Cowan byla."
+  ],
+  "correct": 1
+}
+]

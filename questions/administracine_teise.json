@@ -1,0 +1,950 @@
+[
+  {
+  "id": 1,
+  "category": "Administracinė teisė",
+  "question": "Asmuo, padaręs administracinį nusižengimą, atsako pagal įstatymus:",
+  "options": [
+    "Galiojančius administracinės atsakomybės procedūrų taikymo metu.",
+    "Galiojusius jo gimimo metu.",
+    "Kurie bus priimti po teismo sprendimo.",
+    "Tik pagal savivaldybės taisykles."
+  ],
+  "correct": 1
+},
+{
+  "id": 2,
+  "category": "Administracinė teisė",
+  "question": "Nuo kokio amžiaus galima taikyti administracinę atsakomybę:",
+  "options": [
+    "Nuo 16 metų.",
+    "Nuo 14 metų.",
+    "Nuo 18 metų.",
+    "Nuo 21 metų."
+  ],
+  "correct": 1
+},
+{
+  "id": 3,
+  "category": "Administracinė teisė",
+  "question": "Kokios yra administracinių nuobaudų rūšys?",
+  "options": [
+    "Įspėjimas; bauda; viešieji darbai.",
+    "Areštas; laisvės atėmimas; deportacija.",
+    "Tarnybinis pažeminimas; papeikimas; sulaikymas.",
+    "Turto konfiskavimas; lygtinis paleidimas; kardomasis kalinimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 4,
+  "category": "Administracinė teisė",
+  "question": "Koks yra administracinės nuobaudos paskyrimo terminas?",
+  "options": [
+    "Administracinė nuobauda gali būti paskirta ne vėliau kaip per dvejus metus nuo administracinio nusižengimo padarymo dienos, o trunkamojo administracinio nusižengimo atveju – per dvejus metus nuo jo paaiškėjimo dienos.",
+    "Administracinė nuobauda gali būti paskirta tik per vieną mėnesį nuo pažeidimo padarymo.",
+    "Administracinė atsakomybė netaikoma po penkerių metų nuo pažeidimo padarymo.",
+    "Administracinė nuobauda gali būti paskirta tik teismo sprendimu per 10 dienų."
+  ],
+  "correct": 1
+},
+{
+  "id": 5,
+  "category": "Administracinė teisė",
+  "question": "Už administracinio nusižengimo padarymą pagal Administracinių nusižengimų kodeksą atsako:",
+  "options": [
+    "Tik fizinis asmuo.",
+    "Tik juridinis asmuo.",
+    "Fizinis ir juridinis asmuo visais atvejais.",
+    "Tik valstybės institucijos."
+  ],
+  "correct": 1
+},
+{
+  "id": 6,
+  "category": "Administracinė teisė",
+  "question": "Administracinė nuobauda gali būti paskirta:",
+  "options": [
+    "Ne vėliau kaip per dvejus metus nuo administracinio nusižengimo padarymo dienos, o trunkamojo nusižengimo atveju – per dvejus metus nuo jo paaiškėjimo dienos.",
+    "Tik per vieną mėnesį nuo pažeidimo padarymo.",
+    "Bet kuriuo metu, jei pažeidimas sunkus.",
+    "Tik per penkerius metus nuo pažeidimo padarymo."
+  ],
+  "correct": 1
+},
+{
+  "id": 7,
+  "category": "Administracinė teisė",
+  "question": "Į administracinio nusižengimo protokolą įrašomas pasiūlymas asmeniui savo noru sumokėti sankcijoje numatytą minimalią baudą. Administracinis nurodymas yra:",
+  "options": [
+    "Neskundžiamas.",
+    "Skundžiamas per 30 dienų.",
+    "Skundžiamas tik teismui.",
+    "Skundžiamas tik prokurorui."
+  ],
+  "correct": 1
+},
+{
+  "id": 8,
+  "category": "Administracinė teisė",
+  "question": "Asmuo laikomas padariusiu administracinį nusižengimą, kai:",
+  "options": [
+    "Yra įvykdęs administracinį nurodymą arba Lietuvos Respublikos administracinių nusižengimų kodekso nustatyta tvarka įsiteisėjus nutarimui, kuriuo asmuo pripažįstamas padariusiu administracinį nusižengimą.",
+    "Yra tik įtariamas padaręs administracinį nusižengimą.",
+    "Gavo žodinį policijos perspėjimą.",
+    "Buvo apklaustas administracinėje byloje."
+  ],
+  "correct": 1
+},
+{
+  "id": 9,
+  "category": "Administracinė teisė",
+  "question": "Padariusiam administracinį nusižengimą asmeniui gali būti skiriamos šios administracinės nuobaudos:",
+  "options": [
+    "Įspėjimas; bauda; viešieji darbai.",
+    "Areštas; laisvės atėmimas; deportacija.",
+    "Tik įspėjimas ir papeikimas.",
+    "Bauda ir laisvės apribojimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 10,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinės teisės principai?",
+  "options": [
+    "Pagrindinės idėjos ir nuostatos, kuriomis grindžiamas viešasis administravimas ir administracinės teisės reguliavimas.",
+    "Teismų priimami nuosprendžiai.",
+    "Tik administracinių nusižengimų rūšys.",
+    "Valstybės biudžeto sudarymo taisyklės."
+  ],
+  "correct": 1
+},
+{
+  "id": 11,
+  "category": "Administracinė teisė",
+  "question": "Kuris iš šių yra administracinės teisės principas?",
+  "options": [
+    "Teisėtumo principas.",
+    "Kaltumo prezumpcija.",
+    "Savisaugos principas.",
+    "Absoliutaus pavaldumo principas."
+  ],
+  "correct": 1
+},
+{
+  "id": 12,
+  "category": "Administracinė teisė",
+  "question": "Ką reiškia teisėtumo principas administracinėje teisėje?",
+  "options": [
+    "Viešojo administravimo subjektai gali veikti tik pagal įstatymus.",
+    "Visi sprendimai priimami tik teisme.",
+    "Administracinė atsakomybė taikoma tik pareigūnams.",
+    "Valstybė gali veikti be įstatymų."
+  ],
+  "correct": 1
+},
+{
+  "id": 13,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administraciniai teisiniai santykiai?",
+  "options": [
+    "Įstatymais reglamentuoti visuomeniniai santykiai, atsirandantys vykdant viešąjį arba vidaus administravimą.",
+    "Tik civiliniai santykiai tarp asmenų.",
+    "Darbo santykiai tarp darbuotojo ir darbdavio.",
+    "Tarptautiniai santykiai tarp valstybių."
+  ],
+  "correct": 1
+},
+{
+  "id": 14,
+  "category": "Administracinė teisė",
+  "question": "Kuris požymis būdingas administraciniams teisiniams santykiams?",
+  "options": [
+    "Viena šalis turi valdinius įgaliojimus.",
+    "Santykiai visada grindžiami šalių lygybe.",
+    "Atsakomybė kyla tik privačiam asmeniui.",
+    "Santykiai nėra reglamentuojami įstatymų."
+  ],
+  "correct": 1
+},
+{
+  "id": 15,
+  "category": "Administracinė teisė",
+  "question": "Kokie yra administracinių teisinių santykių struktūros elementai?",
+  "options": [
+    "Subjektas, objektas, turinys.",
+    "Ieškovas, atsakovas, teisėjas.",
+    "Hipotezė, dispozicija, sankcija.",
+    "Valdžia, pilietis, teismas."
+  ],
+  "correct": 1
+},
+{
+  "id": 16,
+  "category": "Administracinė teisė",
+  "question": "Ką reiškia imperatyvus metodas administracinėje teisėje?",
+  "options": [
+    "Viena santykio šalis turi valdinius įgaliojimus, o kita privalo paklusti.",
+    "Abi šalys yra visiškai lygios.",
+    "Santykiai grindžiami tik susitarimu.",
+    "Administraciniai santykiai nėra privalomi."
+  ],
+  "correct": 1
+},
+{
+  "id": 17,
+  "category": "Administracinė teisė",
+  "question": "Kaip pasireiškia imperatyvus santykis administracinėje teisėje?",
+  "options": [
+    "Įpareigojimu, draudimu ir įgalinimu.",
+    "Tik rekomendacijomis.",
+    "Tik šalių susitarimu.",
+    "Vien tik draudimu."
+  ],
+  "correct": 1
+},
+{
+  "id": 18,
+  "category": "Administracinė teisė",
+  "question": "Kuris pavyzdys atspindi imperatyvų santykį administracinėje teisėje?",
+  "options": [
+    "Policijos pareigūnas skiria baudą, o asmuo privalo vykdyti teisėtus nurodymus.",
+    "Du asmenys sudaro pirkimo–pardavimo sutartį.",
+    "Darbuotojas prašo atostogų.",
+    "Asmenys savanoriškai susitaria dėl paslaugų."
+  ],
+  "correct": 1
+},
+{
+  "id": 19,
+  "category": "Administracinė teisė",
+  "question": "Kas yra viešasis administravimas?",
+  "options": [
+    "Teisės aktais reglamentuota viešojo administravimo subjektų veikla, skirta įgyvendinti teisės aktus.",
+    "Tik teismų vykdoma veikla.",
+    "Privačių įmonių vidaus valdymas.",
+    "Valstybės biudžeto planavimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 20,
+  "category": "Administracinė teisė",
+  "question": "Kas sudaro viešąjį administravimą?",
+  "options": [
+    "Administracinis reglamentavimas, administracinių sprendimų priėmimas, administracinių paslaugų teikimas, priežiūra ir kontrolė.",
+    "Tik administracinių baudų skyrimas.",
+    "Tik teisės aktų leidyba.",
+    "Tik teismų veikla."
+  ],
+  "correct": 1
+},
+{
+  "id": 21,
+  "category": "Administracinė teisė",
+  "question": "Ką nustato Lietuvos Respublikos viešojo administravimo įstatymas?",
+  "options": [
+    "Viešojo administravimo principus, subjektų sistemą, administracines procedūras ir teisę apskųsti administracinius sprendimus.",
+    "Tik baudžiamosios teisės principus.",
+    "Tik darbo santykių reguliavimą.",
+    "Tik civilinių ginčų nagrinėjimo tvarką."
+  ],
+  "correct": 1
+},
+{
+  "id": 22,
+  "category": "Administracinė teisė",
+  "question": "Kuris principas yra numatytas Viešojo administravimo įstatyme?",
+  "options": [
+    "Objektyvumo principas.",
+    "Kaltumo principas.",
+    "Rungimosi principas.",
+    "Kasacijos principas."
+  ],
+  "correct": 1
+},
+{
+  "id": 23,
+  "category": "Administracinė teisė",
+  "question": "Kuris iš šių principų priklauso Viešojo administravimo įstatymo principams?",
+  "options": [
+    "Vieno langelio principas.",
+    "Nekaltumo prezumpcijos principas.",
+    "Teismo nepriklausomumo principas.",
+    "Kasacinio proceso principas."
+  ],
+  "correct": 1
+},
+{
+  "id": 24,
+  "category": "Administracinė teisė",
+  "question": "Kas gali būti administracinio teisinio santykio subjektas?",
+  "options": [
+    "Fiziniai arba juridiniai asmenys, turintys administracinį teisnumą ir veiksnumą.",
+    "Tik valstybės institucijos.",
+    "Tik fiziniai asmenys.",
+    "Tik teismai."
+  ],
+  "correct": 1
+},
+{
+  "id": 25,
+  "category": "Administracinė teisė",
+  "question": "Kas gali būti administracinio teisinio santykio objektas?",
+  "options": [
+    "Viešoji tvarka, saugumas, turtas, administraciniai sprendimai.",
+    "Tik nekilnojamasis turtas.",
+    "Tik baudžiamosios bylos.",
+    "Tik darbo santykiai."
+  ],
+  "correct": 1
+},
+{
+  "id": 26,
+  "category": "Administracinė teisė",
+  "question": "Kas sudaro administracinio teisinio santykio turinį?",
+  "options": [
+    "Subjektinės teisės ir pareigos.",
+    "Tik pareigos.",
+    "Tik teisės.",
+    "Teismo sprendimai."
+  ],
+  "correct": 1
+},
+{
+  "id": 27,
+  "category": "Administracinė teisė",
+  "question": "Kuri iš šių yra vykdomosios valdžios funkcija?",
+  "options": [
+    "Viešosios tvarkos užtikrinimas.",
+    "Teisingumo vykdymas civilinėse bylose.",
+    "Konstitucijos keitimas referendumu.",
+    "Tarptautinių sutarčių ratifikavimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 28,
+  "category": "Administracinė teisė",
+  "question": "Kuri iš šių yra vykdomosios valdžios funkcija?",
+  "options": [
+    "Žmogaus teisių apsauga.",
+    "Kasacinis bylų nagrinėjimas.",
+    "Nuosprendžių priėmimas.",
+    "Konstitucinių įstatymų leidyba."
+  ],
+  "correct": 1
+},
+{
+  "id": 29,
+  "category": "Administracinė teisė",
+  "question": "Kuris subjektas priklauso vykdomajai valdžiai?",
+  "options": [
+    "Vyriausybė.",
+    "Lietuvos Aukščiausiasis Teismas.",
+    "Konstitucinis Teismas.",
+    "Advokatūra."
+  ],
+  "correct": 1
+},
+{
+  "id": 30,
+  "category": "Administracinė teisė",
+  "question": "Kuris subjektas priskiriamas vykdomosios valdžios institucijoms?",
+  "options": [
+    "Ministerijos.",
+    "Teismai.",
+    "Prokuratūra.",
+    "Notarai."
+  ],
+  "correct": 1
+},
+{
+  "id": 31,
+  "category": "Administracinė teisė",
+  "question": "Kuri yra viena iš pagrindinių Lietuvos Respublikos Vyriausybės funkcijų?",
+  "options": [
+    "Vykdyti įstatymus.",
+    "Priimti nuosprendžius baudžiamosiose bylose.",
+    "Aiškinti Konstituciją.",
+    "Vykdyti kasacinį procesą."
+  ],
+  "correct": 1
+},
+{
+  "id": 32,
+  "category": "Administracinė teisė",
+  "question": "Ką koordinuoja Lietuvos Respublikos Vyriausybė?",
+  "options": [
+    "Ministerijų veiklą.",
+    "Teismų veiklą.",
+    "Advokatų veiklą.",
+    "Notarų veiklą."
+  ],
+  "correct": 1
+},
+{
+  "id": 33,
+  "category": "Administracinė teisė",
+  "question": "Kokiu teisiniu pagrindu grindžiama Lietuvos Respublikos Vyriausybės veikla?",
+  "options": [
+    "LR Konstitucija ir Vyriausybės įstatymas.",
+    "Tik Civilinis kodeksas.",
+    "Tik Administracinių nusižengimų kodeksas.",
+    "Tik Prezidento dekretai."
+  ],
+  "correct": 1
+},
+{
+  "id": 34,
+  "category": "Administracinė teisė",
+  "question": "Kuri iš šių yra Lietuvos Respublikos Prezidento funkcija?",
+  "options": [
+    "Atstovauti valstybei.",
+    "Nagrinėti kasacines bylas.",
+    "Leisti Vyriausybės nutarimus.",
+    "Priimti administracinius nuosprendžius."
+  ],
+  "correct": 1
+},
+{
+  "id": 35,
+  "category": "Administracinė teisė",
+  "question": "Ką skiria Lietuvos Respublikos Prezidentas?",
+  "options": [
+    "Ministrą Pirmininką.",
+    "Savivaldybių tarybas.",
+    "Seimo narius.",
+    "Europos Parlamento narius."
+  ],
+  "correct": 1
+},
+{
+  "id": 36,
+  "category": "Administracinė teisė",
+  "question": "Kuri pareiga priklauso Lietuvos Respublikos Prezidentui?",
+  "options": [
+    "Pasirašyti įstatymus.",
+    "Tvirtinti savivaldybių biudžetus.",
+    "Vykdyti teisingumą.",
+    "Priimti teismo nuosprendžius."
+  ],
+  "correct": 1
+},
+{
+  "id": 37,
+  "category": "Administracinė teisė",
+  "question": "Kas yra vyriausiasis ginkluotųjų pajėgų vadas Lietuvoje?",
+  "options": [
+    "Lietuvos Respublikos Prezidentas.",
+    "Ministras Pirmininkas.",
+    "Seimo Pirmininkas.",
+    "Kariuomenės vadas."
+  ],
+  "correct": 1
+},
+{
+  "id": 38,
+  "category": "Administracinė teisė",
+  "question": "Kas yra centrinės vykdomosios valdžios institucijos?",
+  "options": [
+    "Institucijos, kurių veikla apima visą Lietuvos teritoriją.",
+    "Institucijos, veikiančios tik savivaldybėse.",
+    "Tik teismai.",
+    "Tik nevyriausybinės organizacijos."
+  ],
+  "correct": 1
+},
+{
+  "id": 39,
+  "category": "Administracinė teisė",
+  "question": "Kuri institucija priskiriama centrinės vykdomosios valdžios institucijoms?",
+  "options": [
+    "Valstybinė mokesčių inspekcija.",
+    "Apylinkės teismas.",
+    "Advokatūra.",
+    "Notarų rūmai."
+  ],
+  "correct": 1
+},
+{
+  "id": 40,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinės teisės norma?",
+  "options": [
+    "Valstybės nustatyta elgesio taisyklė, reguliuojanti viešojo administravimo santykius.",
+    "Teismo priimtas nuosprendis.",
+    "Tarptautinė sutartis.",
+    "Privatus susitarimas tarp asmenų."
+  ],
+  "correct": 1
+},
+{
+  "id": 41,
+  "category": "Administracinė teisė",
+  "question": "Ką reguliuoja administracinės teisės norma?",
+  "options": [
+    "Viešojo administravimo veiklą, institucijų kompetenciją, asmenų teises ir pareigas bei administracinę atsakomybę.",
+    "Tik baudžiamąją atsakomybę.",
+    "Tik darbo santykius.",
+    "Tik civilinius ginčus."
+  ],
+  "correct": 1
+},
+{
+  "id": 42,
+  "category": "Administracinė teisė",
+  "question": "Kuri yra pirmoji administracinio teisinio reguliavimo stadija?",
+  "options": [
+    "Teisės normų sukūrimas.",
+    "Kontrolė ir atsakomybė.",
+    "Teisių ir pareigų įgyvendinimas.",
+    "Administracinių santykių atsiradimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 43,
+  "category": "Administracinė teisė",
+  "question": "Kuri stadija reiškia administracinės teisės normų įgyvendinimą praktikoje?",
+  "options": [
+    "Teisės normų taikymas.",
+    "Normų panaikinimas.",
+    "Teismo sprendimų apskundimas.",
+    "Valstybės biudžeto sudarymas."
+  ],
+  "correct": 1
+},
+{
+  "id": 44,
+  "category": "Administracinė teisė",
+  "question": "Kuri teisės normos dalis nurodo, kada norma taikoma?",
+  "options": [
+    "Hipotezė.",
+    "Dispozicija.",
+    "Sankcija.",
+    "Precedentas."
+  ],
+  "correct": 1
+},
+{
+  "id": 45,
+  "category": "Administracinė teisė",
+  "question": "Kuri teisės normos dalis nustato elgesio taisyklę?",
+  "options": [
+    "Dispozicija.",
+    "Hipotezė.",
+    "Sankcija.",
+    "Kolizija."
+  ],
+  "correct": 1
+},
+{
+  "id": 46,
+  "category": "Administracinė teisė",
+  "question": "Kuri teisės normos dalis numato atsakomybę už pažeidimą?",
+  "options": [
+    "Sankcija.",
+    "Hipotezė.",
+    "Dispozicija.",
+    "Subsidiarumas."
+  ],
+  "correct": 1
+},
+{
+  "id": 47,
+  "category": "Administracinė teisė",
+  "question": "Kokie yra Lietuvos administraciniai teritoriniai vienetai?",
+  "options": [
+    "Apskritys, savivaldybės, seniūnijos.",
+    "Rajonai, prefektūros, regionai.",
+    "Tik apskritys ir miestai.",
+    "Tik savivaldybės."
+  ],
+  "correct": 1
+},
+{
+  "id": 48,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinis aktas?",
+  "options": [
+    "Viešojo administravimo subjekto sprendimas.",
+    "Teismo nuosprendis.",
+    "Darbo sutartis.",
+    "Tarptautinė sutartis."
+  ],
+  "correct": 1
+},
+{
+  "id": 49,
+  "category": "Administracinė teisė",
+  "question": "Kokios yra administracinių aktų rūšys?",
+  "options": [
+    "Norminiai ir individualūs.",
+    "Civiliniai ir baudžiamieji.",
+    "Viešieji ir privatūs.",
+    "Tarptautiniai ir nacionaliniai."
+  ],
+  "correct": 1
+},
+{
+  "id": 50,
+  "category": "Administracinė teisė",
+  "question": "Kuris pavyzdys yra norminis administracinis aktas?",
+  "options": [
+    "Vyriausybės nutarimas.",
+    "Leidimo išdavimas.",
+    "Paso išdavimas.",
+    "Baudos paskyrimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 51,
+  "category": "Administracinė teisė",
+  "question": "Kuris pavyzdys yra individualus administracinis aktas?",
+  "options": [
+    "Leidimo išdavimas.",
+    "Vyriausybės nutarimas.",
+    "Įstatymas.",
+    "Konstitucija."
+  ],
+  "correct": 1
+},
+{
+  "id": 52,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinis procesas?",
+  "options": [
+    "Administracinių bylų nagrinėjimo ir sprendimų priėmimo tvarka.",
+    "Tik baudžiamųjų bylų nagrinėjimas.",
+    "Teisės aktų leidybos procesas.",
+    "Darbo ginčų nagrinėjimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 53,
+  "category": "Administracinė teisė",
+  "question": "Kuri rūšis priskiriama administraciniam procesui?",
+  "options": [
+    "Administracinių bylų teisena.",
+    "Kasacinis procesas.",
+    "Civilinių bylų mediacija.",
+    "Notarinis procesas."
+  ],
+  "correct": 1
+},
+{
+  "id": 54,
+  "category": "Administracinė teisė",
+  "question": "Kuo pasižymi teisminė ginčų nagrinėjimo tvarka?",
+  "options": [
+    "Ginčas nagrinėjamas teisme.",
+    "Ginčas sprendžiamas tik savivaldybėje.",
+    "Ginčas sprendžiamas tik administracinėje institucijoje.",
+    "Ginčas sprendžiamas arbitraže."
+  ],
+  "correct": 1
+},
+{
+  "id": 55,
+  "category": "Administracinė teisė",
+  "question": "Kas būdinga neteisminei ginčų nagrinėjimo tvarkai?",
+  "options": [
+    "Ginčas sprendžiamas institucijoje iki teismo.",
+    "Ginčas visada nagrinėjamas teisme.",
+    "Ginčas sprendžiamas tik policijoje.",
+    "Ginčas sprendžiamas tik Seime."
+  ],
+  "correct": 1
+},
+{
+  "id": 56,
+  "category": "Administracinė teisė",
+  "question": "Kuri institucija yra neteisminio ginčų nagrinėjimo pavyzdys?",
+  "options": [
+    "Mokestinių ginčų komisija.",
+    "Lietuvos Aukščiausiasis Teismas.",
+    "Konstitucinis Teismas.",
+    "Apylinkės teismas."
+  ],
+  "correct": 1
+},
+{
+  "id": 57,
+  "category": "Administracinė teisė",
+  "question": "Kas yra mokestiniai ginčai?",
+  "options": [
+    "Ginčai tarp mokesčių mokėtojo ir mokesčių administratoriaus dėl mokesčių, baudų ar delspinigių.",
+    "Ginčai tarp darbuotojo ir darbdavio.",
+    "Ginčai dėl paveldėjimo.",
+    "Ginčai tarp valstybių."
+  ],
+  "correct": 1
+},
+{
+  "id": 58,
+  "category": "Administracinė teisė",
+  "question": "Kur dažniausiai pirmiausia nagrinėjami mokestiniai ginčai?",
+  "options": [
+    "Mokestinių ginčų komisijoje.",
+    "Konstituciniame Teisme.",
+    "Europos Žmogaus Teisių Teisme.",
+    "Savivaldybėje."
+  ],
+  "correct": 1
+},
+{
+  "id": 59,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinė atsakomybė?",
+  "options": [
+    "Teisinės atsakomybės rūšis, taikoma už administracinius nusižengimus.",
+    "Atsakomybė už nusikaltimus.",
+    "Civilinė atsakomybė už sutarties pažeidimą.",
+    "Drausminė atsakomybė darbovietėje."
+  ],
+  "correct": 1
+},
+{
+  "id": 60,
+  "category": "Administracinė teisė",
+  "question": "Kokie yra administracinės atsakomybės tikslai?",
+  "options": [
+    "Nubausti, auklėti ir užkirsti kelią pažeidimams.",
+    "Tik nubausti.",
+    "Tik surinkti baudas.",
+    "Tik apriboti asmens teises."
+  ],
+  "correct": 1
+},
+{
+  "id": 61,
+  "category": "Administracinė teisė",
+  "question": "Kuri aplinkybė šalina administracinę atsakomybę?",
+  "options": [
+    "Būtinoji gintis.",
+    "Lengvas neatsargumas.",
+    "Nežinojimas apie įstatymą.",
+    "Administracinio nurodymo nevykdymas."
+  ],
+  "correct": 1
+},
+{
+  "id": 62,
+  "category": "Administracinė teisė",
+  "question": "Kuri aplinkybė gali šalinti administracinę atsakomybę?",
+  "options": [
+    "Nepakaltinamumas.",
+    "Pavėluotas prisipažinimas.",
+    "Nežinojimas apie taisykles.",
+    "Baudos nesumokėjimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 63,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinis nusižengimas?",
+  "options": [
+    "Pavojinga, priešinga teisei veika, už kurią numatyta administracinė atsakomybė.",
+    "Bet koks moralės pažeidimas.",
+    "Tik nusikaltimas.",
+    "Civilinės teisės pažeidimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 64,
+  "category": "Administracinė teisė",
+  "question": "Kuris požymis būdingas administraciniam nusižengimui?",
+  "options": [
+    "Pavojingumas.",
+    "Tik turtinė žala.",
+    "Teismo nuosprendis.",
+    "Tarptautinis pobūdis."
+  ],
+  "correct": 1
+},
+{
+  "id": 65,
+  "category": "Administracinė teisė",
+  "question": "Kuris požymis yra būtinas administraciniam nusižengimui?",
+  "options": [
+    "Kaltė.",
+    "Teisėjo leidimas.",
+    "Tarptautinė sutartis.",
+    "Civilinis ieškinys."
+  ],
+  "correct": 1
+},
+{
+  "id": 66,
+  "category": "Administracinė teisė",
+  "question": "Kas yra tyčia?",
+  "options": [
+    "Asmuo suvokia veiką ir nori ją padaryti.",
+    "Asmuo visiškai nesupranta savo veiksmų.",
+    "Asmuo atsitiktinai padaro veiką.",
+    "Asmuo nežino apie pasekmes."
+  ],
+  "correct": 1
+},
+{
+  "id": 67,
+  "category": "Administracinė teisė",
+  "question": "Kas yra neatsargumas?",
+  "options": [
+    "Asmuo nenumato pasekmių arba lengvabūdiškai tikisi jų išvengti.",
+    "Asmuo sąmoningai siekia pasekmių.",
+    "Asmuo tyčia pažeidžia įstatymą.",
+    "Asmuo atsisako vykdyti pareigas."
+  ],
+  "correct": 1
+},
+{
+  "id": 68,
+  "category": "Administracinė teisė",
+  "question": "Kuri iš šių yra administracinė nuobauda?",
+  "options": [
+    "Įspėjimas.",
+    "Laisvės atėmimas iki gyvos galvos.",
+    "Kasacinis skundas.",
+    "Areštas pagal BK."
+  ],
+  "correct": 1
+},
+{
+  "id": 69,
+  "category": "Administracinė teisė",
+  "question": "Kuri administracinė nuobauda susijusi su pinigine sankcija?",
+  "options": [
+    "Bauda.",
+    "Įspėjimas.",
+    "Viešieji darbai.",
+    "Konfiskavimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 70,
+  "category": "Administracinė teisė",
+  "question": "Koks yra administracinių nuobaudų tikslas?",
+  "options": [
+    "Nubausti, vykdyti prevenciją ir auklėti.",
+    "Tik surinkti valstybės pajamas.",
+    "Tik apriboti žmogaus teises.",
+    "Tik užtikrinti viešąją tvarką."
+  ],
+  "correct": 1
+},
+{
+  "id": 71,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinio poveikio priemonės?",
+  "options": [
+    "Priemonės, skirtos užtikrinti teisės normų laikymąsi.",
+    "Tik baudžiamosios sankcijos.",
+    "Tik teismo sprendimai.",
+    "Civilinės atsakomybės priemonės."
+  ],
+  "correct": 1
+},
+{
+  "id": 72,
+  "category": "Administracinė teisė",
+  "question": "Kuri priemonė priskiriama administracinio poveikio priemonėms?",
+  "options": [
+    "Specialiosios teisės atėmimas.",
+    "Laisvės atėmimas iki gyvos galvos.",
+    "Kasacinis skundas.",
+    "Amnestija."
+  ],
+  "correct": 1
+},
+{
+  "id": 73,
+  "category": "Administracinė teisė",
+  "question": "Kaip paprastai pradedama administracinio nusižengimo teisena?",
+  "options": [
+    "Surašomas administracinio nusižengimo protokolas ir atliekamas tyrimas.",
+    "Iš karto priimamas teismo sprendimas.",
+    "Paduodamas civilinis ieškinys.",
+    "Skiriama baudžiamoji bausmė."
+  ],
+  "correct": 1
+},
+{
+  "id": 74,
+  "category": "Administracinė teisė",
+  "question": "Per kiek laiko paprastai gali būti skundžiamas nutarimas administracinio nusižengimo byloje?",
+  "options": [
+    "Per 20 kalendorinių dienų.",
+    "Per 3 dienas.",
+    "Per 7 darbo dienas.",
+    "Per 6 mėnesius."
+  ],
+  "correct": 1
+},
+{
+  "id": 75,
+  "category": "Administracinė teisė",
+  "question": "Kuo administracinė teisė skiriasi nuo civilinės teisės?",
+  "options": [
+    "Administracinėje teisėje viena šalis turi valdinius įgaliojimus, o civilinėje teisėje šalys yra lygios.",
+    "Civilinė teisė reguliuoja tik nusikaltimus.",
+    "Administracinėje teisėje šalys visada lygios.",
+    "Civilinė teisė reguliuoja tik viešąjį administravimą."
+  ],
+  "correct": 1
+},
+{
+  "id": 76,
+  "category": "Administracinė teisė",
+  "question": "Ką reguliuoja baudžiamoji teisė?",
+  "options": [
+    "Nusikaltimus.",
+    "Administracinius nusižengimus.",
+    "Darbo santykius.",
+    "Viešąjį administravimą."
+  ],
+  "correct": 1
+},
+{
+  "id": 77,
+  "category": "Administracinė teisė",
+  "question": "Ką reguliuoja administracinė teisė?",
+  "options": [
+    "Viešojo administravimo veiklą ir administracinius nusižengimus.",
+    "Tik darbo santykius.",
+    "Tik finansinius sandorius.",
+    "Tik paveldėjimo klausimus."
+  ],
+  "correct": 1
+},
+{
+  "id": 78,
+  "category": "Administracinė teisė",
+  "question": "Ką reguliuoja darbo teisė?",
+  "options": [
+    "Darbo santykius.",
+    "Viešojo administravimo veiklą.",
+    "Nusikaltimus.",
+    "Mokesčių sistemą."
+  ],
+  "correct": 1
+},
+{
+  "id": 79,
+  "category": "Administracinė teisė",
+  "question": "Ką reguliuoja finansų teisė?",
+  "options": [
+    "Valstybės finansinę veiklą.",
+    "Administracinius nusižengimus.",
+    "Darbo santykius.",
+    "Civilinius ginčus."
+  ],
+  "correct": 1
+}
+]

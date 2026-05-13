@@ -1,0 +1,566 @@
+[
+  {
+  "id": 1,
+  "category": "Darbo teisė",
+  "question": "Kada sudaroma darbo taryba?",
+  "options": [
+    "Kai įmonėje dirba daugiau nei 20 darbuotojų.",
+    "Kai įmonėje dirba daugiau nei 10 darbuotojų.",
+    "Kai įmonėje dirba daugiau nei 50 darbuotojų.",
+    "Tik valstybės institucijose."
+  ],
+  "correct": 1
+},
+{
+  "id": 2,
+  "category": "Darbo teisė",
+  "question": "Ar gali darbuotojas pradėti dirbti tą pačią dieną, kada pasirašyta darbo sutartis?",
+  "options": [
+    "Pradėti dirbti gali tik kitą darbo dieną, nes privaloma pranešti prieš vieną darbo dieną Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui.",
+    "Taip, darbuotojas gali pradėti dirbti iš karto po sutarties pasirašymo.",
+    "Darbuotojas gali pradėti dirbti tik po vieno mėnesio.",
+    "Pradėti dirbti galima tik gavus teismo leidimą."
+  ],
+  "correct": 1
+},
+{
+  "id": 3,
+  "category": "Darbo teisė",
+  "question": "Kokios darbo sutarties sąlygos pripažįstamos būtinomis?",
+  "options": [
+    "Darbovietė, darbo užmokestis, darbo funkcija.",
+    "Darbo vieta, atostogų trukmė ir premijos.",
+    "Darbo laikas, komandiruotės ir darbo apranga.",
+    "Tik darbo užmokestis ir pareigybės pavadinimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 4,
+  "category": "Darbo teisė",
+  "question": "Kas yra darbo sutartis?",
+  "options": [
+    "Darbuotojo ir darbdavio susitarimas, kuriuo darbuotojas įsipareigoja dirbti, o darbdavys suteikti darbą, mokėti darbo užmokestį ir užtikrinti darbo sąlygas.",
+    "Tik žodinis darbuotojo pažadas dirbti.",
+    "Darbdavio vidaus taisyklės.",
+    "Tik susitarimas dėl atlyginimo."
+  ],
+  "correct": 1
+},
+{
+  "id": 5,
+  "category": "Darbo teisė",
+  "question": "Kas sudaro darbo sutartį?",
+  "options": [
+    "Darbuotojas ir darbdavys.",
+    "Darbdavys ir teismas.",
+    "Darbuotojas ir profesinė sąjunga.",
+    "Tik darbdavys."
+  ],
+  "correct": 1
+},
+{
+  "id": 6,
+  "category": "Darbo teisė",
+  "question": "Kuris požymis būdingas darbo sutarčiai?",
+  "options": [
+    "Tai dvišalis susitarimas.",
+    "Tai vienašalis darbdavio sprendimas.",
+    "Darbas atliekamas neasmeniškai.",
+    "Darbas visada neatlygintinas."
+  ],
+  "correct": 1
+},
+{
+  "id": 7,
+  "category": "Darbo teisė",
+  "question": "Kaip darbuotojas privalo atlikti darbą pagal darbo sutartį?",
+  "options": [
+    "Asmeniškai.",
+    "Per kitą asmenį.",
+    "Tik nuotoliniu būdu.",
+    "Tik kolektyviai."
+  ],
+  "correct": 1
+},
+{
+  "id": 8,
+  "category": "Darbo teisė",
+  "question": "Ko privalo laikytis darbuotojas pagal darbo sutartį?",
+  "options": [
+    "Darbo tvarkos.",
+    "Tik žodinių kolegų nurodymų.",
+    "Tik profesinės sąjungos taisyklių.",
+    "Savivaldybės sprendimų."
+  ],
+  "correct": 1
+},
+{
+  "id": 9,
+  "category": "Darbo teisė",
+  "question": "Koks yra darbo pobūdis pagal darbo sutartį?",
+  "options": [
+    "Atlygintinas.",
+    "Neatlygintinas.",
+    "Savanoriškas.",
+    "Vienkartinis."
+  ],
+  "correct": 1
+},
+{
+  "id": 10,
+  "category": "Darbo teisė",
+  "question": "Ar šalys gali susitarti dėl papildomų darbo sutarties sąlygų?",
+  "options": [
+    "Taip, jei jos neprieštarauja įstatymams.",
+    "Ne, papildomos sąlygos negalimos.",
+    "Tik su teismo leidimu.",
+    "Tik kolektyvinėje sutartyje."
+  ],
+  "correct": 1
+},
+{
+  "id": 11,
+  "category": "Darbo teisė",
+  "question": "Kuri sąlyga yra būtinoji darbo sutarties sąlyga?",
+  "options": [
+    "Darbo funkcija.",
+    "Darbuotojo vežimas į darbą.",
+    "Nekonkuravimo susitarimas.",
+    "Papildomas darbas."
+  ],
+  "correct": 1
+},
+{
+  "id": 12,
+  "category": "Darbo teisė",
+  "question": "Kuri sąlyga yra būtinoji darbo sutarties sąlyga?",
+  "options": [
+    "Darbo apmokėjimas.",
+    "Papildomos atostogos.",
+    "Transporto suteikimas.",
+    "Premijų sistema."
+  ],
+  "correct": 1
+},
+{
+  "id": 13,
+  "category": "Darbo teisė",
+  "question": "Kuri sąlyga yra būtinoji darbo sutarties sąlyga?",
+  "options": [
+    "Darbovietė.",
+    "Darbuotojo apgyvendinimas.",
+    "Papildomas draudimas.",
+    "Nekonkuravimo susitarimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 14,
+  "category": "Darbo teisė",
+  "question": "Kas yra papildomos darbo sutarties sąlygos?",
+  "options": [
+    "Papildomi šalių susitarimai, kurie tampa privalomi, kai dėl jų susitariama.",
+    "Tik darbdavio nustatytos taisyklės.",
+    "Įstatyme tiesiogiai numatytos būtinosios sąlygos.",
+    "Tik kolektyvinės sutarties nuostatos."
+  ],
+  "correct": 1
+},
+{
+  "id": 15,
+  "category": "Darbo teisė",
+  "question": "Kuris pavyzdys laikomas papildoma darbo sutarties sąlyga?",
+  "options": [
+    "Nekonkuravimo susitarimas.",
+    "Darbo funkcija.",
+    "Darbo apmokėjimas.",
+    "Darbovietė."
+  ],
+  "correct": 1
+},
+{
+  "id": 16,
+  "category": "Darbo teisė",
+  "question": "Kokiu pagrindu gali būti nutraukta darbo sutartis?",
+  "options": [
+    "Šalių susitarimu.",
+    "Tik teismo sprendimu.",
+    "Tik darbuotojo prašymu.",
+    "Tik darbdavio iniciatyva."
+  ],
+  "correct": 1
+},
+{
+  "id": 17,
+  "category": "Darbo teisė",
+  "question": "Kokiu pagrindu gali būti nutraukta darbo sutartis?",
+  "options": [
+    "Darbuotojo iniciatyva.",
+    "Tik profesinės sąjungos sprendimu.",
+    "Tik savivaldybės leidimu.",
+    "Tik kolegų sutikimu."
+  ],
+  "correct": 1
+},
+{
+  "id": 18,
+  "category": "Darbo teisė",
+  "question": "Kokiu pagrindu gali būti nutraukta darbo sutartis?",
+  "options": [
+    "Darbdavio iniciatyva.",
+    "Tik darbuotojo kaltės atveju.",
+    "Tik pasibaigus kalendoriniams metams.",
+    "Tik teismo leidimu."
+  ],
+  "correct": 1
+},
+{
+  "id": 19,
+  "category": "Darbo teisė",
+  "question": "Ar darbo sutartis gali būti nutraukta dėl darbuotojo kaltės?",
+  "options": [
+    "Taip.",
+    "Ne.",
+    "Tik darbuotojui sutikus.",
+    "Tik išbandymo laikotarpiu."
+  ],
+  "correct": 1
+},
+{
+  "id": 20,
+  "category": "Darbo teisė",
+  "question": "Ar darbo sutartis gali būti nutraukta be darbuotojo kaltės?",
+  "options": [
+    "Taip.",
+    "Ne.",
+    "Tik teismo sprendimu.",
+    "Tik darbuotojui sutikus."
+  ],
+  "correct": 1
+},
+{
+  "id": 21,
+  "category": "Darbo teisė",
+  "question": "Koks gali būti maksimalus išbandymo laikotarpio terminas?",
+  "options": [
+    "3 mėnesiai.",
+    "6 mėnesiai.",
+    "1 mėnuo.",
+    "12 mėnesių."
+  ],
+  "correct": 1
+},
+{
+  "id": 22,
+  "category": "Darbo teisė",
+  "question": "Prieš kiek darbo dienų darbdavys gali atleisti darbuotoją išbandymo laikotarpiu?",
+  "options": [
+    "Prieš 3 darbo dienas.",
+    "Prieš 14 darbo dienų.",
+    "Prieš 1 mėnesį.",
+    "Prieš 7 kalendorines dienas."
+  ],
+  "correct": 1
+},
+{
+  "id": 23,
+  "category": "Darbo teisė",
+  "question": "Prieš kiek darbo dienų darbuotojas gali nutraukti darbo sutartį išbandymo laikotarpiu?",
+  "options": [
+    "Prieš 3 darbo dienas.",
+    "Prieš 20 darbo dienų.",
+    "Prieš 1 mėnesį.",
+    "Prieš 10 darbo dienų."
+  ],
+  "correct": 1
+},
+{
+  "id": 24,
+  "category": "Darbo teisė",
+  "question": "Ko būtina laikytis nutraukiant darbo sutartį?",
+  "options": [
+    "Įspėjimo terminų.",
+    "Tik žodinio susitarimo.",
+    "Tik darbdavio nurodymų.",
+    "Tik kolegų rekomendacijų."
+  ],
+  "correct": 1
+},
+{
+  "id": 25,
+  "category": "Darbo teisė",
+  "question": "Kaip turi būti įformintas atleidimas iš darbo?",
+  "options": [
+    "Raštu.",
+    "Žodžiu.",
+    "Telefonu.",
+    "Elektroniniu laišku be dokumentų."
+  ],
+  "correct": 1
+},
+{
+  "id": 26,
+  "category": "Darbo teisė",
+  "question": "Kas nustato darbo laiko trukmę?",
+  "options": [
+    "Įstatymas.",
+    "Tik darbdavys.",
+    "Darbuotojų susirinkimas.",
+    "Profesinė sąjunga."
+  ],
+  "correct": 1
+},
+{
+  "id": 27,
+  "category": "Darbo teisė",
+  "question": "Kas yra naktinis darbas?",
+  "options": [
+    "Darbas nakties metu, kuriam taikomos specialios darbo laiko taisyklės.",
+    "Viršvalandinis darbas.",
+    "Darbas savaitgaliais.",
+    "Nuotolinis darbas."
+  ],
+  "correct": 1
+},
+{
+  "id": 28,
+  "category": "Darbo teisė",
+  "question": "Ar pietų pertrauka paprastai įskaičiuojama į darbo laiką?",
+  "options": [
+    "Ne.",
+    "Taip.",
+    "Tik valstybės tarnyboje.",
+    "Tik dirbant naktį."
+  ],
+  "correct": 1
+},
+{
+  "id": 29,
+  "category": "Darbo teisė",
+  "question": "Kokią teisę turi kiekvienas darbuotojas?",
+  "options": [
+    "Teisę į kasmetines mokamas atostogas.",
+    "Teisę nedirbti darbo metu.",
+    "Teisę atsisakyti darbo sutarties sąlygų.",
+    "Teisę nemokėti mokesčių."
+  ],
+  "correct": 1
+},
+{
+  "id": 30,
+  "category": "Darbo teisė",
+  "question": "Kur gali būti sprendžiami darbo ginčai?",
+  "options": [
+    "Darbo ginčų komisijoje ir teisme.",
+    "Tik policijoje.",
+    "Tik savivaldybėje.",
+    "Tik profesinėje sąjungoje."
+  ],
+  "correct": 1
+},
+{
+  "id": 31,
+  "category": "Darbo teisė",
+  "question": "Kokia institucija nagrinėja darbo ginčus?",
+  "options": [
+    "Darbo ginčų komisija.",
+    "Europos Centrinis Bankas.",
+    "Audito Rūmai.",
+    "Konstitucinis Teismas."
+  ],
+  "correct": 1
+},
+{
+  "id": 32,
+  "category": "Darbo teisė",
+  "question": "Kada darbuotojas gali būti nušalintas nuo darbo?",
+  "options": [
+    "Kai yra neblaivus, nesilaiko saugos reikalavimų arba negali dirbti dėl sveikatos būklės.",
+    "Kai pavėluoja į darbą vieną kartą.",
+    "Kai atsisako dirbti viršvalandžius.",
+    "Kai prašo atostogų."
+  ],
+  "correct": 1
+},
+{
+  "id": 33,
+  "category": "Darbo teisė",
+  "question": "Ar darbuotojas gali būti nušalintas nuo darbo dėl neblaivumo?",
+  "options": [
+    "Taip.",
+    "Ne.",
+    "Tik gavus teismo leidimą.",
+    "Tik darbuotojui sutikus."
+  ],
+  "correct": 1
+},
+{
+  "id": 34,
+  "category": "Darbo teisė",
+  "question": "Kuris iš šių atvejų yra pagrindas nušalinti darbuotoją nuo darbo?",
+  "options": [
+    "Saugos reikalavimų nesilaikymas.",
+    "Darbo vietos pakeitimo prašymas.",
+    "Atostogų planavimas.",
+    "Darbo sutarties pasirašymas."
+  ],
+  "correct": 1
+},
+{
+  "id": 35,
+  "category": "Darbo teisė",
+  "question": "Kas yra darbuotojas pagal darbo teisę?",
+  "options": [
+    "Fizinis asmuo, turintis darbinį teisnumą ir veiksnumą, dirbantis pagal darbo sutartį už atlyginimą.",
+    "Bet kuris asmuo, atliekantis praktiką.",
+    "Tik valstybės tarnautojas.",
+    "Asmuo, dirbantis savanoriškai."
+  ],
+  "correct": 1
+},
+{
+  "id": 36,
+  "category": "Darbo teisė",
+  "question": "Kas yra darbdavys?",
+  "options": [
+    "Įmonė, įstaiga, organizacija ar fizinis asmuo, turintis darbinį teisnumą ir veiksnumą bei samdantis darbuotojus.",
+    "Tik valstybės institucija.",
+    "Tik juridinis asmuo.",
+    "Asmuo, atliekantis praktiką."
+  ],
+  "correct": 1
+},
+{
+  "id": 37,
+  "category": "Darbo teisė",
+  "question": "Kas yra teisnumas?",
+  "options": [
+    "Asmens gebėjimas turėti teises ir pareigas.",
+    "Gebėjimas sudaryti tik darbo sutartis.",
+    "Gebėjimas dirbti valstybės tarnyboje.",
+    "Gebėjimas būti darbdaviu."
+  ],
+  "correct": 1
+},
+{
+  "id": 38,
+  "category": "Darbo teisė",
+  "question": "Kas yra veiksnumas?",
+  "options": [
+    "Asmens gebėjimas savo veiksmais įgyvendinti teises ir pareigas.",
+    "Gebėjimas turėti tik turtines teises.",
+    "Gebėjimas sudaryti tik civilines sutartis.",
+    "Gebėjimas dirbti be darbo sutarties."
+  ],
+  "correct": 1
+},
+{
+  "id": 39,
+  "category": "Darbo teisė",
+  "question": "Kada sudaroma darbo taryba?",
+  "options": [
+    "Kai įmonėje vidutiniškai dirba 20 ir daugiau darbuotojų.",
+    "Kai įmonėje dirba bent 5 darbuotojai.",
+    "Kai įmonėje dirba daugiau nei 10 darbuotojų.",
+    "Kai to pageidauja darbdavys."
+  ],
+  "correct": 1
+},
+{
+  "id": 40,
+  "category": "Darbo teisė",
+  "question": "Kiek darbo tarybos narių sudaroma įmonėje, kurioje dirba 20–100 darbuotojų?",
+  "options": [
+    "3 nariai.",
+    "5 nariai.",
+    "7 nariai.",
+    "9 nariai."
+  ],
+  "correct": 1
+},
+{
+  "id": 41,
+  "category": "Darbo teisė",
+  "question": "Kiek darbo tarybos narių sudaroma įmonėje, kurioje dirba 100–300 darbuotojų?",
+  "options": [
+    "5 nariai.",
+    "3 nariai.",
+    "7 nariai.",
+    "11 narių."
+  ],
+  "correct": 1
+},
+{
+  "id": 42,
+  "category": "Darbo teisė",
+  "question": "Koks yra pagrindinis darbo teisę reglamentuojantis įstatymas Lietuvoje?",
+  "options": [
+    "Lietuvos Respublikos darbo kodeksas.",
+    "Lietuvos Respublikos civilinis kodeksas.",
+    "Administracinių nusižengimų kodeksas.",
+    "Baudžiamasis kodeksas."
+  ],
+  "correct": 1
+},
+{
+  "id": 43,
+  "category": "Darbo teisė",
+  "question": "Kuris iš šių yra darbo teisės principas?",
+  "options": [
+    "Laisvė pasirinkti darbą.",
+    "Privalomas darbas.",
+    "Darbo užmokesčio slėpimas.",
+    "Diskriminacija darbo santykiuose."
+  ],
+  "correct": 1
+},
+{
+  "id": 44,
+  "category": "Darbo teisė",
+  "question": "Kuris principas reiškia, kad už darbą turi būti mokamas teisingas atlyginimas?",
+  "options": [
+    "Teisingo apmokėjimo už darbą principas.",
+    "Priverstinio darbo principas.",
+    "Darbo stabilumo principas.",
+    "Asociacijų laisvės principas."
+  ],
+  "correct": 1
+},
+{
+  "id": 45,
+  "category": "Darbo teisė",
+  "question": "Kuris iš šių principų draudžia versti asmenį dirbti prieš jo valią?",
+  "options": [
+    "Priverstinio darbo draudimo principas.",
+    "Darbo santykių stabilumo principas.",
+    "Teisingo apmokėjimo principas.",
+    "Asociacijų laisvės principas."
+  ],
+  "correct": 1
+},
+{
+  "id": 46,
+  "category": "Darbo teisė",
+  "question": "Kuris iš šių šaltinių priskiriamas tarptautiniams darbo teisės šaltiniams?",
+  "options": [
+    "Tarptautinė darbo organizacija.",
+    "Lietuvos Respublikos darbo kodeksas.",
+    "Poįstatyminiai teisės aktai.",
+    "Teismų praktika."
+  ],
+  "correct": 1
+},
+{
+  "id": 47,
+  "category": "Darbo teisė",
+  "question": "Kuris iš šių šaltinių priskiriamas nacionaliniams darbo teisės šaltiniams?",
+  "options": [
+    "Darbo kodeksas.",
+    "Europos Sąjunga.",
+    "Europos Taryba.",
+    "Tarptautinė darbo organizacija."
+  ],
+  "correct": 1
+}
+]

@@ -1,0 +1,937 @@
+[
+  {
+  "id": 1,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Teisės mokslai skirstomi į:",
+  "options": [
+    "Šakinius ir fundamentinius, bendruosius teorinius ir šakinius, taikomuosius ir istorinius.",
+    "Privatinius ir viešuosius.",
+    "Civilinius ir baudžiamuosius.",
+    "Nacionalinius ir tarptautinius."
+  ],
+  "correct": 1
+},
+{
+  "id": 2,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokie yra pagrindiniai teisėkūros principai?",
+  "options": [
+    "Viešumo, demokratiškumo, profesionalumo ir išsamumo.",
+    "Centralizavimo ir pavaldumo.",
+    "Ekonomiškumo ir kontrolės.",
+    "Slaptumo ir subordinacijos."
+  ],
+  "correct": 1
+},
+{
+  "id": 3,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Romėnų teisės sistemą sudarė:",
+  "options": [
+    "Ius publicum, ius privatum, ius commune, ius singulare, ius civile, ius peregrinorum, ius gentium.",
+    "Civilinė, baudžiamoji ir administracinė teisė.",
+    "Imperatoriaus teisė ir senato teisė.",
+    "Privatinė ir tarptautinė teisė."
+  ],
+  "correct": 1
+},
+{
+  "id": 4,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Dokumento data rašoma arabiškų skaitmenų grupėmis arba mišriuoju būdu taip:",
+  "options": [
+    "2018-04-01 arba 2018 m. balandžio 1 d.",
+    "01/04/2018 arba balandžio 2018.",
+    "2018 balandžio 01.",
+    "Balandžio 1, 2018."
+  ],
+  "correct": 1
+},
+{
+  "id": 5,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisinė sąmonė?",
+  "options": [
+    "Tai sistema vaizdinių, idėjų, teorijų, kurias susikuria tam tikrais interesais besivadovaujantys žmonės apie galiojančią ir pageidautiną teisę, apie galiojančių įstatymų sutikimą ar nesutikimą su jų interesais.",
+    "Valstybės institucijų veiklos kontrolės sistema.",
+    "Teisės aktų registravimo procesas.",
+    "Teismo precedentų rinkinys."
+  ],
+  "correct": 1
+},
+{
+  "id": 6,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas sudaro parašo rekvizitą?",
+  "options": [
+    "Dokumentą pasirašančio asmens pareigų pavadinimas, parašas, vardas ir pavardė.",
+    "Tik parašas ir data.",
+    "Asmens kodas ir parašas.",
+    "Pareigos ir telefono numeris."
+  ],
+  "correct": 1
+},
+{
+  "id": 7,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Teisės normos dispozicijoje aprašomas:",
+  "options": [
+    "Teisės subjektų leidžiamo ir privalomo elgesio (teisių ir pareigų) mastas (apimtis).",
+    "Teismo sprendimo apskundimo tvarka.",
+    "Valstybės institucijų struktūra.",
+    "Baudžiamosios atsakomybės rūšys."
+  ],
+  "correct": 1
+},
+{
+  "id": 8,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokie yra pagrindiniai teisėkūros principai?",
+  "options": [
+    "Viešumo, demokratiškumo, profesionalumo ir išsamumo.",
+    "Centralizavimo, pavaldumo ir ekonomiškumo.",
+    "Slaptumo, efektyvumo ir kontrolės.",
+    "Valdžių padalijimo ir subordinacijos."
+  ],
+  "correct": 1
+},
+{
+  "id": 9,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisininkas juristas?",
+  "options": [
+    "Plataus profilio teisės specialistas, kuris išmano teisę, aiškina teisės normas, vertina įstatymus ir taiko teisę praktikoje.",
+    "Teisininkas, kuris tik vykdo teismo sprendimus.",
+    "Asmuo, dirbantis tik administracinėse institucijose.",
+    "Teisės specialistas, nagrinėjantis tik baudžiamąją teisę."
+  ],
+  "correct": 1
+},
+{
+  "id": 10,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kurie asmenys priskiriami teisininkui juristui?",
+  "options": [
+    "Advokatas, teisėjas, prokuroras.",
+    "Antstolis ir policijos pareigūnas.",
+    "Tik notaras ir antstolis.",
+    "Policijos pareigūnas ir muitinės darbuotojas."
+  ],
+  "correct": 1
+},
+{
+  "id": 11,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisininkas legistas?",
+  "options": [
+    "Teisininkas, orientuotas į teisės normų taikymą praktikoje ir tikslų įstatymų taikymą konkrečiose situacijose.",
+    "Teisininkas, kuris tik aiškina teisės teoriją.",
+    "Asmuo, rengiantis tik teisės aktų projektus.",
+    "Teisės mokslininkas, nagrinėjantis istorinius teisės šaltinius."
+  ],
+  "correct": 1
+},
+{
+  "id": 12,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kurie asmenys priskiriami teisininkui legistui?",
+  "options": [
+    "Antstolis, policijos pareigūnas.",
+    "Advokatas ir teisėjas.",
+    "Prokuroras ir notaras.",
+    "Konstitucinio Teismo teisėjas ir advokatas."
+  ],
+  "correct": 1
+},
+{
+  "id": 13,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokie yra pagrindiniai teisės šaltiniai?",
+  "options": [
+    "Įstatymai, poįstatyminiai teisės aktai, tarptautinės sutartys, papročiai, teismų praktika, teisės doktrina, ES teisė.",
+    "Tik įstatymai ir Konstitucija.",
+    "Teismų sprendimai ir Vyriausybės nutarimai.",
+    "Tik papročiai ir tarptautinės sutartys."
+  ],
+  "correct": 1
+},
+{
+  "id": 14,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra paprotys kaip teisės šaltinis?",
+  "options": [
+    "Iš senų laikų susiformavusi ir pasikartojanti elgesio taisyklė, vėliau tapusi teisės norma.",
+    "Valstybės institucijų priimtas rašytinis teisės aktas.",
+    "Teismo sprendimas konkrečioje byloje.",
+    "Tarptautinės organizacijos rekomendacija."
+  ],
+  "correct": 1
+},
+{
+  "id": 15,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teismų praktika?",
+  "options": [
+    "Teismų suformuoti išaiškinimai ir precedentai. LAT aiškina, kaip turi būti taikoma teisė analogiškose situacijose.",
+    "Tik pirmosios instancijos teismų sprendimai.",
+    "Advokatų pateikiami teisės aiškinimai.",
+    "Vyriausybės priimami poįstatyminiai aktai."
+  ],
+  "correct": 1
+},
+{
+  "id": 16,
+  "category": "Civilinė teisė ir procesas",
+  "question": "Ką reguliuoja civilinė teisė?",
+  "options": [
+    "Turtinius ir asmeninius neturtinius santykius.",
+    "Tik baudžiamąją atsakomybę.",
+    "Viešojo administravimo santykius.",
+    "Valstybių tarpusavio santykius."
+  ],
+  "correct": 1
+},
+{
+  "id": 17,
+  "category": "Civilinė teisė ir procesas",
+  "question": "Koks yra civilinės teisės reguliavimo metodas?",
+  "options": [
+    "Dispozityvusis.",
+    "Imperatyvusis.",
+    "Administracinis.",
+    "Precedentinis."
+  ],
+  "correct": 1
+},
+{
+  "id": 18,
+  "category": "Baudžiamoji teisė",
+  "question": "Ką nustato baudžiamoji teisė?",
+  "options": [
+    "Kokios veikos yra nusikaltimai ir kokios bausmės taikomos.",
+    "Darbo santykių taisykles.",
+    "Tarptautinių organizacijų veiklą.",
+    "Civilinių sutarčių sudarymo tvarką."
+  ],
+  "correct": 1
+},
+{
+  "id": 19,
+  "category": "Baudžiamoji teisė",
+  "question": "Koks yra baudžiamosios teisės reguliavimo metodas?",
+  "options": [
+    "Imperatyvusis.",
+    "Dispozityvusis.",
+    "Sutartinis.",
+    "Rekomendacinis."
+  ],
+  "correct": 1
+},
+{
+  "id": 20,
+  "category": "Darbo teisė",
+  "question": "Ką reguliuoja darbo teisė?",
+  "options": [
+    "Darbo santykius tarp darbuotojo ir darbdavio.",
+    "Nusikaltimų tyrimo tvarką.",
+    "Valstybių tarpusavio santykius.",
+    "Teismų sistemos veiklą."
+  ],
+  "correct": 1
+},
+{
+  "id": 21,
+  "category": "Administracinė teisė",
+  "question": "Ką reguliuoja administracinė teisė?",
+  "options": [
+    "Viešojo valdymo santykius ir administracinę atsakomybę.",
+    "Tik civilinių sutarčių sudarymą.",
+    "Tik darbo santykius.",
+    "Baudžiamųjų bylų nagrinėjimą teisme."
+  ],
+  "correct": 1
+},
+{
+  "id": 22,
+  "category": "Tarptautinė teisė",
+  "question": "Kas yra tarptautinė teisė?",
+  "options": [
+    "Teisės normų sistema, reguliuojanti valstybių tarpusavio santykius.",
+    "Europos Sąjungos vidaus teisės sistema.",
+    "Tik žmogaus teisių apsaugos normos.",
+    "Valstybės vidaus administravimo taisyklės."
+  ],
+  "correct": 1
+},
+{
+  "id": 23,
+  "category": "Europos Sąjungos teisė",
+  "question": "Kas yra ES teisė?",
+  "options": [
+    "Europos Sąjungos kuriamos teisės normos, galiojančios valstybėse narėse.",
+    "Tik Europos Parlamento rekomendacijos.",
+    "Valstybių tarpusavio žodiniai susitarimai.",
+    "Tik tarptautinės prekybos taisyklės."
+  ],
+  "correct": 1
+},
+{
+  "id": 24,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra imperatyvusis teisinio reguliavimo metodas?",
+  "options": [
+    "Privalomas reguliavimo būdas, nuo kurio negalima nukrypti.",
+    "Reguliavimo būdas, leidžiantis šalims susitarti savo nuožiūra.",
+    "Tik rekomendacinio pobūdžio reguliavimas.",
+    "Tarptautinių santykių reguliavimo metodas."
+  ],
+  "correct": 1
+},
+{
+  "id": 25,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kurioms teisės šakoms būdingas imperatyvusis metodas?",
+  "options": [
+    "BK ir ANK.",
+    "Tik civilinei teisei.",
+    "Darbo ir civilinei teisei.",
+    "Tik tarptautinei teisei."
+  ],
+  "correct": 1
+},
+{
+  "id": 26,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra dispozityvusis teisinio reguliavimo metodas?",
+  "options": [
+    "Leidžia šalims susitarti kitaip.",
+    "Privalomas reguliavimo būdas, nuo kurio negalima nukrypti.",
+    "Valstybės institucijų kontrolės sistema.",
+    "Teismo precedentų taikymo metodas."
+  ],
+  "correct": 1
+},
+{
+  "id": 27,
+  "category": "Civilinė teisė ir procesas",
+  "question": "Kokiai teisės šakai būdingas dispozityvusis metodas?",
+  "options": [
+    "Civilinei teisei.",
+    "Baudžiamajai teisei.",
+    "Administracinei teisei.",
+    "Konstitucinei teisei."
+  ],
+  "correct": 1
+},
+{
+  "id": 28,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokie yra trys teisinės būties lygmenys?",
+  "options": [
+    "Teisinė idėja, teisės norma, teisiniai santykiai.",
+    "Įstatymas, teismas, bausmė.",
+    "Valstybė, pilietis, institucija.",
+    "Teisėjas, advokatas, prokuroras."
+  ],
+  "correct": 1
+},
+{
+  "id": 29,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisinė idėja?",
+  "options": [
+    "Mintis arba poreikis sureguliuoti tam tikrus visuomeninius santykius.",
+    "Konkreti teismo priimta nutartis.",
+    "Teisinės atsakomybės rūšis.",
+    "Valstybės institucijos priimtas poįstatyminis aktas."
+  ],
+  "correct": 1
+},
+{
+  "id": 30,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisės norma?",
+  "options": [
+    "Konkreti elgesio taisyklė.",
+    "Teismų praktikos pavyzdys.",
+    "Tarptautinės organizacijos rekomendacija.",
+    "Moralės principas."
+  ],
+  "correct": 1
+},
+{
+  "id": 31,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisiniai santykiai?",
+  "options": [
+    "Teisės normomis sureguliuoti žmonių santykiai.",
+    "Žmonių tarpusavio moraliniai santykiai.",
+    "Tik darbo santykiai tarp darbuotojo ir darbdavio.",
+    "Valstybės institucijų vidaus taisyklės."
+  ],
+  "correct": 1
+},
+{
+  "id": 32,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisėkūra?",
+  "options": [
+    "Teisės normų kūrimo procesas nuo teisinės idėjos iki normos paskelbimo.",
+    "Teismo sprendimų vykdymo procesas.",
+    "Administracinių nuobaudų skyrimo tvarka.",
+    "Tarptautinių sutarčių aiškinimo metodas."
+  ],
+  "correct": 1
+},
+{
+  "id": 33,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokie yra teisėkūros etapai?",
+  "options": [
+    "Iniciatyva, svarstymas, priėmimas, paskelbimas.",
+    "Tyrimas, apklausa, teismas, nuosprendis.",
+    "Registravimas, vykdymas, kontrolė.",
+    "Kreipimasis, nagrinėjimas, sankcija."
+  ],
+  "correct": 1
+},
+{
+  "id": 34,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Koks yra teisėkūros tikslas?",
+  "options": [
+    "Užtikrinti žmogaus teisių apsaugą ir įgyvendinimą.",
+    "Padidinti valstybės pajamas.",
+    "Kontroliuoti visas visuomenės veiklas.",
+    "Riboti piliečių teises."
+  ],
+  "correct": 1
+},
+{
+  "id": 35,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisės norma?",
+  "options": [
+    "Privaloma elgesio taisyklė, nustatyta valstybės.",
+    "Teismo rekomendacija konkrečioje byloje.",
+    "Moralės taisyklė, neturinti teisinės galios.",
+    "Tarptautinės organizacijos pasiūlymas."
+  ],
+  "correct": 1
+},
+{
+  "id": 36,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokia yra teisės normos struktūra?",
+  "options": [
+    "Hipotezė, dispozicija, sankcija.",
+    "Teisėjas, advokatas, prokuroras.",
+    "Įstatymas, nutarimas, potvarkis.",
+    "Ieškinys, sprendimas, vykdymas."
+  ],
+  "correct": 1
+},
+{
+  "id": 37,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra hipotezė teisės normoje?",
+  "options": [
+    "Nurodo, kada norma taikoma.",
+    "Nustato pasekmes už teisės pažeidimą.",
+    "Apibrėžia teismo kompetenciją.",
+    "Nustato proceso dalyvių teises."
+  ],
+  "correct": 1
+},
+{
+  "id": 38,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokiais žodžiais dažnai prasideda hipotezė?",
+  "options": [
+    "„Jeigu“ arba BK – „tas, kas“.",
+    "„Todėl“ arba „vadinasi“.",
+    "„Privaloma“ arba „draudžiama“.",
+    "„Galimai“ arba „tikriausiai“."
+  ],
+  "correct": 1
+},
+{
+  "id": 39,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra dispozicija teisės normoje?",
+  "options": [
+    "Nustato elgesio taisyklę.",
+    "Nurodo bausmės dydį.",
+    "Apibrėžia teismo sudėtį.",
+    "Nustato įstatymo priėmimo tvarką."
+  ],
+  "correct": 1
+},
+{
+  "id": 40,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra sankcija teisės normoje?",
+  "options": [
+    "Nurodo pasekmes už normos pažeidimą.",
+    "Nustato normos taikymo laiką.",
+    "Apibrėžia visuomeninius santykius.",
+    "Nurodo teisėkūros etapus."
+  ],
+  "correct": 1
+},
+{
+  "id": 41,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra paprastoji sankcija?",
+  "options": [
+    "Viena poveikio priemonė.",
+    "Kelios poveikio priemonės taikomos kartu.",
+    "Kelios alternatyvios poveikio priemonės.",
+    "Tik piniginė bauda."
+  ],
+  "correct": 1
+},
+{
+  "id": 42,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra sudėtinė sankcija?",
+  "options": [
+    "Kelios poveikio priemonės taikomos kartu.",
+    "Viena poveikio priemonė.",
+    "Tik alternatyvios bausmės.",
+    "Sankcija, kuri neturi pasekmių."
+  ],
+  "correct": 1
+},
+{
+  "id": 43,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra alternatyvioji sankcija?",
+  "options": [
+    "Kelios alternatyvios poveikio priemonės („arba“).",
+    "Kelios poveikio priemonės taikomos kartu.",
+    "Tik viena poveikio priemonė.",
+    "Tik laisvės atėmimo bausmė."
+  ],
+  "correct": 1
+},
+{
+  "id": 44,
+  "category": "Civilinė teisė ir procesas",
+  "question": "Kurie teismai priskiriami bendrosios kompetencijos teismams?",
+  "options": [
+    "Apylinkės teismas, apygardos teismas, Lietuvos apeliacinis teismas, Lietuvos Aukščiausiasis Teismas.",
+    "Tik Lietuvos Aukščiausiasis Teismas ir Konstitucinis Teismas.",
+    "Apygardos administracinis teismas ir Lietuvos vyriausiasis administracinis teismas.",
+    "Tik apylinkės ir administraciniai teismai."
+  ],
+  "correct": 1
+},
+{
+  "id": 45,
+  "category": "Administracinė teisė",
+  "question": "Kurie teismai priskiriami specializuotiems teismams?",
+  "options": [
+    "Apygardos administracinis teismas ir Lietuvos vyriausiasis administracinis teismas.",
+    "Apylinkės teismas ir apygardos teismas.",
+    "Lietuvos apeliacinis teismas ir LAT.",
+    "Konstitucinis Teismas ir Lietuvos Aukščiausiasis Teismas."
+  ],
+  "correct": 1
+},
+{
+  "id": 46,
+  "category": "Civilinė teisė ir procesas",
+  "question": "Kokia yra Lietuvos Aukščiausiojo Teismo (LAT) funkcija?",
+  "options": [
+    "Kasacinė instancija.",
+    "Pirmosios instancijos teismas.",
+    "Administracinių ginčų nagrinėjimas.",
+    "Konstitucingumo kontrolė."
+  ],
+  "correct": 1
+},
+{
+  "id": 47,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Ką reiškia teisingumo principas?",
+  "options": [
+    "Teisingumą vykdo tik teismas.",
+    "Teisingumą vykdo tik prokuratūra.",
+    "Teisingumą vykdo visos valstybės institucijos.",
+    "Teisingumą vykdo tik policija."
+  ],
+  "correct": 1
+},
+{
+  "id": 48,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Ką reiškia teisėtumo principas?",
+  "options": [
+    "Viskas turi būti vykdoma pagal įstatymą.",
+    "Įstatymai gali būti taikomi pasirinktinai.",
+    "Valstybės institucijos neprivalo laikytis teisės aktų.",
+    "Teismai gali ignoruoti įstatymus."
+  ],
+  "correct": 1
+},
+{
+  "id": 49,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Ką reiškia nekaltumo prezumpcija?",
+  "options": [
+    "Asmuo laikomas nekaltu, kol jo kaltė neįrodyta teisme.",
+    "Asmuo laikomas kaltu iki teismo sprendimo.",
+    "Asmuo privalo pats įrodyti savo nekaltumą.",
+    "Policijos įtarimas reiškia kaltę."
+  ],
+  "correct": 1
+},
+{
+  "id": 50,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Ką reiškia lygiateisiškumo principas?",
+  "options": [
+    "Visi asmenys lygūs prieš įstatymą.",
+    "Tik piliečiai lygūs prieš įstatymą.",
+    "Teisėjai turi daugiau teisių nei piliečiai.",
+    "Valstybės institucijoms įstatymai netaikomi."
+  ],
+  "correct": 1
+},
+{
+  "id": 51,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Ką reiškia rungimosi principas?",
+  "options": [
+    "Kiekviena šalis gali pasisakyti dėl kitos šalies įrodymų.",
+    "Teisėjas pats renka visus įrodymus.",
+    "Bylos nagrinėjamos be šalių dalyvavimo.",
+    "Tik prokuroras gali teikti įrodymus."
+  ],
+  "correct": 1
+},
+{
+  "id": 52,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Ką reiškia valstybinės kalbos principas?",
+  "options": [
+    "Teismo procesas vyksta lietuvių kalba, o nemokantiems garantuojamas vertėjas.",
+    "Teismo procesas gali vykti bet kuria šalių pasirinkta kalba.",
+    "Vertėjas suteikiamas tik baudžiamosiose bylose.",
+    "Teismo procesas visada vyksta anglų kalba."
+  ],
+  "correct": 1
+},{
+  "id": 53,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokia yra teisinio santykio struktūra?",
+  "options": [
+    "Subjektas, objektas, teisės ir pareigos.",
+    "Teismas, prokuroras, advokatas.",
+    "Įstatymas, sankcija, bausmė.",
+    "Valstybė, pilietis, institucija."
+  ],
+  "correct": 1
+},
+{
+  "id": 54,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokios yra teisinio santykio atsiradimo sąlygos?",
+  "options": [
+    "Teisės norma, teisinis faktas, teisinis subjektiškumas.",
+    "Tik teismo sprendimas.",
+    "Baudžiamoji atsakomybė ir sankcija.",
+    "Valstybės institucijos leidimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 55,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisnumas?",
+  "options": [
+    "Gebėjimas turėti teises ir pareigas nuo gimimo.",
+    "Gebėjimas savo veiksmais sudaryti sandorius.",
+    "Teismo suteikta teisė dirbti valstybės tarnyboje.",
+    "Gebėjimas atstovauti kitą asmenį teisme."
+  ],
+  "correct": 1
+},
+{
+  "id": 56,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra veiksnumas?",
+  "options": [
+    "Gebėjimas savo veiksmais įgyvendinti teises ir pareigas.",
+    "Gebėjimas turėti teises nuo gimimo.",
+    "Gebėjimas sudaryti tik darbo sutartis.",
+    "Teismo leidimas naudotis pilietinėmis teisėmis."
+  ],
+  "correct": 1
+},
+{
+  "id": 57,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Nuo kokio amžiaus atsiranda pilnas veiksnumas?",
+  "options": [
+    "Nuo 18 metų.",
+    "Nuo 16 metų.",
+    "Nuo 21 metų.",
+    "Nuo 14 metų."
+  ],
+  "correct": 1
+},
+{
+  "id": 58,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra ribotas veiksnumas?",
+  "options": [
+    "Kai teismas apriboja asmens galėjimą įgyti tam tikras teises.",
+    "Kai asmuo neturi jokio teisnumo.",
+    "Kai asmuo negali būti baudžiamosios atsakomybės subjektu.",
+    "Kai asmuo neturi pilietybės."
+  ],
+  "correct": 1
+},
+{
+  "id": 59,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra emancipacija?",
+  "options": [
+    "16 metų asmens pripažinimas visiškai veiksniu teismo tvarka.",
+    "Nepilnamečio įdarbinimas pagal darbo sutartį.",
+    "Pilietybės suteikimas nepilnamečiui.",
+    "Asmens pripažinimas neveiksniu."
+  ],
+  "correct": 1
+},
+{
+  "id": 60,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisės pažeidimas?",
+  "options": [
+    "Kalta, priešinga teisei veika, kuria padaroma žala saugomoms vertybėms.",
+    "Bet koks moralės normų nesilaikymas.",
+    "Valstybės institucijos priimtas sprendimas.",
+    "Teismo proceso dalyvių nesutarimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 61,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokie yra objektyvieji teisės pažeidimo požymiai?",
+  "options": [
+    "Veika, padariniai, priežastinis ryšys.",
+    "Motyvas, tikslas, kaltė.",
+    "Tyčia ir neatsargumas.",
+    "Teisnumas ir veiksnumas."
+  ],
+  "correct": 1
+},
+{
+  "id": 62,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokie yra subjektyvieji teisės pažeidimo požymiai?",
+  "options": [
+    "Motyvas, tikslas, kaltė.",
+    "Veika, padariniai, priežastinis ryšys.",
+    "Teisinis faktas ir subjektas.",
+    "Hipotezė ir sankcija."
+  ],
+  "correct": 1
+},
+{
+  "id": 63,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokios yra kaltės formos?",
+  "options": [
+    "Tyčia ir neatsargumas.",
+    "Motyvas ir tikslas.",
+    "Veika ir padariniai.",
+    "Hipotezė ir dispozicija."
+  ],
+  "correct": 1
+},
+{
+  "id": 64,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisinė atsakomybė?",
+  "options": [
+    "Teisės subjektų pareiga atsakyti už teisės pažeidimus.",
+    "Valstybės institucijų teisė priimti įstatymus.",
+    "Asmens teisė kreiptis į teismą.",
+    "Teisinių santykių reguliavimo metodas."
+  ],
+  "correct": 1
+},
+{
+  "id": 65,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kokios yra teisinės atsakomybės rūšys?",
+  "options": [
+    "Baudžiamoji, administracinė, civilinė, drausminė, tarnybinė.",
+    "Tik baudžiamoji ir administracinė.",
+    "Konstitucinė, moralinė ir religinė.",
+    "Tarptautinė ir ekonominė."
+  ],
+  "correct": 1
+},
+{
+  "id": 66,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra pozityvioji atsakomybė?",
+  "options": [
+    "Atsakomybė be sankcijų taikymo.",
+    "Atsakomybė tik baudžiamosiose bylose.",
+    "Atsakomybė už administracinį nusižengimą.",
+    "Teismo paskirta bausmė už nusikaltimą."
+  ],
+  "correct": 1
+},
+{
+  "id": 67,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra deliktinė atsakomybė?",
+  "options": [
+    "Atsakomybė už teisės pažeidimą.",
+    "Atsakomybė už darbo drausmės pažeidimą.",
+    "Atsakomybė už tarptautinės sutarties nevykdymą.",
+    "Atsakomybė be kaltės."
+  ],
+  "correct": 1
+},
+{
+  "id": 68,
+  "category": "Administracinė teisė",
+  "question": "Kas yra administracinis nusižengimas?",
+  "options": [
+    "Priešinga teisei, kalta veika, už kurią taikoma administracinė atsakomybė.",
+    "Bet kokia moralės normų neatitinkanti veika.",
+    "Tik baudžiamasis nusikaltimas.",
+    "Civilinės sutarties pažeidimas."
+  ],
+  "correct": 1
+},
+{
+  "id": 69,
+  "category": "Administracinė teisė",
+  "question": "Kokios yra administracinės nuobaudos?",
+  "options": [
+    "Įspėjimas, bauda, viešieji darbai.",
+    "Laisvės atėmimas ir areštas.",
+    "Tik piniginė bauda.",
+    "Tarnybinis pažeminimas ir deportacija."
+  ],
+  "correct": 1
+},
+{
+  "id": 70,
+  "category": "Baudžiamoji teisė",
+  "question": "Kokios yra baudžiamosios veikos rūšys?",
+  "options": [
+    "Baudžiamasis nusižengimas ir nusikaltimas.",
+    "Administracinis nusižengimas ir civilinis pažeidimas.",
+    "Tyčinė ir netyčinė veika.",
+    "Viešoji ir privati atsakomybė."
+  ],
+  "correct": 1
+},
+{
+  "id": 71,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra įstatymas?",
+  "options": [
+    "Aukščiausią teisinę galią turintis teisės aktas, priimamas Seimo arba referendumu.",
+    "Bet kuris valstybės institucijos priimtas sprendimas.",
+    "Teismo precedentų rinkinys.",
+    "Savivaldybės administracijos vidaus taisyklės."
+  ],
+  "correct": 1
+},
+{
+  "id": 72,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra poįstatyminiai aktai?",
+  "options": [
+    "Aktai, priimami remiantis įstatymais.",
+    "Aktai, turintys aukštesnę galią už Konstituciją.",
+    "Tarptautinės sutartys.",
+    "Tik teismų priimti išaiškinimai."
+  ],
+  "correct": 1
+},
+{
+  "id": 73,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kurie aktai yra poįstatyminių aktų pavyzdžiai?",
+  "options": [
+    "Vyriausybės nutarimai, Prezidento dekretai, ministrų įsakymai, savivaldybių sprendimai.",
+    "Tik Konstitucija ir kodeksai.",
+    "Tik tarptautinės sutartys.",
+    "Teismo nuosprendžiai ir apkaltinamieji aktai."
+  ],
+  "correct": 1
+},
+{
+  "id": 74,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Koks yra teisės teorijos objektas?",
+  "options": [
+    "Teisė ir su ja susiję reiškiniai.",
+    "Tik baudžiamoji teisė.",
+    "Valstybės biudžeto planavimas.",
+    "Tik teismų praktika."
+  ],
+  "correct": 1
+},
+{
+  "id": 75,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisės teorijos metodas?",
+  "options": [
+    "Tai būdas, kaip tiriama teisė.",
+    "Teismo sprendimo forma.",
+    "Baudžiamosios atsakomybės rūšis.",
+    "Teisės normų rinkinys."
+  ],
+  "correct": 1
+},
+{
+  "id": 76,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisės spraga?",
+  "options": [
+    "Situacija, kai tam tikras visuomeninis santykis nėra sureguliuotas teisės normomis.",
+    "Kai įstatymas prieštarauja Konstitucijai.",
+    "Kai teisės norma netenka galios.",
+    "Kai teismas priima neteisingą sprendimą."
+  ],
+  "correct": 1
+},
+{
+  "id": 77,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Kas yra teisės normų kolizija?",
+  "options": [
+    "Situacija, kai tuos pačius santykius reguliuoja kelios viena kitai prieštaraujančios normos.",
+    "Kai nėra jokios teisės normos.",
+    "Kai teismas atsisako nagrinėti bylą.",
+    "Kai įstatymas galioja tik tam tikroje teritorijoje."
+  ],
+  "correct": 1
+},
+{
+  "id": 78,
+  "category": "Valstybės ir teisės teorija",
+  "question": "Ką reiškia non bis in idem principas?",
+  "options": [
+    "Už tą patį teisės pažeidimą negalima bausti du kartus.",
+    "Asmuo laikomas nekaltu, kol jo kaltė neįrodyta.",
+    "Visi asmenys lygūs prieš įstatymą.",
+    "Teismas sprendžia tik civilines bylas."
+  ],
+  "correct": 1
+}
+]
